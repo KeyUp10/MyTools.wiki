@@ -1,2 +1,1 @@
-## Virustotal
-[virustotal](https://www.virustotal.com/gui/home/upload)
+## [Virustotal](https://www.virustotal.com/gui/home/upload)
