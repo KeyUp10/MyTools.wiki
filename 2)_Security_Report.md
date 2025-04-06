@@ -19,3 +19,4 @@
 
 ## 一般財団法人日本情報経済社会推進協会（JIPDEC）
 [2024年度版S/MIMEのメーラー別対応状況の調査結果を発表](https://www.jipdec.or.jp/news/pressrelease/20250325.html)
+![SMIME対応状況調査結果](https://github.com/user-attachments/assets/c835aa67-0f24-45a0-b7f2-b32602bb3a52)
