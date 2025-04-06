@@ -37,6 +37,17 @@
 
 [使い勝手の良いSplunkダッシュボードの作り方](https://techblog.zozo.com/entry/splunk-easy-to-use-dashboard)
 
+### 公式
+[ダッシュボード設計：ベストプラクティスをもとに作成を始める(パート1)](https://www.splunk.com/ja_jp/blog/tips-and-tricks/dashboard-design-getting-started-with-best-practices-part-1.html)
+
+[Dashboard Studio：ダッシュボードのカスタマイズが簡単に](https://www.splunk.com/ja_jp/blog/platform/dashboard-studio-dashboard-customization-made-easy.html)
+
+[Splunkクイックリファレンスガイド](https://www.splunk.com/ja_jp/resources/splunk-quick-reference-guide.html)
+
+[Lizzy Li's Blog Posts](https://www.splunk.com/en_us/blog/author/elizabethl.html)
+
+[無料トライアル版とダウンロード](https://www.splunk.com/ja_jp/download.html)
+
 # データ
 [AkaRank Web サイトランキング](https://www.akamai.com/ja/security-research/akarank)
 
