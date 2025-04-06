@@ -16,3 +16,6 @@
 
 ### 個別
 [HTML5 を利用したWeb アプリケーションのセキュリティ問題に関する調査報告書](https://www.jpcert.or.jp/research/html5.html)
+
+## 一般財団法人日本情報経済社会推進協会（JIPDEC）
+[2024年度版S/MIMEのメーラー別対応状況の調査結果を発表](https://www.jipdec.or.jp/news/pressrelease/20250325.html)
