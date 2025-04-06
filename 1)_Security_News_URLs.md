@@ -9,6 +9,7 @@
 
 ## IPA
 [サイバーインシデントにより取引先に影響があった企業は約７割](https://www.ipa.go.jp/pressrelease/2024/press20250214.html#topics_03:~:text=%EF%BC%93.-,%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%87%E3%83%B3%E3%83%88%E3%81%AB%E3%82%88%E3%82%8A%E5%8F%96%E5%BC%95%E5%85%88%E3%81%AB%E5%BD%B1%E9%9F%BF%E3%81%8C%E3%81%82%E3%81%A3%E3%81%9F%E4%BC%81%E6%A5%AD%E3%81%AF%E7%B4%84%EF%BC%97%E5%89%B2,-2023%E5%B9%B4%E5%BA%A6%E3%81%AB)
+
 2025年4月頃に詳細な報告書である「仮称：完全版」の公開を予定しています。
 ![サイバーインシデントによる取引先への影響](https://github.com/user-attachments/assets/e7c27bc7-6756-4afe-a75c-66a85975aa52)
 
