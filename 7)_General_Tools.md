@@ -1,4 +1,10 @@
 ## PowerShell関数 
+### プロファイルを作成する
+New-item -type file -force $profile
+
+### プロファイルを編集する(プロファイルをメモ帳で開く)
+notepad $profile
+
 ### ランダムな文字列を生成する
 `Add-type -AssemblyName System.Web`
 
