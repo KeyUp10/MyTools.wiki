@@ -30,12 +30,12 @@
 
 [Splunkにおけるダッシュボードの機能比較](https://jpn.nec.com/cybersecurity/blog/250307/index.html)
 
+### ダッシュボード作成
+[はじめてのSplunk その4：ダッシュボードを作ってみる](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_4.html)
 
+[Splunk ダッシュボードの作成](https://docs.sophos.com/esg/sls/help/ja-jp/managingAlerts/exportAlerts/KB0010046-Creating_a_Splunk_Dashboard/index.html)
 
-
-
-
-
+[使い勝手の良いSplunkダッシュボードの作り方](https://techblog.zozo.com/entry/splunk-easy-to-use-dashboard)
 
 # データ
 [AkaRank Web サイトランキング](https://www.akamai.com/ja/security-research/akarank)
