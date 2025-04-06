@@ -134,9 +134,16 @@ function PP2{
 
 }
 
-### Stream1(実行ディレクトリ内のファイル名をStream1.txtに書き出す)
+### Stream1(ディレクトリ内のファイル名をStream1.txtに書き出す)
 function Stream1{
 
      Get-ChildItem -Recurse | Out-File Stream1.txt
+
+}
+
+### Stream2(ディレクトリ内のファイル名をStream2.txtに書き出す)
+function Stream2{
+
+     Get-ChildItem -Name -Recurse | Out-File Stream2.txt
 
 }
