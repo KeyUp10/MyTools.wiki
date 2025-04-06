@@ -1,5 +1,5 @@
 ## JPCERT/CC
-### トップ
+### カテゴリ
 [Weekly Report](https://www.jpcert.or.jp/wr/)
 
 [インターネット定点観測レポート](https://www.jpcert.or.jp/tsubame/report/index.html)
