@@ -16,6 +16,27 @@
 
 [Splunkを体験してみよう！](https://licensecounter.jp/engineer-voice/blog/articles/20191004_splunk.html)
 
+[はじめてのSplunk その1：サーチ言語(SPL)とは？](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_1spl.html)
+
+[はじめてのSplunk その2：データを検索してみる](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_2.html)
+
+[はじめてのSplunk その3：フィールドを抽出する](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_3.html)
+
+[はじめてのSplunk その5：Splunk Appsとは](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_5splunk_apps.html)
+
+[Splunk Dashboard Studioのソースコードについて改めて整理してみた](https://qiita.com/ykoe/items/474f34e282ef860cf700)
+
+[デプロイメントサーバークラスターによってフォワーダー管理の可用性向上！ダッシュボードスタジオでより柔軟なカスタマイズが可能になりました。](https://www.macnica.co.jp/public-relations/news/2024/144978/)
+
+[Splunkにおけるダッシュボードの機能比較](https://jpn.nec.com/cybersecurity/blog/250307/index.html)
+
+
+
+
+
+
+
+
 # データ
 [AkaRank Web サイトランキング](https://www.akamai.com/ja/security-research/akarank)
 
