@@ -15,7 +15,7 @@
 `New-Item -Path "PP.txt" -ItemType File -Force`
 
 `#作成した新規ファイルに規定の文字列を挿入する`
-`Write-Output ``
+`Write-Output `
 `"-------------------------" ``
 `"DPS_Number: ;" ``
 `"DPS_Type: ;" ``
