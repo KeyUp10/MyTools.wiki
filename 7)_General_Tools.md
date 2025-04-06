@@ -61,7 +61,7 @@ Write-Output `
 
 }
 
-### PP1(PP.txtのデータを配列に入れ、縦1行に並べる)
+### PP1(PP.txtのデータを縦1行に並べる)
 function PP1{
 
      $str = Get-Content PP.txt
