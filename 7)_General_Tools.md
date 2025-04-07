@@ -6,7 +6,7 @@
 `echo [hogehoge] | base64`
 
 ### base64をデコードする
-`echo [lcmlza2tva2tpc2tpa2l] | base64 -d`
+`echo [aG9nZWhvZ2UK] | base64 -d`
 
 ## PowerShell関数
 ### プロファイルを作成する
