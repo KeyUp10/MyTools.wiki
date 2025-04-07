@@ -25,3 +25,6 @@
 
 ## NICTER
 [VBScript を埋め込んだ RTF ファイルを用いたマルスパムキャンペーン](https://blog.nicter.jp/2021/10/vbscript_rtf_campaign/)
+
+## 日本ネットワークセキュリティ協会(JNSA)
+[Top Page](https://www.jnsa.org/)
