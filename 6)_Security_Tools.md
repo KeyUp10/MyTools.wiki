@@ -56,3 +56,6 @@
 
 # アプリケーション
 [JPCERT/CC 公式GitHub](https://github.com/JPCERTCC)
+
+# 生成AIを利用する上でのセキュリティ成熟度モデル
+[日本ネットワークセキュリティ協会(JNSA) 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
