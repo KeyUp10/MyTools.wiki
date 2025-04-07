@@ -1,6 +1,13 @@
 ## 勤怠
 [e-staffing](https://tc.e-staffing.ne.jp/)
 
+## Shell
+### base64でエンコードする
+`echo [hogehoge] | base64`
+
+### base64でデコードする
+`echo [hogehoge] | base64 -d`
+
 ## PowerShell関数
 ### プロファイルを作成する
 New-item -type file -force $profile
