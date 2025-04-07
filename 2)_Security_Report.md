@@ -22,3 +22,6 @@
 ![SMIME対応状況調査結果](https://github.com/user-attachments/assets/c835aa67-0f24-45a0-b7f2-b32602bb3a52)
 ![SMIMEの表示例](https://github.com/user-attachments/assets/38dc8331-f390-499c-a62b-48a9313663d2)
 ![SMIMEの対応の有無による表示の違い](https://github.com/user-attachments/assets/992b43fe-3600-4e0b-aade-bc338af10653)
+
+## NICTER
+[VBScript を埋め込んだ RTF ファイルを用いたマルスパムキャンペーン](https://blog.nicter.jp/2021/10/vbscript_rtf_campaign/)
