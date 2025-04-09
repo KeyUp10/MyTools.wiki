@@ -15,8 +15,6 @@
 [「企業における情報セキュリティ実態調査2024」の詳細なレポートは、次のWebサイトから入手できます。](https://www.nri-secure.co.jp/download/insight2024-report)
 
 ## 一般社団法人電気通信事業者協会（TCA）
-https://scan.netsecurity.ne.jp/article/2025/04/08/52636.html
-
-https://www.tca.or.jp/topics/2025/0325_2193.html
-
-https://www.tca.or.jp/information/camouflage.html
+[実在する発信者番号を偽装した着信電話への対応について](https://scan.netsecurity.ne.jp/article/2025/04/08/52636.html)
+[実在する発信者番号を偽装した着信電話への対応について](https://www.tca.or.jp/topics/2025/0325_2193.html)
+[発信者電話番号が偽装されて着信する通話について](https://www.tca.or.jp/information/camouflage.html)
