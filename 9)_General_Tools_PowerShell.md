@@ -1,3 +1,7 @@
+## PowerShell
+### DMARCポリシーが設定されているかどうかを確認する
+`nslookup -type=txt _dmarc.example.com`
+
 ## PowerShell関数
 ### プロファイルを作成する
 New-item -type file -force $profile
