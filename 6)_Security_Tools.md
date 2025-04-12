@@ -48,6 +48,8 @@
 
 [無料トライアル版とダウンロード](https://www.splunk.com/ja_jp/download.html)
 
+[コースカタログ](https://www.splunk.com/ja_jp/training/course-catalog.html?sort=Newest&search=dashboards)
+
 # データ
 [AkaRank Web サイトランキング](https://www.akamai.com/ja/security-research/akarank)
 
