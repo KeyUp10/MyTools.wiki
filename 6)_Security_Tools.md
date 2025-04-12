@@ -18,7 +18,7 @@
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
 
-[生成AIを利用する上でのセキュリティ成熟度モデル 日本ネットワークセキュリティ協会(JNSA) 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
+[生成AIを利用する上でのセキュリティ成熟度モデル / 日本ネットワークセキュリティ協会(JNSA) 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
 
 # splunk
 ### 概要
