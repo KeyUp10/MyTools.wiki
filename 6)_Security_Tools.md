@@ -7,6 +7,14 @@
 
 [SHODAN](https://www.shodan.io/)
 
+[SPFレコードチェッカーツール](https://powerdmarc.com/ja/spf-record-lookup/)
+
+[DKIMチェッカーツール](https://powerdmarc.com/ja/dkim-record-lookup/)
+
+[DMARCチェッカーツール](https://powerdmarc.com/ja/dmarc-record-checker/)
+
+[BIMIチェッカーツール](https://powerdmarc.com/ja/free-bimi-record-lookup/)
+
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
 
