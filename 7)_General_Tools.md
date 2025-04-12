@@ -7,5 +7,5 @@
 [eValue](https://akbev2.anet-intra.jp/vwebapp/Account/Logon?ReturnUrl=%2Fvwebapp%2FPortal)
 
 
-## 関連
-
+## 社内メール関連
+[アルファメールプレミア ログイン](https://www.alpha-prm.jp/login.html)
