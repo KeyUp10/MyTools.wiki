@@ -1,5 +1,6 @@
 ## JPCERT/CC
 [悪用する攻撃を国内でも確認 ～ Ivanti Connect Secure などに脆弱性（CVE-2025-22457）](https://scan.netsecurity.ne.jp/article/2025/04/09/52641.html)
+
 [Ivanti Connect Secureなどにおける脆弱性（CVE-2025-22457）に関する注意喚起](https://www.jpcert.or.jp/at/2025/at250008.html)
 
 ## 一般財団法人日本情報経済社会推進協会（JIPDEC）
