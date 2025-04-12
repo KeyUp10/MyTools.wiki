@@ -1,12 +1,7 @@
 ## 勤怠
 [e-staffing](https://tc.e-staffing.ne.jp/)
 
-## Shell
-### base64でエンコードする
-`echo [hogehoge] | base64`
 
-### base64をデコードする
-`echo [aG9nZWhvZ2UK] | base64 -d`
 
 ## PowerShell関数
 ### プロファイルを作成する
