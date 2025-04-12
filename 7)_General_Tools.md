@@ -1,4 +1,4 @@
-## 社内
+### 社内
 # 勤怠関連
 [e-staffing](https://tc.e-staffing.ne.jp/)
 
