@@ -20,7 +20,7 @@
 
 [生成AIを利用する上でのセキュリティ成熟度モデル / 日本ネットワークセキュリティ協会(JNSA) 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
 
-# splunk
+# Splunk
 ### 概要
 [Splunk技術コンテンツのご紹介](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_1.html)
 
