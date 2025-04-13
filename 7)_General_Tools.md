@@ -10,6 +10,9 @@
 ### 社内メール関連
 [アルファメールプレミア ログイン](https://www.alpha-prm.jp/login.html)
 
+### 評価関連
+[カオナビ](https://service.kaonavi.jp/login)
+
 # Windows
 [「Windows 10」の隠し機能「GodMode」を使えるようにする方法](https://japan.zdnet.com/article/35070320/)
 1. 「Windows 10」のデスクトップ上で右クリックし、「New > Folder」（「新規作成(X) > フォルダー(F)」）を選択する。
