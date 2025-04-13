@@ -47,6 +47,9 @@
 
 [使い勝手の良いSplunkダッシュボードの作り方](https://techblog.zozo.com/entry/splunk-easy-to-use-dashboard)
 
+### トラブルシュート
+[splunkにデータが取り込まれない時のトラブルシュートtips](https://qiita.com/bashi100kmrun/items/a962dbbc6e782f6921e3)
+
 ### 公式
 [ダッシュボード設計：ベストプラクティスをもとに作成を始める(パート1)](https://www.splunk.com/ja_jp/blog/tips-and-tricks/dashboard-design-getting-started-with-best-practices-part-1.html)
 
