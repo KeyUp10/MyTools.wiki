@@ -40,7 +40,24 @@
 （例えば、サイドチャネル攻撃31対策）の蓄積といったものが十分に進んでいるとはいえない状況である点も考慮しておく必要がある。
 利用環境によっては、PQC への完全な移行ではなく、PQC と現在主流の暗号技術との併用を視野に入れることも考えられる。 
 
-[暗号鍵設定ガイダンス － P.40](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005ua7-att/000099765.pdf)
+[IPA 暗号鍵設定ガイダンス － P.40](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005ua7-att/000099765.pdf)
+
+【書かれていないこと1】
+量子力学の性質を利用した暗号技術として量子鍵配送(QKD)などの技術(= 量子コンピュータ技術の利活用)
+  https://www.jst.go.jp/crds/pdf/2022/FR/CRDS-FY2022-FR-04/CRDS-FY2022-FR-04_20603.pdf
+  https://www.global.toshiba/jp/products-solutions/security-ict/qkd.html
+  https://www.global.toshiba/jp/news/digitalsolution/2025/03/news-20250328-01.html
+
+【書かれていないこと2】
+現在、公開鍵暗号やデジタル署名で使用されているRSA（RSA-2048）は、2030年以降NISTにより非推奨となること
+  →現在の技術でアルゴリズムが危殆化する年を予測。つまり、量子コンピュータ技術が実用化されなくとも必ずやってくる
+  →2010年問題の再来？
+
+  https://www.nict.go.jp/publication/NICT-News/1303/01.html
+  https://www.cryptrec.go.jp/list/cryptrec-ls-0003-2022r1.pdf
+
+[IPA 暗号鍵設定ガイダンス － P.41](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005ua7-att/000099765.pdf)
+
 
 ## 株式会社創朋
 [53.9 ％が不要になった個人情報を “手動消去” ～ 個人情報保護法改正後の教育機関 実態調査](https://prtimes.jp/main/html/rd/p/000000002.000156165.html#:~:text=%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82-,%E7%8F%BE%E5%9C%A8%E3%80%81%E5%A4%9A%E3%81%8F%E3%81%AE%E5%AD%A6%E6%A0%A1%E3%81%A7%E4%B8%8D%E8%A6%81%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E5%80%8B%E4%BA%BA,PC%E3%81%AA%E3%81%A9%E3%81%A7%E6%89%8B%E5%8B%95%E3%81%A7%E6%B6%88%E5%8E%BB%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%80%8D%E3%81%A753.9%EF%BC%85,-%E3%80%812%E4%BD%8D%E3%81%8C)
