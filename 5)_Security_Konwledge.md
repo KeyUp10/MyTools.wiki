@@ -6,6 +6,9 @@
 ## NTTコミュニケーションズ
 [痕跡が消えるサイバー攻撃 - Windows標準機能を悪用するファイルレスマルウェア](https://www.ntt.com/content/dam/nttcom/hq/jp/bizon/pdf/sec/cybersec07.pdf)
 
+## GMOイエラエ
+[IETFにおける耐量子暗号関連WG(PQUIP)の紹介](https://gmo-cybersecurity.com/blog/ietf117-pquip-report/)
+
 ## PowerDMARC
 [DMARCタグについて](https://powerdmarc.com/ja/what-are-dmarc-tags/)
 
