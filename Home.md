@@ -17,3 +17,7 @@ Welcome to the MyTools wiki!
 8)_General_Tools_Shell
 
 9)_General_Tools_PowerShell
+
+ana.co.jp
+121.ana.co.jp
+mail.ana.co.jp
