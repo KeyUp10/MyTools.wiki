@@ -10,7 +10,6 @@
 [SPFレコードチェッカーツール](https://powerdmarc.com/ja/spf-record-lookup/)
 
 [DKIMチェッカーツール](https://powerdmarc.com/ja/dkim-record-lookup/)
-
 [DKIMセレクターとは何ですか？](https://www.skysnag.com/ja/blog/what-is-dkim-selector-and-how-does-it-work/)
 
 [DMARCチェッカーツール](https://powerdmarc.com/ja/dmarc-record-checker/)
