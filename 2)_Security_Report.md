@@ -53,7 +53,9 @@ https://www.global.toshiba/jp/news/digitalsolution/2025/03/news-20250328-01.html
 
 【書かれていないこと2】
 現在、公開鍵暗号やデジタル署名で使用されているRSA（RSA-2048）は、2030年以降NISTにより非推奨となること
+
   →現在の技術でアルゴリズムが危殆化する年を予測。つまり、量子コンピュータ技術が実用化されなくとも必ずやってくる
+
   →2010年問題の再来？
 
 https://www.nict.go.jp/publication/NICT-News/1303/01.html
