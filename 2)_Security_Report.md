@@ -44,8 +44,11 @@
 
 【書かれていないこと1】
 量子力学の性質を利用した暗号技術として量子鍵配送(QKD)などの技術(= 量子コンピュータ技術の利活用)
+
   https://www.jst.go.jp/crds/pdf/2022/FR/CRDS-FY2022-FR-04/CRDS-FY2022-FR-04_20603.pdf
+
   https://www.global.toshiba/jp/products-solutions/security-ict/qkd.html
+
   https://www.global.toshiba/jp/news/digitalsolution/2025/03/news-20250328-01.html
 
 【書かれていないこと2】
@@ -54,6 +57,7 @@
   →2010年問題の再来？
 
   https://www.nict.go.jp/publication/NICT-News/1303/01.html
+
   https://www.cryptrec.go.jp/list/cryptrec-ls-0003-2022r1.pdf
 
 [IPA 暗号鍵設定ガイダンス － P.41](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005ua7-att/000099765.pdf)
