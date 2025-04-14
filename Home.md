@@ -18,8 +18,8 @@ Welcome to the MyTools wiki!
 
 9)_General_Tools_PowerShell
 
-ana.co.jp
+ana.co.jp / dkim=neutral (no sig); header.i=@121.ana.co.jp; dmarc=fail (p=NONE,sp=NONE,pct=100,domain=121.ana.co.jp)
 
-121.ana.co.jp
+121.ana.co.jp / DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=121.ana.co.jp; s=s240117; t=1730262600;
 
-mail.ana.co.jp
+mail.ana.co.jp / DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=10dkim1; d=mail.ana.co.jp;
