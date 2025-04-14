@@ -7,3 +7,6 @@
 
 ### DMARCポリシーが設定されているかどうかを確認する
 `dig _dmarc.example.com txt`
+
+### DKIMが設定されているかどうかを確認する
+`dig セレクタ._domainkey.example.com txt`
