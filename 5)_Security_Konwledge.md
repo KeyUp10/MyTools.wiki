@@ -16,3 +16,5 @@
 [Alexaランキングとは（徹底解説）](https://kinsta.com/jp/blog/alexa-rank/)
 
 [データ漏えいから守る！記録媒体の破壊とデータ消去サービスの詳細解説](https://soho-jp.com/column16332/)
+
+[マイナンバーカードに使われる公開鍵暗号方式とは？その仕組みを解説](https://www.gmosign.com/media/trend/mynumber/)
