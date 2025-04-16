@@ -23,3 +23,5 @@
 [データ漏えいから守る！記録媒体の破壊とデータ消去サービスの詳細解説](https://soho-jp.com/column16332/)
 
 [マイナンバーカードに使われる公開鍵暗号方式とは？その仕組みを解説](https://www.gmosign.com/media/trend/mynumber/)
+
+[マイナカードの電子証明書切れ「特需」で発行の1500万枚に](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/092400133/040800161/?i_cid=nbpnxt_ranking)
