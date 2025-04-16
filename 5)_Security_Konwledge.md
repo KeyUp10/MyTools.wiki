@@ -3,6 +3,11 @@
 
 [ライブラリ](https://www.jpcert.or.jp/magazine/)
 
+## デジタル庁
+[マイナンバーカードに格納される公的個人認証サービスについて](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1f2fb150-febe-4bee-b691-f02f68c4e8d4/e376536f/20221219_private-businessjpki-introduction_outline_02.pdf)
+
+[特定認証業務の基準の改正スケジュール等の周知について](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/614eb74c-d84f-4945-8293-8f36d3a2d4c7/1c74e80d/20240515_digitalsign_law_01.pdf)
+
 ## NTTコミュニケーションズ
 [痕跡が消えるサイバー攻撃 - Windows標準機能を悪用するファイルレスマルウェア](https://www.ntt.com/content/dam/nttcom/hq/jp/bizon/pdf/sec/cybersec07.pdf)
 
