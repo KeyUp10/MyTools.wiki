@@ -23,3 +23,6 @@
 ### WindowsServer2019ローカライズ手順
 
 [WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
+
+# デジタル庁
+[イラストレーション・アイコン素材](https://www.digital.go.jp/policies/servicedesign/designsystem/Illustration_Icons)
