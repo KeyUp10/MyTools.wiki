@@ -23,9 +23,6 @@
 
 [AIセーフティに関するレッドチーミング手法ガイド](https://aisi.go.jp/effort/effort_framework/guide_to_red_teaming_methodology_on_ai_safety/)
 
-[IPA「AI セーフティに関するレッドチーミング手法ガイド」改訂](https://scan.netsecurity.ne.jp/article/2025/04/16/52686.html)
-
-
 # Splunk
 ### 概要
 [Splunk技術コンテンツのご紹介](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_1.html)
