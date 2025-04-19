@@ -26,3 +26,5 @@
 
 # デジタル庁
 [イラストレーション・アイコン素材](https://www.digital.go.jp/policies/servicedesign/designsystem/Illustration_Icons)
+
+[Figmaで使う](https://www.figma.com/@digitalagencyjp)
