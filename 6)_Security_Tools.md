@@ -19,9 +19,9 @@
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
 
-[生成AIを利用する上でのセキュリティ成熟度モデル / 日本ネットワークセキュリティ協会(JNSA) 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
+[日本ネットワークセキュリティ協会(JNSA) 生成AIを利用する上でのセキュリティ成熟度モデル 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
 
-[AIセーフティに関するレッドチーミング手法ガイド](https://aisi.go.jp/effort/effort_framework/guide_to_red_teaming_methodology_on_ai_safety/)
+[IPA AIセーフティに関するレッドチーミング手法ガイド](https://aisi.go.jp/effort/effort_framework/guide_to_red_teaming_methodology_on_ai_safety/)
 
 [CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
 
