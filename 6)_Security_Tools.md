@@ -27,13 +27,13 @@
 
 [NIST cryptographic Key Management System (CKMS)](https://csrc.nist.gov/glossary/term/cryptographic_key_management_system)
 
-[IPA CKMS（Cryptographic Key Management System：暗号鍵管理システム）関連 暗号鍵管理ガイドライン](https://www.ipa.go.jp/security/crypto/guideline/ckms.html)
+[IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイドライン](https://www.ipa.go.jp/security/crypto/guideline/ckms.html)
 
-[IPA CKMS（Cryptographic Key Management System：暗号鍵管理システム）関連 暗号鍵管理システム設計指針（基本編）Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0.pdf)
+[IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理システム設計指針（基本編）Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0.pdf)
 
-[IPA CKMS（Cryptographic Key Management System：暗号鍵管理システム）関連 CKMS設計指針（基本編）チェックシート](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0-checksheets.pdf)
+[IPA CKMS（Cryptographic Key Management System）関連 CKMS設計指針（基本編）チェックシート](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0-checksheets.pdf)
 
-[IPA CKMS（Cryptographic Key Management System：暗号鍵管理システム）関連 暗号鍵管理ガイダンス ～暗号鍵管理システム設計指針の理解を助ける副読本～ Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3004-1.0.pdf)
+[IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイダンス ～暗号鍵管理システム設計指針の理解を助ける副読本～ Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3004-1.0.pdf)
 
 # Splunk
 ### 概要
