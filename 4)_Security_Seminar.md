@@ -3,3 +3,6 @@
 
 ## CRYPTREC
 [2030年暗号移行問題について(2023年7月26日/CRYPTRECシンポジウム 2023)](https://www.cryptrec.go.jp/symposium/2023_invited2.pdf)
+
+## 日本ネットワークセキュリティ協会(JNSA) / IPA
+[暗号鍵管理システム設計指針(基本編)概要](https://www.jnsa.org/seminar/seckey/201013/data/2_kanda.pdf)
