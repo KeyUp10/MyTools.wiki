@@ -14,6 +14,8 @@ Welcome to the MyTools wiki!
 
 7)_General_Tools
 
-8)_General_Tools_Shell
+7)_General_Tools_PowerShell
 
-9)_General_Tools_PowerShell
+7)_General_Tools_Windows
+
+8)_General_Tools_Shell
