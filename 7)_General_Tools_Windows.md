@@ -10,5 +10,9 @@
 [WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
 
 # Office PowerPoint
+## いつも隣にITのお仕事 
+[【保存版】実務でPowerPoint VBAを使いこなすための初心者向け完全マニュアル](https://tonari-it.com/powerpoint-vba-manual/)
+
+## PowerPoint最強資料のデザイン教科書
 ### Chapter 01
 ![リボン](https://github.com/user-attachments/assets/b07133ce-a411-4a99-b28d-dd19bdb6b95f)
