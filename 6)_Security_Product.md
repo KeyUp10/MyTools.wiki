@@ -16,7 +16,9 @@ Prisma Cloud ー　高度に統合されたCSPMとCWPP ー
 https://www.scsk.jp/product/common/paloalto/prisma_cloud.html
 
 【Palo Alto】【Prisma Access】運用管理① -ダッシュボード-
-https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access.html
+https://licensecounter.jp/engineer-voice/blog/arti
+[【PA】management_guide_20171103_v1.00.pdf](https://github.com/user-attachments/files/19899769/PA.management_guide_20171103_v1.00.pdf)
+cles/20240815_palo_altoprisma_access.html
 
 【Palo Alto】【Prisma Access】運用管理② -インシデント&アラート-
 https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access_--.html
