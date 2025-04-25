@@ -4,30 +4,19 @@
 --------------------------------------------------------------------------------------------------
 [脅威アラートを調査する](https://cloud.google.com/intrusion-detection-system/docs/investigate?hl=ja)
 
-[### Cloud IDS のロギング情報](https://cloud.google.com/intrusion-detection-system/docs/logging?hl=ja)
+[IDS のロギング情報](https://cloud.google.com/intrusion-detection-system/docs/logging?hl=ja)
 --------------------------------------------------------------------------------------------------
 [Prisma Access － 業界をリードするSASEソリューション ー](https://www.scsk.jp/product/common/paloalto/prisma_access.html)
 
 [Prisma Cloud ー　高度に統合されたCSPMとCWPP ー](https://www.scsk.jp/product/common/paloalto/prisma_cloud.html)
 --------------------------------------------------------------------------------------------------
+[【Palo Alto】【Prisma Access】運用管理① -ダッシュボード-](https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access.html)
 
+[【Palo Alto】【Prisma Access】運用管理② -インシデント&アラート-](https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access_--.html)
 
+[【Palo Alto】【Prisma Access】運用管理③ -モニター機能-](https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access_--_1.html)
 
-
-
-【Palo Alto】【Prisma Access】運用管理① -ダッシュボード-
-https://licensecounter.jp/engineer-voice/blog/arti
-[【PA】management_guide_20171103_v1.00.pdf](https://github.com/user-attachments/files/19899769/PA.management_guide_20171103_v1.00.pdf)
-cles/20240815_palo_altoprisma_access.html
-
-【Palo Alto】【Prisma Access】運用管理② -インシデント&アラート-
-https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access_--.html
-
-【Palo Alto】【Prisma Access】運用管理③ -モニター機能-
-https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access_--_1.html
-
-【Palo Alto】【Prisma Access】運用管理④ -レポート機能-
-https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access_1.html
+[【Palo Alto】【Prisma Access】運用管理④ -レポート機能-](https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access_1.html)
 --------------------------------------------------------------------------------------------------
 
 --------------------------------------------------------------------------------------------------
@@ -94,3 +83,4 @@ Palo Alto Networks Security Advisories
 https://security.paloaltonetworks.com/
 --------------------------------------------------------------------------------------------------
 [【PA】management_guide_20171103_v1.00.pdf](https://github.com/user-attachments/files/19899777/PA.management_guide_20171103_v1.00.pdf)
+[【PA】management_guide_20171103_v1.00.pdf](https://github.com/user-attachments/files/19899769/PA.management_guide_20171103_v1.00.pdf)
