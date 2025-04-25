@@ -6,14 +6,14 @@
 
 [Cloud IDS のロギング情報](https://cloud.google.com/intrusion-detection-system/docs/logging?hl=ja)
 --------------------------------------------------------------------------------------------------
+[Prisma Access － 業界をリードするSASEソリューション ー](https://www.scsk.jp/product/common/paloalto/prisma_access.html)
+
+[Prisma Cloud ー　高度に統合されたCSPMとCWPP ー](https://www.scsk.jp/product/common/paloalto/prisma_cloud.html)
+--------------------------------------------------------------------------------------------------
 
 
 
-Prisma Access － 業界をリードするSASEソリューション ー
-https://www.scsk.jp/product/common/paloalto/prisma_access.html
 
-Prisma Cloud ー　高度に統合されたCSPMとCWPP ー
-https://www.scsk.jp/product/common/paloalto/prisma_cloud.html
 
 【Palo Alto】【Prisma Access】運用管理① -ダッシュボード-
 https://licensecounter.jp/engineer-voice/blog/arti
