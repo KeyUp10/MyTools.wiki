@@ -4,7 +4,7 @@
 --------------------------------------------------------------------------------------------------
 [脅威アラートを調査する](https://cloud.google.com/intrusion-detection-system/docs/investigate?hl=ja)
 
-[Cloud IDS のロギング情報](https://cloud.google.com/intrusion-detection-system/docs/logging?hl=ja)
+[### Cloud IDS のロギング情報](https://cloud.google.com/intrusion-detection-system/docs/logging?hl=ja)
 --------------------------------------------------------------------------------------------------
 [Prisma Access － 業界をリードするSASEソリューション ー](https://www.scsk.jp/product/common/paloalto/prisma_access.html)
 
