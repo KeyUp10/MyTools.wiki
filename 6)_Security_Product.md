@@ -17,17 +17,13 @@
 
 [【Palo Alto】【Prisma Access】運用管理④ -レポート機能-](https://licensecounter.jp/engineer-voice/blog/articles/20240815_palo_altoprisma_access_1.html)
 
---------------------------------------------------------------------------------------------------
-Threatvault
-https://threatvault.paloaltonetworks.com/
---------------------------------------------------------------------------------------------------
-Palo Alto Networks LIVEcommunity
-https://live.paloaltonetworks.com/
---------------------------------------------------------------------------------------------------
+[Threatvault](https://threatvault.paloaltonetworks.com/)
 
---------------------------------------------------------------------------------------------------
-Prisma Access Docs
-https://docs.paloaltonetworks.com/prisma/prisma-access/3-2/prisma-access-panorama-admin/prepare-the-prisma-access-infrastructure/list-of-prisma-access-locations
+[Palo Alto Networks LIVEcommunity](https://live.paloaltonetworks.com/)
+
+[Prisma Access Docs](https://docs.paloaltonetworks.com/prisma/prisma-access/3-2/prisma-access-panorama-admin/prepare-the-prisma-access-infrastructure/list-of-prisma-access-locations)
+
+
 
 Prisma Access About Prisma SASE Incidents and Alerts
 https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts
