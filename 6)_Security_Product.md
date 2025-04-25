@@ -23,10 +23,12 @@
 
 [Prisma Access Docs](https://docs.paloaltonetworks.com/prisma/prisma-access/3-2/prisma-access-panorama-admin/prepare-the-prisma-access-infrastructure/list-of-prisma-access-locations)
 
+[Prisma Access About Prisma SASE Incidents and Alerts](https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts)
 
 
-Prisma Access About Prisma SASE Incidents and Alerts
-https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts
+
+
+
 
 Prisma Access Incidents and Alerts: Overview
 https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-overview
