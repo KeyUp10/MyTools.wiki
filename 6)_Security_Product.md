@@ -49,21 +49,20 @@
 
 
 --------------------------------------------------------------------------------------------------
-Strata Cloud Manager Introducing Strata Cloud Manager
-https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/overview
+[Strata Cloud Manager Introducing Strata Cloud Manager](https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/overview)
 
-Strata Cloud Manager Incidents and Alerts: Strata Cloud Manager
-https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/incidents-and-alerts
+[Strata Cloud Manager Incidents and Alerts: Strata Cloud Manager](https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/incidents-and-alerts)
 
-Incidents and Alerts: NGFW
-https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/incidents-and-alerts/incidents-and-alerts-ngfw
+[Incidents and Alerts: NGFW](https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/incidents-and-alerts/incidents-and-alerts-ngfw)
 
-Manage NGFW Incidents
-https://docs.paloaltonetworks.com/ngfw/incidents-and-alerts/incidents
+[Manage NGFW Incidents](https://docs.paloaltonetworks.com/ngfw/incidents-and-alerts/incidents)
 
-Incidents and Alerts: Prisma Access
-https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/incidents-and-alerts/incidents-and-alerts-prisma-access
---------------------------------------------------------------------------------------------------
+[Incidents and Alerts: Prisma Access](https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/incidents-and-alerts/incidents-and-alerts-prisma-access)
+
+
+
+
+
 
 --------------------------------------------------------------------------------------------------
 Palo Alto Networks Security Advisories
