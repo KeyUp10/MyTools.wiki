@@ -25,19 +25,19 @@
 
 [Prisma Access About Prisma SASE Incidents and Alerts](https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts)
 
+[Prisma Access Incidents and Alerts: Overview](https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-overview)
+
+[Prisma Access Incident List](https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-incident-list)
+
+[Prisma Access Priority Alerts](https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-prisma-access-priority-alerts)
 
 
 
 
 
-Prisma Access Incidents and Alerts: Overview
-https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-overview
 
-Prisma Access Incident List
-https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-incident-list
 
-Prisma Access Priority Alerts
-https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-prisma-access-priority-alerts
+
 
 Prisma Access nformational Alerts
 https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-prisma-access-informational-alerts
