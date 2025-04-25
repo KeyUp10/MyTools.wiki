@@ -31,6 +31,15 @@
 
 [Prisma Access Priority Alerts](https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-prisma-access-priority-alerts)
 
+[Prisma Access nformational Alerts](https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-prisma-access-informational-alerts)
+
+[Prisma Access Notification Profiles](https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-prisma-access-notification-profiles)
+
+[Advanced WildFire Powered by Precision AI](https://docs.paloaltonetworks.com/advanced-wildfire)
+
+[Advanced WildFire Overview](https://docs.paloaltonetworks.com/advanced-wildfire/administration/advanced-wildfire-overview)
+
+[View WildFire Appliance Logs and Analysis Reports](https://docs.paloaltonetworks.com/advanced-wildfire/wildfire-appliance/monitor-wildfire-appliance-activity/view-wildfire-appliance-logs-and-analysis-reports)
 
 
 
@@ -38,24 +47,6 @@
 
 
 
-
-Prisma Access nformational Alerts
-https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-prisma-access-informational-alerts
-
-Prisma Access Notification Profiles
-https://docs.paloaltonetworks.com/prisma-access/incidents-and-alerts/about-incidents-and-alerts/incidents-and-alerts-prisma-access-notification-profiles
---------------------------------------------------------------------------------------------------
-
---------------------------------------------------------------------------------------------------
-Advanced WildFire Powered by Precision AI
-https://docs.paloaltonetworks.com/advanced-wildfire
-
-Advanced WildFire Overview
-https://docs.paloaltonetworks.com/advanced-wildfire/administration/advanced-wildfire-overview
-
-View WildFire Appliance Logs and Analysis Reports
-https://docs.paloaltonetworks.com/advanced-wildfire/wildfire-appliance/monitor-wildfire-appliance-activity/view-wildfire-appliance-logs-and-analysis-reports
---------------------------------------------------------------------------------------------------
 
 --------------------------------------------------------------------------------------------------
 Strata Cloud Manager Introducing Strata Cloud Manager
