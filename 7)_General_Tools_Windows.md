@@ -16,3 +16,6 @@
 ## PowerPoint最強資料のデザイン教科書
 ### Chapter 01
 ![リボン](https://github.com/user-attachments/assets/b07133ce-a411-4a99-b28d-dd19bdb6b95f)
+
+### Chapter 02
+[Chapter02.pdf](https://github.com/user-attachments/files/19931949/Chapter02.pdf)
