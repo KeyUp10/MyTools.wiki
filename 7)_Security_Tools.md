@@ -16,6 +16,9 @@
 
 [BIMIチェッカーツール](https://powerdmarc.com/ja/free-bimi-record-lookup/)
 
+[CVSS計算ソフトウェア多国語版](https://jvndb.jvn.jp/cvss/)
+https://jvndb.jvn.jp/cvss/ja/v31.html#CVSS:3.1/【AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N】
+
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
 
