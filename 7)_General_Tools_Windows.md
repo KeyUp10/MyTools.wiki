@@ -21,3 +21,5 @@
 [テキスト、フォント、箇条書き.pdf](https://github.com/user-attachments/files/19959477/default.pdf)
 
 [インデント.pdf](https://github.com/user-attachments/files/19959479/default.pdf)
+
+[タブ、行間、段落前後間隔、段組み.pdf](https://github.com/user-attachments/files/20022493/default.pdf)
