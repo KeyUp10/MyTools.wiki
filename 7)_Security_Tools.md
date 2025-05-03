@@ -37,6 +37,10 @@
 
 [IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイダンス ～暗号鍵管理システム設計指針の理解を助ける副読本～ Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3004-1.0.pdf)
 
+[IPA 脆弱性対策関連情報](https://www.ipa.go.jp/security/vuln/scap/index.html)
+
+[IPA 共通脆弱性評価システムCVSS v3概説](https://www.ipa.go.jp/security/vuln/scap/cvssv3.html)
+
 # Splunk
 ### 概要
 [Splunk技術コンテンツのご紹介](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_1.html)
