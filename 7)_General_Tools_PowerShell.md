@@ -5,6 +5,12 @@
 ### DKIMが設定されているかどうかを確認する
 `nslookup -type=txt セレクタ._domainkey.example.com`
 
+### 現在の PATH の値を確認する
+`$env:Path`
+
+### PATHをリスト形式で見やすくする
+`$env:Path -split ";"`
+
 ## PowerShell関数
 ### プロファイルを作成する
 New-item -type file -force $profile
