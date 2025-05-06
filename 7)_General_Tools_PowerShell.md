@@ -163,6 +163,7 @@ function Stream2{
 
 ### Blank.ps1
 ########################################################
+
 #カレントフォルダに新規ファイル(CV.txt)を作成する
 
 New-Item -Path "CV.txt" -ItemType File -Force
