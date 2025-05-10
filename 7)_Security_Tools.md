@@ -39,6 +39,7 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002.html
 
 https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
+# 暗号鍵管理
 [CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
 
 [NIST cryptographic Key Management System (CKMS)](https://csrc.nist.gov/glossary/term/cryptographic_key_management_system)
@@ -50,7 +51,6 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 [IPA CKMS（Cryptographic Key Management System）関連 CKMS設計指針（基本編）チェックシート](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0-checksheets.pdf)
 
 [IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイダンス ～暗号鍵管理システム設計指針の理解を助ける副読本～ Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3004-1.0.pdf)
-
 
 # 脆弱性評価
 [IPA 脆弱性対策関連情報](https://www.ipa.go.jp/security/vuln/scap/index.html)
