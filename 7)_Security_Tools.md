@@ -53,6 +53,10 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
 [IPA 共通脆弱性評価システムCVSS v3概説](https://www.ipa.go.jp/security/vuln/scap/cvssv3.html)
 
+[4年ぶりの改訂となった「CVSS v4.0」‐脆弱性管理で抑えておくべきポイントは？](https://www.trendmicro.com/ja_jp/jp-security/23/k/securitytrend-20231122-02.html#4)
+
+[CVSSバージョン4.0の変更点と活用可能性](https://www.pwc.com/jp/ja/knowledge/column/awareness-cyber-security/cvss-ver4.html)
+
 # Splunk
 ### 概要
 [Splunk技術コンテンツのご紹介](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_1.html)
