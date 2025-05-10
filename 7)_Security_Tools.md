@@ -21,11 +21,21 @@
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
 
+[FedRAMP](https://www.trendmicro.com/ja_jp/jp-security/23/k/securitytrend-20231130-01.html#1)
+
 [NIST サイバーセキュリティフレームワーク 2.0を解説｜約10年ぶりの大幅改訂、押さえるべき要点とは？](https://www.nri-secure.co.jp/blog/nist-cybersecurity-framework-2.0)
 
 [日本ネットワークセキュリティ協会(JNSA) 生成AIを利用する上でのセキュリティ成熟度モデル 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
 
 [IPA AIセーフティに関するレッドチーミング手法ガイド](https://aisi.go.jp/effort/effort_framework/guide_to_red_teaming_methodology_on_ai_safety/)
+
+[サービスの統制を保証する「SOC2」の概要をざっくりまとめてみた](https://dev.classmethod.jp/articles/soc2_overview/)
+
+[経産省「サプライチェーン強化に向けたセキュリティ対策評価制度構築に向けた中間取りまとめ」公表](https://scan.netsecurity.ne.jp/article/2025/04/28/52761.html)
+
+https://www.meti.go.jp/press/2025/04/20250414002/20250414002.html
+
+https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
 [CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
 
