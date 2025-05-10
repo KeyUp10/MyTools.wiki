@@ -18,6 +18,8 @@
 
 [CVSS計算ソフトウェア多国語版](https://jvndb.jvn.jp/cvss/) (https://jvndb.jvn.jp/cvss/ja/v31.html#CVSS:3.1/【AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N】)
 
+[CVEをサーチするツール](https://zenn.dev/nana/articles/29db73f84f144f)
+
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
 
@@ -49,6 +51,8 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
 [IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイダンス ～暗号鍵管理システム設計指針の理解を助ける副読本～ Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3004-1.0.pdf)
 
+
+# 脆弱性評価
 [IPA 脆弱性対策関連情報](https://www.ipa.go.jp/security/vuln/scap/index.html)
 
 [IPA 共通脆弱性評価システムCVSS v3概説](https://www.ipa.go.jp/security/vuln/scap/cvssv3.html)
@@ -56,6 +60,8 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 [4年ぶりの改訂となった「CVSS v4.0」‐脆弱性管理で抑えておくべきポイントは？](https://www.trendmicro.com/ja_jp/jp-security/23/k/securitytrend-20231122-02.html#4)
 
 [CVSSバージョン4.0の変更点と活用可能性](https://www.pwc.com/jp/ja/knowledge/column/awareness-cyber-security/cvss-ver4.html)
+
+[脆弱性対応におけるリスク評価手法のまとめ_ver1.1](https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003v30-att/f55m8k0000003v94.pdf)
 
 # Splunk
 ### 概要
