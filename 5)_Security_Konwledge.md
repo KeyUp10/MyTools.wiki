@@ -31,3 +31,6 @@
 [コードをいじらずにPythonアプリケーションのメモリリークを検証する方法](https://tech.curama.jp/entry/2020/12/02/174938)
 
 [メモリーリーク](https://c-lang.sevendays-study.com/column-28.html)
+
+## Exploit
+[Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
