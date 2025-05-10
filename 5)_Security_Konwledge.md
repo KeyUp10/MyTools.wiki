@@ -27,3 +27,7 @@
 [マイナカードの電子証明書切れ「特需」で発行の1500万枚に](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/092400133/040800161/?i_cid=nbpnxt_ranking)
 
 [reCAPTCHA（リキャプチャ）とは](https://frauddetection.cacco.co.jp/media/news/1708/)
+
+[コードをいじらずにPythonアプリケーションのメモリリークを検証する方法](https://tech.curama.jp/entry/2020/12/02/174938)
+
+[メモリーリーク](https://c-lang.sevendays-study.com/column-28.html)
