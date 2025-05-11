@@ -9,6 +9,15 @@
 ## 比較演算子
 ![比較演算子](https://github.com/user-attachments/assets/e69d20bd-6eb7-4951-80d2-274008638479)
 
+## PowerShell関数
+![PowerShellを簡単に実行する方法](https://github.com/user-attachments/assets/9eadef79-3b85-4382-a8d5-46e6881e1692)
+
+### プロファイルを作成する
+New-item -type file -force $profile
+
+### プロファイルを編集する(プロファイルをメモ帳で開く)
+notepad $profile
+
 ## Tips
 ### DMARCポリシーが設定されているかどうかを確認する
 `nslookup -type=txt _dmarc.example.com`
@@ -22,12 +31,3 @@
 
 ### PATHをリスト形式で見やすくする
 `$env:Path -split ";"`
-
-## PowerShell関数
-![PowerShellを簡単に実行する方法](https://github.com/user-attachments/assets/9eadef79-3b85-4382-a8d5-46e6881e1692)
-
-### プロファイルを作成する
-New-item -type file -force $profile
-
-### プロファイルを編集する(プロファイルをメモ帳で開く)
-notepad $profile
