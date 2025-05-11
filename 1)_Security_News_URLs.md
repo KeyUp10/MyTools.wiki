@@ -34,3 +34,23 @@
 [実在する発信者番号を偽装した着信電話への対応について](https://www.tca.or.jp/topics/2025/0325_2193.html)
 
 [発信者電話番号が偽装されて着信する通話について](https://www.tca.or.jp/information/camouflage.html)
+
+## 一般社団法人日本スマートフォンセキュリティ協会(JSSEC)
+[一般社団法人日本スマートフォンセキュリティ協会(JSSEC)](https://www.jssec.org/)
+
+[モバイル通信におけるベストプラクティス ～ CISA「Mobile Communications Best Practice Guidance」を解説 ～](https://www.jssec.org/column/20250117.html)
+
+[セキュリティニュースをわかりやすく！専門家の解説記事をお届け＃10](https://www.jssec.org/column/20241030.html)
+
+## 一般社団法人日本サイバー犯罪対策センター（JC3）
+[一般社団法人日本サイバー犯罪対策センター（JC3）](https://www.jc3.or.jp/)
+
+[フィッシングサイト撲滅チャレンジカップ](https://www.jc3.or.jp/news/2024/20240829-574.html)
+
+[フィッシングサイトテイクダウン支援ツール「Predator」](https://www.jc3.or.jp/threats/topics/article-566.html)
+ＪＣ３では、都道府県警察から委嘱を受けたサイバー防犯ボランティア等に対し、フィッシングサイトテイクダウン支援ツール「Predator」を提供しております。
+この度、同ツールを使用したテイクダウン数を競う「第２回フィッシングサイト撲滅チャレンジカップ」を開催します。
+
+
+
+
