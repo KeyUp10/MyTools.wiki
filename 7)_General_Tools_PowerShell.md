@@ -29,5 +29,5 @@ notepad $profile
 ### 現在の PATH の値を確認する
 `$env:Path`
 
-### PATHをリスト形式で見やすくする
+### 環境変数PATHの値をリスト形式で表示する
 `$env:Path -split ";"`
