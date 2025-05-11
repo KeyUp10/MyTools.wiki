@@ -33,6 +33,7 @@
 [メモリーリーク](https://c-lang.sevendays-study.com/column-28.html)
 
 [令状のカナリア（Warrant Canary）とは](https://www.cloudflare.com/ja-jp/learning/privacy/what-is-warrant-canary/)
+
 令状のカナリアとは、サービスプロバイダーが行為を行っていないことを記述した公的な声明であり、
 サービスプロバイダーがその行為を行うよう法的命令を受けたが、その開示を禁止されている場合、声明は削除されます。
 
