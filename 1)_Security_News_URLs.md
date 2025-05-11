@@ -1,4 +1,8 @@
 ## JPCERT/CC
+[攻撃グループLazarusがネットワーク侵入後に使用するマルウェア(2020/08/31)](https://blogs.jpcert.or.jp/ja/2020/08/Lazarus_malware.html)
+
+[APTアクターの分類“中毒” ―Lazarus のサブグループ分類に見るアトリビューションの実務的課題―(2025/01/20)](https://blogs.jpcert.or.jp/ja/2025/01/grouping-lazarus-subgroups.html)
+
 [悪用する攻撃を国内でも確認 ～ Ivanti Connect Secure などに脆弱性（CVE-2025-22457）](https://scan.netsecurity.ne.jp/article/2025/04/09/52641.html)
 
 [Ivanti Connect Secureなどにおける脆弱性（CVE-2025-22457）に関する注意喚起](https://www.jpcert.or.jp/at/2025/at250008.html)
