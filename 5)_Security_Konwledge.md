@@ -43,5 +43,7 @@
 透明性レポートの最新版から令状のカナリアが消えた場合、
 その記述はもはや適用されないこと、言い換えれば、政府機関からカナリアに記載されたとおりの要請を受けたことを示します。
 
+[脆弱性対処の優先順位を決める"脱CVSS"のススメ](https://mnb.macnica.co.jp/2024/07/asm/priority.html)
+
 ## Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
