@@ -22,6 +22,7 @@ https://k-tai.watch.impress.co.jp/docs/news/2010059.html
 
 https://www.jssec.org/column/20250423.html
 (https://web.archive.org/web/20250424110321/https://www.jssec.org/column/20250423.html)
+(https://web.archive.org/web/20250427005219/https://www.jssec.org/column/20250423.html)
 
 【第1017回】もし偽基地局に遭遇したら　知識としての憶えておきたい対処方法
 
