@@ -53,3 +53,13 @@ ZDNet：最新の3Gと4GのLTEセルネットワークには、次世代のSting
 Stingrayは、一種の携帯基地局（IMSIキャッチャー）なりすまし装置だ。
 このデバイスは利用者の監視に使用されるもので、批判も多く、その実態はベールに包まれている。
 利用しているのはほぼ警察組織や法執行機関に限られ、（多くの場合令状なしで）無差別的に携帯電話ネットワークを監視するために使用されている。
+
+## Fortinet製FortiOSおよびFortiProxyにおける認証回避の脆弱性（CVE-2024-55591）に関する注意喚起
+
+https://scan.netsecurity.ne.jp/article/2025/05/13/52825.html
+
+https://www.jpcert.or.jp/at/2025/at250003.html
+
+https://www.ipa.go.jp/security/security-alert/2024/alert20250115.html
+
+https://www.fortiguard.com/psirt/FG-IR-24-535
