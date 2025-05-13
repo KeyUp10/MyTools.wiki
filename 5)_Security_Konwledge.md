@@ -17,6 +17,9 @@
 ## PowerDMARC
 [DMARCタグについて](https://powerdmarc.com/ja/what-are-dmarc-tags/)
 
+## IBM
+[共通脆弱性評価システム（CVSS）とは？](https://www.ibm.com/jp-ja/think/topics/cvss)
+
 ## その他
 [Alexaランキングとは（徹底解説）](https://kinsta.com/jp/blog/alexa-rank/)
 
