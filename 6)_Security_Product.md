@@ -55,3 +55,6 @@
 [Palo Alto Networks Security Advisories](https://security.paloaltonetworks.com/)
 
 [【PA】management_guide_20171103_v1.00.pdf](https://github.com/user-attachments/files/19899777/PA.management_guide_20171103_v1.00.pdf)
+
+# Rapid7
+[Rapid7](https://www.rapid7.com/)
