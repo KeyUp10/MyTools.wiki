@@ -20,6 +20,12 @@
 
 [CVEをサーチするツール](https://zenn.dev/nana/articles/29db73f84f144f)
 
+[Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+
+[CVEdetails.com](https://www.cvedetails.com/)
+
+[CVEdetails.com APIs](https://www.cvedetails.com/documentation/apis)
+
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
 
