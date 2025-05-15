@@ -48,5 +48,7 @@
 
 [脆弱性対処の優先順位を決める"脱CVSS"のススメ](https://mnb.macnica.co.jp/2024/07/asm/priority.html)
 
+[Multiple vulnerabilities in SonicWall SMA 100 series (FIXED)](https://www.rapid7.com/blog/post/2025/05/07/multiple-vulnerabilities-in-sonicwall-sma-100-series-2025/)
+
 ## Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
