@@ -10,6 +10,8 @@
 
 [PCのデータ消去](https://shopping.geocities.jp/lenovo/seo/articletop/pc/data-clear.html)
 
+![image](https://github.com/user-attachments/assets/7e3377b6-5c93-478e-943a-cd9dd0146b78)
+
 ### WindowsServer2019ローカライズ手順
 
 [WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
