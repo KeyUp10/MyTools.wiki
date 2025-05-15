@@ -5,6 +5,10 @@
 3. ENTERキーを押す。(フォルダ名とアイコンの形状が変わる)
 4. アイコンをダブルクリックすると、40種類におよぶ設定カテゴリが表示されたGodMode画面が表示される。
 
+[Windowsのデータ消去機能ではどこまで消去できる？](https://soho-jp.com/windows_function_dataerase/)
+![image](https://github.com/user-attachments/assets/8ba2ecad-279c-48c1-ab8e-6cd0661702c3)
+
+
 ### WindowsServer2019ローカライズ手順
 
 [WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
