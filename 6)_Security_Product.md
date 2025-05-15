@@ -58,3 +58,8 @@
 
 # Rapid7
 [Rapid7](https://www.rapid7.com/)
+
+# Red Hat
+[Red Hat Security Data API 1.0](https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0)
+
+[Chapter 5. Example Script](https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/example_script#example_script)
