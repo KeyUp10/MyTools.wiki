@@ -8,6 +8,7 @@
 [Windowsのデータ消去機能ではどこまで消去できる？](https://soho-jp.com/windows_function_dataerase/)
 ![image](https://github.com/user-attachments/assets/8ba2ecad-279c-48c1-ab8e-6cd0661702c3)
 
+[PCのデータ消去](https://shopping.geocities.jp/lenovo/seo/articletop/pc/data-clear.html)
 
 ### WindowsServer2019ローカライズ手順
 
