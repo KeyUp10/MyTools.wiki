@@ -5,6 +5,10 @@
 3. ENTERキーを押す。(フォルダ名とアイコンの形状が変わる)
 4. アイコンをダブルクリックすると、40種類におよぶ設定カテゴリが表示されたGodMode画面が表示される。
 
+### WindowsServer2019ローカライズ手順
+
+[WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
+
 [Windowsのデータ消去機能ではどこまで消去できる？](https://soho-jp.com/windows_function_dataerase/)
 ![image](https://github.com/user-attachments/assets/8ba2ecad-279c-48c1-ab8e-6cd0661702c3)
 
@@ -12,9 +16,8 @@
 
 ![image](https://github.com/user-attachments/assets/7e3377b6-5c93-478e-943a-cd9dd0146b78)
 
-### WindowsServer2019ローカライズ手順
+[パソコン操作のストレスを軽減、まずはWindowsのスタートメニューを整理しよう](https://xtech.nikkei.com/atcl/nxt/column/18/03163/041100001/)
 
-[WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
 
 # Office PowerPoint
 ## いつも隣にITのお仕事 
