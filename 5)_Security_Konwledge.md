@@ -53,6 +53,10 @@
 
 S3バケットを削除した後、数時間が経過すると、他のユーザーが同じバケット名で新たなバケットを作成できてしまうのがリスクの要因だ。攻撃者はこの仕組みを悪用する。削除済みのS3バケットのリンクを攻撃者が発見すると、攻撃者のAWSアカウントで同じ名前のバケットを再作成する。そこに不正なファイルを配置し、利用者がアクセスするのを待つ。Webサイトやアプリケーションからアクセスしたユーザーは、正規のファイルと誤認して、攻撃者が用意したマルウエアなど悪質なファイルをダウンロードしてしまう恐れがある。
 
+[LockBit2.0がグループポリシーで自身を拡散させる様子](https://www.youtube.com/watch?v=Co8mRfd0iPM)
+
+[LockBit2.0 の GUI が実際に動作する様子](https://www.youtube.com/watch?v=-LEKTd4rJTU)
+
 ## Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
