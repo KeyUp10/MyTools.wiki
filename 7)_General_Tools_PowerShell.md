@@ -3,6 +3,15 @@
 
 ![実行ポリシーについて2](https://github.com/user-attachments/assets/8f58bd3f-9987-4ad8-8ff9-45efaf2f511a)
 
+### PowerShellが実行できる状態
+![PowerShellが実行できる状態2](https://github.com/user-attachments/assets/d278f446-775c-4f1c-989b-65934ca3c81c)
+
+### PowerShellが実行できない状態
+![PowerShellが実行できない状態2](https://github.com/user-attachments/assets/fa8ad96e-8380-41fc-ae76-8b04d051e7eb)
+
+## 【Set-ExecutionPolicy】PowerShellで実行ポリシーを変更する方法
+[【Set-ExecutionPolicy】PowerShellで実行ポリシーを変更する方法](https://cheshire-wara.com/powershell/ps-cmdlets/sequrity/set-executionpolicy/)
+
 ## x86有とx86無の違い
 ![PowerShellの32ビット版64ビット版の見分け方について](https://github.com/user-attachments/assets/3a6aa867-a5b5-4f16-b97c-7c0a73b40ed6)
 
@@ -10,6 +19,7 @@
 ![比較演算子](https://github.com/user-attachments/assets/e69d20bd-6eb7-4951-80d2-274008638479)
 
 ## PowerShell関数
+### プロファイルについて
 ![PowerShellを簡単に実行する方法](https://github.com/user-attachments/assets/9eadef79-3b85-4382-a8d5-46e6881e1692)
 
 ### プロファイルを作成する
@@ -17,6 +27,9 @@ New-item -type file -force $profile
 
 ### プロファイルを編集する(プロファイルをメモ帳で開く)
 notepad $profile
+
+### PowerShell起動時に自動で読み込む関数を記載する領域について
+![PowerShell起動時に自動で読み込む関数を記載する領域について2](https://github.com/user-attachments/assets/78c21169-f11d-4c38-b2c8-253132f804ac)
 
 ## Tips
 ### DMARCポリシーが設定されているかどうかを確認する
