@@ -75,9 +75,8 @@ Get-NetAdapter
 ### TPMの設定を確認する
 Get-Tpm
 
-### 仮想スイッチ名を確認する
+### 仮想スイッチの詳細情報を取得する
 Get-VMSwitch -Name "(仮想スイッチ名)" | fl
 
-or
-
+### 仮想スイッチに関連するNICチーミングの情報を取得する
 Get-VMSwitchTeam -Name "(仮想スイッチ名)" | fl
