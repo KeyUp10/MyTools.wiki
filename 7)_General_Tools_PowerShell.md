@@ -44,3 +44,38 @@ notepad $profile
 
 ### 環境変数PATHの値をリスト形式で表示する
 `$env:Path -split ";"`
+
+### 曜日を取得する
+(get-date).DayOfWeek
+
+### 日時を取得する
+Get-Date
+
+### ファイルのシンボリックリンクを作成する
+New-Item -ItemType SymbolicLink -Path 【】 -Value 【】
+
+### ファイルのシンボリックリンクを削除する
+del 【】
+
+### フォルダのシンボリックリンクを作成する
+New-Item -Type SymbolicLink -Path 【】 -Value 【】
+
+### フォルダのシンボリックリンクを削除する
+(Get-Item 【】).Delete()
+
+### Hash値(SHA256)を取得する
+Get-FileHash 'HogeHoge.EXE'
+
+### コンピュータまたはGPOの6to4設定を取得する
+Get-Net6to4Configuration
+
+### コンピュータに搭載されている全ての可視ネットワークアダプタの情報を取得する
+Get-NetAdapter
+
+### TPMの設定を確認する
+Get-Tpm
+
+### 仮想スイッチ名を確認する
+Get-VMSwitch -Name "(仮想スイッチ名)" | fl 
+or
+Get-VMSwitchTeam -Name "(仮想スイッチ名)" | fl
