@@ -9,7 +9,7 @@
 ### PowerShellが実行できない状態
 ![PowerShellが実行できない状態2](https://github.com/user-attachments/assets/fa8ad96e-8380-41fc-ae76-8b04d051e7eb)
 
-## 【Set-ExecutionPolicy】PowerShellで実行ポリシーを変更する方法
+### 【Set-ExecutionPolicy】PowerShellで実行ポリシーを変更する方法
 [【Set-ExecutionPolicy】PowerShellで実行ポリシーを変更する方法](https://cheshire-wara.com/powershell/ps-cmdlets/sequrity/set-executionpolicy/)
 
 ## x86有とx86無の違い
