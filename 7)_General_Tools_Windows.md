@@ -18,6 +18,7 @@
 
 [パソコン操作のストレスを軽減、まずはWindowsのスタートメニューを整理しよう](https://xtech.nikkei.com/atcl/nxt/column/18/03163/041100001/)
 
+[Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/)
 
 # Office PowerPoint
 ## いつも隣にITのお仕事 
