@@ -76,6 +76,8 @@ Get-NetAdapter
 Get-Tpm
 
 ### 仮想スイッチ名を確認する
-Get-VMSwitch -Name "(仮想スイッチ名)" | fl 
+Get-VMSwitch -Name "(仮想スイッチ名)" | fl
+
 or
+
 Get-VMSwitchTeam -Name "(仮想スイッチ名)" | fl
