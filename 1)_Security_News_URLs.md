@@ -56,6 +56,9 @@
 ＪＣ３では、都道府県警察から委嘱を受けたサイバー防犯ボランティア等に対し、フィッシングサイトテイクダウン支援ツール「Predator」を提供しております。
 この度、同ツールを使用したテイクダウン数を競う「第２回フィッシングサイト撲滅チャレンジカップ」を開催します。
 
+## Microsoft
+[Booking.com なりすましフィッシング攻撃 ～ Microsoft 分析](https://scan.netsecurity.ne.jp/article/2025/04/15/52678.html)
 
-
-
+## CHECK POINT
+[PDF の武器化によるサイバー攻撃 注意呼びかけ](https://scan.netsecurity.ne.jp/article/2025/05/16/52854.html)
+[The Weaponization of PDFs : 68% of Cyber attacks begin in your inbox, with 22% of these hiding in PDFs](https://blog.checkpoint.com/research/the-weaponization-of-pdfs-68-of-cyberattacks-begin-in-your-inbox-with-22-of-these-hiding-in-pdfs/)
