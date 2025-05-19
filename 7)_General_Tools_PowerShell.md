@@ -12,10 +12,10 @@
 ### 【Set-ExecutionPolicy】PowerShellで実行ポリシーを変更する方法
 [【Set-ExecutionPolicy】PowerShellで実行ポリシーを変更する方法](https://cheshire-wara.com/powershell/ps-cmdlets/sequrity/set-executionpolicy/)
 
-## x86有とx86無の違い
+### x86有とx86無の違い
 ![PowerShellの32ビット版64ビット版の見分け方について](https://github.com/user-attachments/assets/3a6aa867-a5b5-4f16-b97c-7c0a73b40ed6)
 
-## 【PowerShell】を扱う上でのコツ,
+### 【PowerShell】を扱う上でのコツ
 [where-objectとselect-object](https://milestone-of-se.nesuke.com/sv-basic/windows-basic/powershell-object/)
 
 ## 比較演算子
