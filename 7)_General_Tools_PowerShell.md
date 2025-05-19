@@ -15,6 +15,9 @@
 ## x86有とx86無の違い
 ![PowerShellの32ビット版64ビット版の見分け方について](https://github.com/user-attachments/assets/3a6aa867-a5b5-4f16-b97c-7c0a73b40ed6)
 
+## 【PowerShell】を扱う上でのコツ,
+[where-objectとselect-object](https://milestone-of-se.nesuke.com/sv-basic/windows-basic/powershell-object/)
+
 ## 比較演算子
 ![比較演算子](https://github.com/user-attachments/assets/e69d20bd-6eb7-4951-80d2-274008638479)
 
