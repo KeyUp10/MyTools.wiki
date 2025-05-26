@@ -84,7 +84,7 @@ Get-VMSwitch -Name "(仮想スイッチ名)" | fl
 ### 仮想スイッチに関連するNICチーミングの情報を取得する
 Get-VMSwitchTeam -Name "(仮想スイッチ名)" | fl
 
-### UUIDを取得する方法
+### UUIDを取得する
 1. **WMICを使用する方法（古い方法）**
    ```powershell
    wmic path win32_computersystemproduct get UUID
