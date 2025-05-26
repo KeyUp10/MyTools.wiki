@@ -103,3 +103,6 @@ Get-VMSwitchTeam -Name "(仮想スイッチ名)" | fl
    (Get-CimInstance -ClassName Win32_ComputerSystemProduct).UUID
    ```
    - `Get-CimInstance`は`Get-WmiObject`の後継であり、より新しいPowerShell環境で推奨されます。
+
+### Windowsのライセンスを取得する
+(Get-WmiObject -query 'select * from SoftwareLicensingService').OA3xOriginalProductKey
