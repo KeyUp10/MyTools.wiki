@@ -25,5 +25,3 @@ Welcome to the MyTools wiki!
 7)_General_Tools_Windows
 
 8)_Security_Tools
-
-![IMG_20160220_120803](https://github.com/user-attachments/assets/7ad7d492-6c2a-4e0f-9bfe-84274b049751)
