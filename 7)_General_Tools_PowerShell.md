@@ -25,6 +25,12 @@
 ### プロファイルについて
 ![PowerShellを簡単に実行する方法](https://github.com/user-attachments/assets/9eadef79-3b85-4382-a8d5-46e6881e1692)
 
+### PowerShellのスクリプト実行ポリシーを変更する
+Set-ExecutionPolicy -Scope CurrentUser Bypass
+
+### PowerShellのスクリプトの実行を禁止する
+Set-ExecutionPolicy -Scope CurrentUser Restricted
+
 ### プロファイルを作成する
 New-item -type file -force $profile
 
