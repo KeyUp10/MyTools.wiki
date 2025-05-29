@@ -56,6 +56,22 @@
 
 [【PA】management_guide_20171103_v1.00.pdf](https://github.com/user-attachments/files/19899777/PA.management_guide_20171103_v1.00.pdf)
 
+https://www.netone-pa.co.jp/solution/security/paloalto-prisma-access/
+https://www.macnica.co.jp/business/dx/manufacturers//feature_03.html
+https://www.hitachi-solutions.co.jp/paloalto/products/cloud/wildfire.html
+https://hirotanoblog.com/paloalto-wildfire/4502/★
+https://doc.cloud.global.fujitsu.com/lib/iaas/jp/cdp/paloalto_gui/
+https://www.iij.ad.jp/biz/mfw/pa/★
+https://jscom.jp/paloalto/wildfire/★
+https://csps.hitachi-solutions.co.jp/paloalto/faq/faq.html
+https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A31.html
+https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A41.html
+https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A42.html
+https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A58.html
+https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A86.html
+https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A85.html
+https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A40.html
+
 # Rapid7
 [Rapid7](https://www.rapid7.com/)
 
