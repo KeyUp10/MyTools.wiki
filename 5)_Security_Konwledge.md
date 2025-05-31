@@ -66,6 +66,29 @@ S3バケットを削除した後、数時間が経過すると、他のユーザ
 
 [LockBit2.0 の GUI が実際に動作する様子(YouTube動画)(※広告に注意)](https://www.youtube.com/watch?v=-LEKTd4rJTU)
 
+[GUIDとUUIDの違い](https://tex2e.github.io/blog/protocol/uuid-and-guid)
+
+GUID（Globally Unique Identifier）とUUID（Universally Unique Identifier）は、どちらも128ビットの一意識別子ですが、以下のような違いがあります。
+1. **定義と標準化**
+   - **UUID** は、RFC 4122で定義された標準的な識別子であり、広く使用されています。
+   - **GUID** は、Microsoftが提唱した識別子であり、Windows環境で特に使われます。
+
+2. **表記の違い**
+   - **UUID** は通常、小文字で表記されます（例: `f700105f-0037-47b6-816a-594b08b43c6d`）。
+   - **GUID** は大文字で表記されることが多い（例: `3297F0F2-35D3-4231-919D-1CFCF4035975`）。
+
+3. **バージョンと生成方法**
+   - **UUID** にはバージョン1～5があり、MACアドレスやタイムスタンプを利用するもの、乱数を使うものなど、異なる生成方法があります。
+   - **GUID** はUUIDのバージョン4（乱数ベース）とほぼ同じ方法で生成されることが多い。
+
+**実際の用途**
+- **UUID** は、データベースの主キーや分散システムでの識別子として広く利用されます。
+- **GUID** は、WindowsのレジストリキーやCOMオブジェクトの識別子としてよく使われます。
+
+つまり、技術的にはUUIDとGUIDはほぼ同じものですが、**GUIDはMicrosoftの実装に特化した名称**であり、**UUIDはより汎用的な識別子**として使われています。
+
+どちらを使うべきかは、環境や用途によりますが、Windows環境ではGUID、その他のシステムではUUIDが一般的です。
+
 ## Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
