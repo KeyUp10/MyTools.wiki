@@ -25,45 +25,10 @@
 ### プロファイルについて
 ![PowerShellを簡単に実行する方法](https://github.com/user-attachments/assets/9eadef79-3b85-4382-a8d5-46e6881e1692)
 
-### Microsoft Defender ウイルス対策の状態を確認する
-Get-MpComputerStatus
+### PowerShell起動時に自動で読み込む関数を記載する領域について
+![PowerShell起動時に自動で読み込む関数を記載する領域について2](https://github.com/user-attachments/assets/78c21169-f11d-4c38-b2c8-253132f804ac)
 
-[AMRunningMode]
-
-通常: 
-Microsoft Defender ウイルス対策がアクティブ モードで実行されている
-
-パッシブモード: 
-Microsoft Defenderウイルス対策が実行されているが、デバイス上の主要なウイルス対策/マルウェア対策製品ではないことを意味します。
-Microsoft Defender for Endpoint にオンボードされており、特定の要件を満たすデバイスでのみ使用できます。
-
-EDRブロックモード:
-Microsoft Defender ウイルス対策が実行されており、
-Microsoft Defender for Endpoint の機能であるブロック モードでのエンドポイントの検知と応答 (EDR) が有効になっていることを意味します。
-
-SxS パッシブ モード:
-Microsoft Defenderウイルス対策が別のウイルス対策/マルウェア対策製品と共に実行されていることを意味し、限定的な定期的なスキャンが使用されます。
-
-### 新しいGUIDを生成する
-[Guid]::NewGuid()
-このコードを実行すると、新しいGUID（グローバル一意識別子）が生成されます。
-
-### 既存のGUIDを文字列として利用する
-$guid = [Guid]::NewGuid()
-$guid.ToString()
-GUIDを文字列として取得したい場合は、このコードを実行します。
-
-### マシン固有のGUIDを確認する（WindowsのインストールID）
-Get-WmiObject -Class Win32_OperatingSystem | Select-Object -ExpandProperty SerialNumber
-このコマンドを実行すると、WindowsのインストールID（シリアル番号）が表示されます。これは一意の識別子の一種です。
-
-### ネットワークアダプタのGUIDを取得する
-Get-NetAdapter | Select-Object Name, InterfaceGuid
-このコマンドを実行すると、ネットワークアダプタに関連付けられたGUIDが確認できます。
-
-### Windowsシステムに関する情報からUUID（GUIDの一種）を取得
-Get-WmiObject -Class Win32_ComputerSystemProduct | Select-Object -ExpandProperty UUID
-このコマンドを実行すると、システムのUUID（Universally Unique Identifier）が取得できます。
+## Tips
 
 ### PowerShellのスクリプト実行ポリシーを変更する
 Set-ExecutionPolicy -Scope CurrentUser Bypass
@@ -77,10 +42,6 @@ New-item -type file -force $profile
 ### プロファイルを編集する(プロファイルをメモ帳で開く)
 notepad $profile
 
-### PowerShell起動時に自動で読み込む関数を記載する領域について
-![PowerShell起動時に自動で読み込む関数を記載する領域について2](https://github.com/user-attachments/assets/78c21169-f11d-4c38-b2c8-253132f804ac)
-
-## Tips
 ### DMARCポリシーが設定されているかどうかを確認する
 `nslookup -type=txt _dmarc.example.com`
 
@@ -130,6 +91,15 @@ Get-VMSwitch -Name "(仮想スイッチ名)" | fl
 ### 仮想スイッチに関連するNICチーミングの情報を取得する
 Get-VMSwitchTeam -Name "(仮想スイッチ名)" | fl
 
+
+
+
+
+
+
+
+
+
 ### UUIDを取得する
 1. **WMICを使用する方法（古い方法）**
    ```powershell
@@ -150,5 +120,45 @@ Get-VMSwitchTeam -Name "(仮想スイッチ名)" | fl
    ```
    - `Get-CimInstance`は`Get-WmiObject`の後継であり、より新しいPowerShell環境で推奨されます。
 
+### 新しいGUIDを生成する
+[Guid]::NewGuid()
+このコードを実行すると、新しいGUID（グローバル一意識別子）が生成されます。
+
+### 既存のGUIDを文字列として利用する
+$guid = [Guid]::NewGuid()
+$guid.ToString()
+GUIDを文字列として取得したい場合は、このコードを実行します。
+
+### マシン固有のGUIDを確認する（WindowsのインストールID）
+Get-WmiObject -Class Win32_OperatingSystem | Select-Object -ExpandProperty SerialNumber
+このコマンドを実行すると、WindowsのインストールID（シリアル番号）が表示されます。これは一意の識別子の一種です。
+
+### ネットワークアダプタのGUIDを取得する
+Get-NetAdapter | Select-Object Name, InterfaceGuid
+このコマンドを実行すると、ネットワークアダプタに関連付けられたGUIDが確認できます。
+
+### Windowsシステムに関する情報からUUID（GUIDの一種）を取得
+Get-WmiObject -Class Win32_ComputerSystemProduct | Select-Object -ExpandProperty UUID
+このコマンドを実行すると、システムのUUID（Universally Unique Identifier）が取得できます。
+
 ### Windowsのライセンスを取得する
 (Get-WmiObject -query 'select * from SoftwareLicensingService').OA3xOriginalProductKey
+
+### Microsoft Defender ウイルス対策の状態を確認する
+Get-MpComputerStatus
+
+[AMRunningMode]
+
+通常: 
+Microsoft Defender ウイルス対策がアクティブ モードで実行されている
+
+パッシブモード: 
+Microsoft Defenderウイルス対策が実行されているが、デバイス上の主要なウイルス対策/マルウェア対策製品ではないことを意味します。
+Microsoft Defender for Endpoint にオンボードされており、特定の要件を満たすデバイスでのみ使用できます。
+
+EDRブロックモード:
+Microsoft Defender ウイルス対策が実行されており、
+Microsoft Defender for Endpoint の機能であるブロック モードでのエンドポイントの検知と応答 (EDR) が有効になっていることを意味します。
+
+SxS パッシブ モード:
+Microsoft Defenderウイルス対策が別のウイルス対策/マルウェア対策製品と共に実行されていることを意味し、限定的な定期的なスキャンが使用されます。
