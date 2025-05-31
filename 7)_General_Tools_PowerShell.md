@@ -44,6 +44,27 @@ Microsoft Defender for Endpoint の機能であるブロック モードでの�
 SxS パッシブ モード:
 Microsoft Defenderウイルス対策が別のウイルス対策/マルウェア対策製品と共に実行されていることを意味し、限定的な定期的なスキャンが使用されます。
 
+### 新しいGUIDを生成する
+[Guid]::NewGuid()
+このコードを実行すると、新しいGUID（グローバル一意識別子）が生成されます。
+
+### 既存のGUIDを文字列として利用する
+$guid = [Guid]::NewGuid()
+$guid.ToString()
+GUIDを文字列として取得したい場合は、このコードを実行します。
+
+### マシン固有のGUIDを確認する（WindowsのインストールID）
+Get-WmiObject -Class Win32_OperatingSystem | Select-Object -ExpandProperty SerialNumber
+このコマンドを実行すると、WindowsのインストールID（シリアル番号）が表示されます。これは一意の識別子の一種です。
+
+### ネットワークアダプタのGUIDを取得する
+Get-NetAdapter | Select-Object Name, InterfaceGuid
+このコマンドを実行すると、ネットワークアダプタに関連付けられたGUIDが確認できます。
+
+### Windowsシステムに関する情報からUUID（GUIDの一種）を取得
+Get-WmiObject -Class Win32_ComputerSystemProduct | Select-Object -ExpandProperty UUID
+このコマンドを実行すると、システムのUUID（Universally Unique Identifier）が取得できます。
+
 ### PowerShellのスクリプト実行ポリシーを変更する
 Set-ExecutionPolicy -Scope CurrentUser Bypass
 
