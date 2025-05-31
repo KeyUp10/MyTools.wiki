@@ -28,6 +28,22 @@
 ### Microsoft Defender ウイルス対策の状態を確認する
 Get-MpComputerStatus
 
+[AMRunningMode]
+
+通常: 
+Microsoft Defender ウイルス対策がアクティブ モードで実行されている
+
+パッシブモード: 
+Microsoft Defenderウイルス対策が実行されているが、デバイス上の主要なウイルス対策/マルウェア対策製品ではないことを意味します。
+Microsoft Defender for Endpoint にオンボードされており、特定の要件を満たすデバイスでのみ使用できます。
+
+EDRブロックモード:
+Microsoft Defender ウイルス対策が実行されており、
+Microsoft Defender for Endpoint の機能であるブロック モードでのエンドポイントの検知と応答 (EDR) が有効になっていることを意味します。
+
+SxS パッシブ モード:
+Microsoft Defenderウイルス対策が別のウイルス対策/マルウェア対策製品と共に実行されていることを意味し、限定的な定期的なスキャンが使用されます。
+
 ### PowerShellのスクリプト実行ポリシーを変更する
 Set-ExecutionPolicy -Scope CurrentUser Bypass
 
