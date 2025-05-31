@@ -1,3 +1,6 @@
+## PowerShellを扱う上でのコツ
+[where-objectとselect-object](https://milestone-of-se.nesuke.com/sv-basic/windows-basic/powershell-object/)
+
 ## 実行ポリシー
 ![実行ポリシーについて1](https://github.com/user-attachments/assets/4b5322fe-63a3-4e41-b558-8e48b4d0a57a)
 
@@ -15,9 +18,6 @@
 ### x86有とx86無の違い
 ![PowerShellの32ビット版64ビット版の見分け方について](https://github.com/user-attachments/assets/3a6aa867-a5b5-4f16-b97c-7c0a73b40ed6)
 
-### 【PowerShell】を扱う上でのコツ
-[where-objectとselect-object](https://milestone-of-se.nesuke.com/sv-basic/windows-basic/powershell-object/)
-
 ## 比較演算子
 ![比較演算子](https://github.com/user-attachments/assets/e69d20bd-6eb7-4951-80d2-274008638479)
 
@@ -29,7 +29,6 @@
 ![PowerShell起動時に自動で読み込む関数を記載する領域について2](https://github.com/user-attachments/assets/78c21169-f11d-4c38-b2c8-253132f804ac)
 
 ## Tips
-
 ### PowerShellのスクリプト実行ポリシーを変更する
 Set-ExecutionPolicy -Scope CurrentUser Bypass
 
@@ -131,14 +130,17 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
 
 ### マシン固有のGUIDを確認する（WindowsのインストールID）
 Get-WmiObject -Class Win32_OperatingSystem | Select-Object -ExpandProperty SerialNumber
+
 このコマンドを実行すると、WindowsのインストールID（シリアル番号）が表示されます。これは一意の識別子の一種です。
 
 ### ネットワークアダプタのGUIDを取得する
 Get-NetAdapter | Select-Object Name, InterfaceGuid
+
 このコマンドを実行すると、ネットワークアダプタに関連付けられたGUIDが確認できます。
 
 ### Windowsシステムに関する情報からUUID（GUIDの一種）を取得
 Get-WmiObject -Class Win32_ComputerSystemProduct | Select-Object -ExpandProperty UUID
+
 このコマンドを実行すると、システムのUUID（Universally Unique Identifier）が取得できます。
 
 ### Windowsのライセンスを取得する
