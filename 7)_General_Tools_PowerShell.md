@@ -25,6 +25,9 @@
 ### プロファイルについて
 ![PowerShellを簡単に実行する方法](https://github.com/user-attachments/assets/9eadef79-3b85-4382-a8d5-46e6881e1692)
 
+### Microsoft Defender ウイルス対策の状態を確認する
+Get-MpComputerStatus
+
 ### PowerShellのスクリプト実行ポリシーを変更する
 Set-ExecutionPolicy -Scope CurrentUser Bypass
 
