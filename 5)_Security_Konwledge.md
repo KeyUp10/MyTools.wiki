@@ -130,3 +130,11 @@ It is also necessary to prepare a response plan in order to identify the DDoS at
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
 [Multiple vulnerabilities in SonicWall SMA 100 series (FIXED)](https://www.rapid7.com/blog/post/2025/05/07/multiple-vulnerabilities-in-sonicwall-sma-100-series-2025/)
+
+[Wallarm/Wallarm Documentation/Attack and Vulnerability Types](https://docs.wallarm.com/attacks-vulns-list/)
+
+Attack types
+
+Input validation attacks
+
+Behavioral attacks
