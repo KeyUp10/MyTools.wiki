@@ -2,3 +2,4 @@
 ## [The Register](https://www.theregister.com/)
 ## [ScanNetSecurity](https://scan.netsecurity.ne.jp/)
 ## [piyolog](https://piyolog.hatenadiary.jp/)
+## [Security GO、その他レポート、Webページ、注目記事](https://visit.trendmicro.com/OTQ1LUNYRC0wNjIAAAGXLdd9S5eGXD8nJetqbc3tpLSh2QLfYY-OgAcE_RL7S2qI5nowqXGW_PzBo7HfraXBk7FMUxA=)
