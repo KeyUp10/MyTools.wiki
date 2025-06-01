@@ -89,6 +89,35 @@ GUID（Globally Unique Identifier）とUUID（Universally Unique Identifier）�
 
 どちらを使うべきかは、環境や用途によりますが、Windows環境ではGUID、その他のシステムではUUIDが一般的です。
 
+ランサムウェア攻撃への対策
+・アタックサーフェス管理：自組織の情報資産の棚卸、侵入ポイントの点検、脆弱性評価とそれに基づく対策強化（VPN機器に修正プログラムを迅速に適用するなど）
+・ゼロトラストの導入：組織内のデバイス、ユーザアカウント、ネットワークを監視して、認証・認可を⾏い、アクセスを制御する
+・攻撃者の侵入や内部活動などを迅速に検知・対応できるソリューションの導入（EDR、XDRなど）
+・フィッシング攻撃やソーシャル・エンジニアリングの手口などについての従業員トレーニング
+
+DDoS攻撃への対策
+https://visit.trendmicro.com/OTQ1LUNYRC0wNjIAAAGXLdd9S3aELi21Hv9HdUSmCX1XPuOXYn2qBDqGNXT_BBvctJR_Bs82Lml5WmTccdB0gm5_uS0=
+・IPアドレスによるアクセス制限（攻撃元のIPアドレスを特定し、アクセス制限を行うことで、DDoS攻撃の影響を緩和できる）
+・DDoS対策サービスの活用（インターネットサービスプロバイダやクラウドサービスを提供している企業などの提供サービスを利用）
+・CDNの利用（CDN（コンテンツデリバリーネットワーク）により攻撃トラフィックがサーバに到達する前に分散され、攻撃を緩和できる）
+
+Mitigation of DDoS attacks
+https://docs.wallarm.com/admin-en/configuration-guides/protecting-against-ddos/
+Since DDoS attacks can take many different forms and target different OSI layers, single measures are not effective, it is important to use a combination of measures to provide comprehensive protection against DDoS attacks.
+
+Internet Service Providers and Cloud Service Providers usually provide the first line of L3-L4 DDoS attack defense. As for high-severity L3-L4 DDoS attacks, additional mitigation tools are required, e.g.:
+The DDoS attack that generates traffic at a rate of 1 Gbps or more may require specialized DDoS protection services for traffic scrubbing. Traffic scrubbing is a technique for routing traffic through a third-party service that filters out all malicious traffic and transfers to your service only legitimate requests. As an additional protection measure against L3-L4 DDoS attacks you can also use the solutions like NGFW.
+
+L7 DDoS attacks, also known as "application layer" attacks, are more targeted and sophisticated than L3-L4 attacks. Typically, L7 DDoS attacks are aimed at peculiarities of attacked applications and they can be difficult to distinguish from legitimate traffic. For protection against L7 DDoS attacks, use WAAP or specialized Anti-DDoS solutions that analyze traffic on application layer. It is also recommended to configure the API Gateway or WEB server to be able to handle peak loads.
+
+When choosing protection measures, carefully evaluate the needs and resources of an organization based on the following factors:
+
+Type of attacks
+Volume of attacks
+Complexity of a web application or API, and costs
+
+It is also necessary to prepare a response plan in order to identify the DDoS attack as soon as possible and take timely countermeasures to mitigate them.
+
 ## Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
