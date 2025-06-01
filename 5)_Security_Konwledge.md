@@ -91,18 +91,26 @@ GUID（Globally Unique Identifier）とUUID（Universally Unique Identifier）�
 
 ランサムウェア攻撃への対策
 ・アタックサーフェス管理：自組織の情報資産の棚卸、侵入ポイントの点検、脆弱性評価とそれに基づく対策強化（VPN機器に修正プログラムを迅速に適用するなど）
+
 ・ゼロトラストの導入：組織内のデバイス、ユーザアカウント、ネットワークを監視して、認証・認可を⾏い、アクセスを制御する
+
 ・攻撃者の侵入や内部活動などを迅速に検知・対応できるソリューションの導入（EDR、XDRなど）
+
 ・フィッシング攻撃やソーシャル・エンジニアリングの手口などについての従業員トレーニング
 
 DDoS攻撃への対策
+
 https://visit.trendmicro.com/OTQ1LUNYRC0wNjIAAAGXLdd9S3aELi21Hv9HdUSmCX1XPuOXYn2qBDqGNXT_BBvctJR_Bs82Lml5WmTccdB0gm5_uS0=
+
 ・IPアドレスによるアクセス制限（攻撃元のIPアドレスを特定し、アクセス制限を行うことで、DDoS攻撃の影響を緩和できる）
+
 ・DDoS対策サービスの活用（インターネットサービスプロバイダやクラウドサービスを提供している企業などの提供サービスを利用）
+
 ・CDNの利用（CDN（コンテンツデリバリーネットワーク）により攻撃トラフィックがサーバに到達する前に分散され、攻撃を緩和できる）
 
-Mitigation of DDoS attacks
 https://docs.wallarm.com/admin-en/configuration-guides/protecting-against-ddos/
+
+Mitigation of DDoS attacks
 Since DDoS attacks can take many different forms and target different OSI layers, single measures are not effective, it is important to use a combination of measures to provide comprehensive protection against DDoS attacks.
 
 Internet Service Providers and Cloud Service Providers usually provide the first line of L3-L4 DDoS attack defense. As for high-severity L3-L4 DDoS attacks, additional mitigation tools are required, e.g.:
