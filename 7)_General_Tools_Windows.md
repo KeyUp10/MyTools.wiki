@@ -1,4 +1,5 @@
 # Windows OS
+### GodMode
 [「Windows 10」の隠し機能「GodMode」を使えるようにする方法](https://japan.zdnet.com/article/35070320/)
 1. 「Windows 10」のデスクトップ上で右クリックし、「New > Folder」（「新規作成(X) > フォルダー(F)」）を選択する。
 2. フォルダ名として「GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}」を入力する。
@@ -61,6 +62,10 @@ Teamsのリンクを鍵付きにする
 
 この方法で、Teams会議のリンクを鍵付きにし、許可されたユーザーのみが参加できるようになります。  
 [Microsoftの公式サポート](https://support.microsoft.com/ja-jp/office/microsoft-teams%E3%81%A7%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%BE%E3%81%9F%E3%81%AF%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B-11b0de3b-9288-4cb4-bc49-795e7028296f)
+
+## タスクスケジューラを使用して指定した時刻にエクスプローラで所定のフォルダを開く(例: C:\Users\Documentsフォルダを開く)
+- 「プログラム/スクリプト」: explorer.exe
+- 「引数の追加」: C:\Users\Documents
 
 # Office PowerPoint
 ## いつも隣にITのお仕事 
