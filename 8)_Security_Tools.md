@@ -7,6 +7,39 @@
 
 [SHODAN](https://www.shodan.io/)
 
+一般的なWeb検索（Googleなどを用いて検索）ではヒットしないような、インターネットに接続されているデバイスを検索できる検索エンジンです。
+公開されているサーバやIoT機器のポート番号やIPアドレス、位置情報などを収集しています。脆弱性情報やアクセス制御の確認などに用いることができます。
+
+[Maltego](https://www.maltego.com/)
+
+データの関連付けとビジュアル分析を行うツールで、
+人物、グループ、組織、Webサイト、インターネットインフラ、社会ネットワークなどの関連性を視覚的にマッピングできます。
+複雑な関連性の可視化ができるため、情報を結びつけた全体像を理解するうえで役立ちます。
+
+[Google Dorks（Google検索の高度なコマンド利用）](https://www.wallarm.com/jp/what/google-dork-concepts-and-commands)
+
+[Google Hack](https://www.wallarm.com/what/what-is-a-google-hack)
+
+Googleが提供している検索機能は高度なコマンドを組み合わせることで、通常の検索では得られない詳細な情報や特定のデータを効率的に抽出できます。
+そのような検索機能の使い方は「Google Dorks」と呼ばれており、インデックスされた情報が検索結果に表示されます。
+この機能を利用することで自組織が公開すべきでない情報を誤って公開していないかを確認できます。
+
+cache:		特定のWebページのGoogleによるキャッシュバージョンを表示(例: 「」)
+
+filetype:	特定のファイル形式のドキュメントを表示(例: 「filetype: PDF inurl: 能動的サイバー防御」)
+
+imagesize:	特定サイズの画像を表示(例: 「」)
+
+site:		特定のWebサイト限定で表示(例: 「site: go.jp 能動的サイバー防御」)
+
+inurl:		URL内に特定の単語が含まれるページを表示(例: 「inurl: 能動的サイバー防御」)
+
+intitle:	ページのタイトルに特定の単語が含まれるウェブページを表示(例: 「intitle: 能動的サイバー防御」)
+
+Googleハッキング手法
+キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。
+例：[file type: csv site:za budget]。結果を得るには、記載順を守ることが大切です。
+
 [SPFレコードチェッカーツール](https://powerdmarc.com/ja/spf-record-lookup/)
 
 [DKIMチェッカーツール](https://powerdmarc.com/ja/dkim-record-lookup/)
