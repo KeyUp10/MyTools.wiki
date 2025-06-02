@@ -126,6 +126,34 @@ Complexity of a web application or API, and costs
 
 It is also necessary to prepare a response plan in order to identify the DDoS attack as soon as possible and take timely countermeasures to mitigate them.
 
+【タイトル】OWASP TOP 10 の紹介
+【内容】情報ソース：https://owasp.org/Top10/ja/
+
+【タイトル】OWASP Application Security Verification Standard の紹介
+【内容】情報ソース：https://owasp.org/www-project-application-security-verification-standard/
+【タイトル】OWASP Zed Attack Proxy の紹介
+【内容】情報ソース：https://owasp.org/www-project-zap/
+
+■初めに
+初回より、OWASP（Open Web Application Security Project）のドキュメントの紹介をしておりますが、今回より「OWASP Zed Attack Proxy（OWASP ZAP）」をご紹介します。
+なお、「OWASP Zed Attack Proxy（OWASP ZAP）」については、複数回に分けてご紹介致します。
+
+■OWASP Zed Attack Proxy について
+「OWASP Zed Attack Proxy（OWASP ZAP）」は、OWASPが提供しているのWebアプリケーションの脆弱性スキャナとなります。
+
+下記のURLよりダウンロードが可能です。
+https://www.zaproxy.org/download/
+
+Windows、Linux、macOSに対応しています。ただし、実行にはJavaが必要になりますので、別途Javaをインストールする必要があります。
+
+【タイトル】OWASP Top 10 Proactive Controlsの紹介
+【内容】情報ソース：https://owasp.org/www-project-proactive-controls/v3/en/0x02-about-project
+
+■初めに
+前回、Webアプリケーションのセキュリティに特化した最も重大な10のリスクを提示している「OWASP TOP 10」をご紹介致しました。
+その「OWASP TOP 10」に対して何をすべきかを考える上で役立つものが、今回紹介の「OWASP Top 10 Proactive Controls」となります。
+例えば、「OWASP TOP 10」の「A01:2021 – アクセス制御の不備」に対して、参考資料としてリンクされているのが、「OWASP Top 10 Proactive Controls」の「C7: Enforce Access Controls」です。
+
 ## Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
