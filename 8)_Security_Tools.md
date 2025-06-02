@@ -16,6 +16,12 @@
 人物、グループ、組織、Webサイト、インターネットインフラ、社会ネットワークなどの関連性を視覚的にマッピングできます。
 複雑な関連性の可視化ができるため、情報を結びつけた全体像を理解するうえで役立ちます。
 
+[Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
+
+[「Google Hacking（グーグル ハッキング）」とは](https://atmarkit.itmedia.co.jp/ait/articles/1605/20/news026.html)
+
+[Google Hacking Database – ハック向けGoogleキーワード集](https://web.archive.org/web/20150524142458/http://developer.cybozu.co.jp/akky/2007/03/google-hacking-database/)
+
 [Google Dorks（Google検索の高度なコマンド利用）](https://www.wallarm.com/jp/what/google-dork-concepts-and-commands)
 
 [Google Hack](https://www.wallarm.com/what/what-is-a-google-hack)
