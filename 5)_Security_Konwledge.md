@@ -131,6 +131,7 @@ It is also necessary to prepare a response plan in order to identify the DDoS at
 
 【タイトル】OWASP Application Security Verification Standard の紹介
 【内容】情報ソース：https://owasp.org/www-project-application-security-verification-standard/
+
 【タイトル】OWASP Zed Attack Proxy の紹介
 【内容】情報ソース：https://owasp.org/www-project-zap/
 
