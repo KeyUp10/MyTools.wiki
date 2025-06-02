@@ -112,6 +112,10 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
 [JVN iPedia](https://jvndb.jvn.jp/)
 
+[JVN 注意警戒情報サービス](https://jvndb.jvn.jp/alert/)
+
+[MyJVN にようこそ](https://jvndb.jvn.jp/apis/myjvn/index.html)
+
 [CVSS計算ソフトウェア多国語版](https://jvndb.jvn.jp/cvss/) (https://jvndb.jvn.jp/cvss/ja/v31.html#CVSS:3.1/【AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N】)
 
 [Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
