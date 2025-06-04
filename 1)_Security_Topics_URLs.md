@@ -63,3 +63,45 @@ https://www.jpcert.or.jp/at/2025/at250003.html
 https://www.ipa.go.jp/security/security-alert/2024/alert20250115.html
 
 https://www.fortiguard.com/psirt/FG-IR-24-535
+
+## 2025年6月後半
+[能動的サイバー防御とは？日本でも必要性が高まる理由を解説](https://www.trendmicro.com/ja_jp/jp-security/24/j/expertview-20241009-01.html?)
+
+[トレンドマイクロ研究会の活動報告　『アクティブ・サイバー・ディフェンス』について考える　～企業のセキュリティ成熟度と目指すべき姿～](https://www.trendmicro.com/ja_jp/jp-security/23/c/securitytrend-20230308-02.html?utm_source=marketo&utm_medium=email&utm_campaign=threat&mkt_tok=OTQ1LUNYRC0wNjIAAAGXLdd9S77RnvOM3STt_E0vXOnz8nWXy9lHLc37pWZUvoeaJmDsOKrn_4BqT6JzxrX6967rW0_KQp9JVlbFOrIAH_yzJ6n52zfCNWc583WPQTDeZifkjFVU)
+
+[サイバー安全保障に関する取組（能動的サイバー防御の実現に向けた検討など）](https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo_torikumi/index.html)
+
+[内閣官房に聞く「能動的サイバー防御」～今、知っておくべき6つのポイント1](https://internet.watch.impress.co.jp/docs/special/2016936.html)
+
+[内閣官房に聞く「能動的サイバー防御」～今、知っておくべき6つのポイント2](https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo_torikumi/pdf/setsumei.pdf)
+
+[内閣官房に聞く「能動的サイバー防御」～今、知っておくべき6つのポイント3](https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo_torikumi/index.html)
+
+[地政学リスク、CISOがやるべきことは？](https://visit.trendmicro.com/OTQ1LUNYRC0wNjIAAAGXLdd9TCH22MQVYuxgu8jWkbxAPsl4Ix1Huq05bPMnC00OroUYBuVjm4eY71M8DdWxxmraPhQ=)
+
+北朝鮮を背景とするサイバー攻撃グループTraderTraitorによる暗号資産関連事業者を標的としたサイバー攻撃について
+https://www.npa.go.jp/bureau/cyber/koho/caution/caution20241224.html
+
+FBI, DC3, and NPA Identification of North Korean Cyber Actors, Tracked as TraderTraitor, Responsible for Theft of $308 Million USD from Bitcoin.DMM.com
+https://www.fbi.gov/news/press-releases/fbi-dc3-and-npa-identification-of-north-korean-cyber-actors-tracked-as-tradertraitor-responsible-for-theft-of-308-million-from-bitcoindmmcom
+
+Alert: Cyberattack by North Korean Cyber Actors, TraderTraitor
+https://www.npa.go.jp/bureau/cyber/pdf/20250204_tt.pdf
+
+北朝鮮を背景とするサイバー攻撃グループTraderTraitorによるサイバー攻撃について （注意喚起） 
+https://www.npa.go.jp/bureau/cyber/pdf/20241224_caution.pdf
+
+北朝鮮を背景とするサイバー攻撃グループTraderTraitorによる暗号資産関連事業者を標的としたサイバー攻撃について 
+https://www.npa.go.jp/bureau/cyber/pdf/020241224_pa.pdf
+
+TraderTraitor（トレイダートレイター）とは？DMM Bitcoinから482億円を窃取したサイバー攻撃者
+https://www.trendmicro.com/ja_jp/jp-security/24/l/breaking-securitynews-20241226-02.html
+
+エンジニア職のコーディングテストを突破するには？
+https://www.lycorp.co.jp/ja/recruit/landingpage/engineering-codingtest/
+
+LAPRAS株式会社 - スキルチェック課題(SWE)
+https://github.com/lapras-inc/exam-swe-template
+
+私が技術者面接のコーディング試験で出している(いた)問題
+https://qiita.com/ytyng/items/6febd4fa403325650e6e
