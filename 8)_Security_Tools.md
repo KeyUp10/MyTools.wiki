@@ -1,5 +1,5 @@
 # Webベース
-[トレンドマイクロ脅威データベース](https://www.trendmicro.com/vinfo/jp/threat-encyclopedia)
+[トレンドマイクロ 脅威データベース](https://www.trendmicro.com/vinfo/jp/threat-encyclopedia)
 
 [Virustotal](https://www.virustotal.com/gui/home/upload)
 
