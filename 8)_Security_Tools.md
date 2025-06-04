@@ -190,3 +190,5 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 # アプリケーション
 [JPCERT/CC 公式GitHub](https://github.com/JPCERTCC)
 
+# 証明書
+[Let's Encrypt](https://letsencrypt.org/ja/)
