@@ -42,6 +42,13 @@ inurl:		URL内に特定の単語が含まれるページを表示(例: 「inurl:
 
 intitle:	ページのタイトルに特定の単語が含まれるウェブページを表示(例: 「intitle: 能動的サイバー防御」)
 
+【例】
+
+intitle:"GlobalProtect Portal"
+
+intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal
+
+
 Googleハッキング手法
 キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。
 例：[file type: csv site:za budget]。結果を得るには、記載順を守ることが大切です。
