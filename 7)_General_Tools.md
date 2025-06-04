@@ -20,3 +20,6 @@
 
 # ネットワーク/インフラ
 [ネットワーク通信の流れを把握する](https://milestone-of-se.nesuke.com/category/nw-basic/grasp-nw/)
+
+# HP
+[BIOS設定の変更保存時、電源投入時認証の際のBeep音を鳴らないようにしたい](https://jp.ext.hp.com/v-ivr/common/bios/faq/02/)
