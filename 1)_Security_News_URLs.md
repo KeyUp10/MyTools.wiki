@@ -63,3 +63,6 @@
 [PDF の武器化によるサイバー攻撃 注意呼びかけ](https://scan.netsecurity.ne.jp/article/2025/05/16/52854.html)
 
 [The Weaponization of PDFs : 68% of Cyber attacks begin in your inbox, with 22% of these hiding in PDFs](https://blog.checkpoint.com/research/the-weaponization-of-pdfs-68-of-cyberattacks-begin-in-your-inbox-with-22-of-these-hiding-in-pdfs/)
+
+## トレンドマイクロ
+[ViperSoftX Updates Encryption, Steals Data](https://www.trendmicro.com/en_no/research/23/d/vipersoftx-updates-encryption-steals-data.html)
