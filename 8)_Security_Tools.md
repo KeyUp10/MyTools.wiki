@@ -48,6 +48,7 @@ intitle:"GlobalProtect Portal"
 
 intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal
 
+site:github.com "exam"
 
 Googleハッキング手法
 キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。
