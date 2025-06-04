@@ -93,3 +93,12 @@ https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A40.html
 [Red Hat Security Data API 1.0](https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0)
 
 [Chapter 5. Example Script](https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0/html/red_hat_security_data_api/example_script#example_script)
+
+# CrowdStrike Global Threat Landscape
+[CrowdStrike Global Threat Landscape](https://www.crowdstrike.com/adversaries/)
+
+# Zscaler Blog
+[Zscaler Blog](https://www.zscaler.com/blogs?type=security-research)
+
+# ASEC
+[ASEC](https://asec.ahnlab.com/jp/)
