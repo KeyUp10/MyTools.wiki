@@ -19,6 +19,19 @@
 人物、グループ、組織、Webサイト、インターネットインフラ、社会ネットワークなどの関連性を視覚的にマッピングできます。
 複雑な関連性の可視化ができるため、情報を結びつけた全体像を理解するうえで役立ちます。
 
+[SPFレコードチェッカーツール](https://powerdmarc.com/ja/spf-record-lookup/)
+
+[DKIMチェッカーツール](https://powerdmarc.com/ja/dkim-record-lookup/)
+[DKIMセレクターとは何ですか？](https://www.skysnag.com/ja/blog/what-is-dkim-selector-and-how-does-it-work/)
+
+[DMARCチェッカーツール](https://powerdmarc.com/ja/dmarc-record-checker/)
+
+[BIMIチェッカーツール](https://powerdmarc.com/ja/free-bimi-record-lookup/)
+
+[INTERNET ARCHIVE WAYBACK MACHINE]( https://archive.org/)
+
+# Google Dorks（Google検索の高度なコマンド利用）
+
 [Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
 
 [「Google Hacking（グーグル ハッキング）」とは](https://atmarkit.itmedia.co.jp/ait/articles/1605/20/news026.html)
@@ -46,12 +59,9 @@ inurl:		URL内に特定の単語が含まれるページを表示
 intitle:	ページのタイトルに特定の単語が含まれるウェブページを表示
 
 Googleハッキング手法
-キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。
-例：[file type: csv site:za budget]。結果を得るには、記載順を守ることが大切です。
+キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。例：[file type: csv site:za budget]。結果を得るには、記載順を守ることが大切です。
 
 ------------------------
-
-【例】
 
 intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal
 
@@ -70,17 +80,6 @@ inurl: 能動的サイバー防御
 intitle: 能動的サイバー防御
 
 ------------------------
-
-[SPFレコードチェッカーツール](https://powerdmarc.com/ja/spf-record-lookup/)
-
-[DKIMチェッカーツール](https://powerdmarc.com/ja/dkim-record-lookup/)
-[DKIMセレクターとは何ですか？](https://www.skysnag.com/ja/blog/what-is-dkim-selector-and-how-does-it-work/)
-
-[DMARCチェッカーツール](https://powerdmarc.com/ja/dmarc-record-checker/)
-
-[BIMIチェッカーツール](https://powerdmarc.com/ja/free-bimi-record-lookup/)
-
-[INTERNET ARCHIVE WAYBACK MACHINE]( https://archive.org/)
 
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
