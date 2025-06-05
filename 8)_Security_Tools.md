@@ -33,29 +33,41 @@ Googleが提供している検索機能は高度なコマンドを組み合わ�
 そのような検索機能の使い方は「Google Dorks」と呼ばれており、インデックスされた情報が検索結果に表示されます。
 この機能を利用することで自組織が公開すべきでない情報を誤って公開していないかを確認できます。
 
-cache:		特定のWebページのGoogleによるキャッシュバージョンを表示(例: 「」)
+cache:		特定のWebページのGoogleによるキャッシュバージョンを表示
 
-filetype:	特定のファイル形式のドキュメントを表示(例: 「filetype: PDF inurl: 能動的サイバー防御」)
+filetype:	特定のファイル形式のドキュメントを表示
 
-imagesize:	特定サイズの画像を表示(例: 「」)
+imagesize:	特定サイズの画像を表示
 
-site:		特定のWebサイト限定で表示(例: 「site: go.jp 能動的サイバー防御」)
+site:		特定のWebサイト限定で表示
 
-inurl:		URL内に特定の単語が含まれるページを表示(例: 「inurl: 能動的サイバー防御」)
+inurl:		URL内に特定の単語が含まれるページを表示
 
-intitle:	ページのタイトルに特定の単語が含まれるウェブページを表示(例: 「intitle: 能動的サイバー防御」)
-
-【例】
-
-intitle:"GlobalProtect Portal"
-
-intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal
-
-site:github.com "exam"
+intitle:	ページのタイトルに特定の単語が含まれるウェブページを表示
 
 Googleハッキング手法
 キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。
 例：[file type: csv site:za budget]。結果を得るには、記載順を守ることが大切です。
+
+------------------------
+
+【例】
+
+intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal
+
+intitle: GlobalProtect Portal
+
+site:github.com exam
+
+filetype:PDF inurl: 能動的サイバー防御
+
+site: go.jp 能動的サイバー防御
+
+inurl: 能動的サイバー防御
+
+intitle: 能動的サイバー防御
+
+------------------------
 
 [SPFレコードチェッカーツール](https://powerdmarc.com/ja/spf-record-lookup/)
 
