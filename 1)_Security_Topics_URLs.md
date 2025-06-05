@@ -105,3 +105,5 @@ https://github.com/lapras-inc/exam-swe-template
 
 私が技術者面接のコーディング試験で出している(いた)問題
 https://qiita.com/ytyng/items/6febd4fa403325650e6e
+
+[Pythonコードに隠された悪意のある意図を分析：ケーススタディ](https://www.fortinet.com/jp/blog/threat-research/analyzing-malicious-intent-in-python-code)
