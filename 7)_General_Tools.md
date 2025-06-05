@@ -23,3 +23,6 @@
 
 # HP
 [BIOS設定の変更保存時、電源投入時認証の際のBeep音を鳴らないようにしたい](https://jp.ext.hp.com/v-ivr/common/bios/faq/02/)
+
+# Google Chrome
+[Google 検索結果の1ページあたりの件数を増やす / 検索結果をcsv でダウンロードする](https://qiita.com/Shumei_Ito/items/b5e7b901f9c9d8c3afbf)
