@@ -59,6 +59,8 @@ intitle: GlobalProtect Portal
 
 site:github.com exam
 
+site:fortinet.com Pythonコード
+
 filetype:PDF inurl: 能動的サイバー防御
 
 site: go.jp 能動的サイバー防御
