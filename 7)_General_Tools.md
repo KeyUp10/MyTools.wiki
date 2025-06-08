@@ -26,3 +26,11 @@
 
 # Google Chrome
 [Google 検索結果の1ページあたりの件数を増やす / 検索結果をcsv でダウンロードする](https://qiita.com/Shumei_Ito/items/b5e7b901f9c9d8c3afbf)
+
+# Excel VBA
+1) 特定のフォルダにある、特定のExcelファイルの、特定のシートを自身のSheet2にコピーする
+2) XX列を「YYYY/MM/DD」以降でソートし、Sheet3にコピーする
+3) Sheet4以降、項番の番号ごとにSheetを作成する。Sheet名は項番の番号とする。
+4) Sheet3の行データを3)で作ったsheetの最終行に追加する。
+5) Sheet4以降の各シートで重複を排除する
+
