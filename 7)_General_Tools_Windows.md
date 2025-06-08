@@ -19,6 +19,8 @@
 
 [パソコン操作のストレスを軽減、まずはWindowsのスタートメニューを整理しよう](https://xtech.nikkei.com/atcl/nxt/column/18/03163/041100001/)
 
+![Windows11_スタート画面](https://github.com/user-attachments/assets/dff56cb0-7f6e-448d-a914-76268648160d)
+
 [Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/)
 
 Outlookで作成した会議に参加者を追加する
