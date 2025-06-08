@@ -89,7 +89,7 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 [北朝鮮を背景とするサイバー攻撃グループTraderTraitorによる暗号資産関連事業者を標的としたサイバー攻撃について](https://www.npa.go.jp/bureau/cyber/pdf/020241224_pa.pdf)
 
-[TraderTraitor（トレイダートレイター）とは？DMM Bitcoinから482億円を窃取したサイバー攻撃者](TraderTraitor（トレイダートレイター）とは？DMM Bitcoinから482億円を窃取したサイバー攻撃者)
+[TraderTraitor（トレイダートレイター）とは？DMM Bitcoinから482億円を窃取したサイバー攻撃者](https://www.trendmicro.com/ja_jp/jp-security/24/l/breaking-securitynews-20241226-02.html)
 
 [エンジニア職のコーディングテストを突破するには？](https://www.lycorp.co.jp/ja/recruit/landingpage/engineering-codingtest/)
 
