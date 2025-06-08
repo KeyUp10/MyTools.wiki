@@ -6,3 +6,6 @@
 
 ## 日本ネットワークセキュリティ協会(JNSA) / IPA
 [暗号鍵管理システム設計指針(基本編)概要](https://www.jnsa.org/seminar/seckey/201013/data/2_kanda.pdf)
+
+## トレンドマイクロ
+[トレーニング受講者向けサイト](https://www.trendmicro.com/ja_jp/business/products/support-services/education/training-participants.html)
