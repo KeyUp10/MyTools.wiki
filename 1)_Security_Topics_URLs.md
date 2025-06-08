@@ -91,6 +91,18 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 [TraderTraitor（トレイダートレイター）とは？DMM Bitcoinから482億円を窃取したサイバー攻撃者](https://www.trendmicro.com/ja_jp/jp-security/24/l/breaking-securitynews-20241226-02.html)
 
+[MirrorFaceによるサイバー攻撃について（注意喚起）](https://www.npa.go.jp/bureau/cyber/koho/caution/caution20250108.html)
+
+[MirrorFace によるサイバー攻撃について （注意喚起）](https://www.npa.go.jp/bureau/cyber/pdf/20250108_caution.pdf)
+
+[Windows Sandboxを悪用した手口及び痕跡・検知策](https://www.npa.go.jp/bureau/cyber/pdf/20250108_windowssandbox.pdf)
+
+[VS Codeを悪用した手口及び痕跡・検知策](https://www.npa.go.jp/bureau/cyber/pdf/20250108_vscode.pdf)
+
+[Alert:  Cyberattacks by MirrorFace(Provisional Translation)](https://www.npa.go.jp/bureau/cyber/pdf/20250204_mf.pdf)
+
+[サイバー攻撃対処における攻撃「キャンペーン」概念と「コスト賦課アプローチ」](https://www.nids.mod.go.jp/publication/commentary/pdf/commentary346.pdf)
+
 [エンジニア職のコーディングテストを突破するには？](https://www.lycorp.co.jp/ja/recruit/landingpage/engineering-codingtest/)
 
 [LAPRAS株式会社 - スキルチェック課題(SWE)](https://github.com/lapras-inc/exam-swe-template)
