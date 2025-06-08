@@ -103,6 +103,8 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 [サイバー攻撃対処における攻撃「キャンペーン」概念と「コスト賦課アプローチ」](https://www.nids.mod.go.jp/publication/commentary/pdf/commentary346.pdf)
 
+[サプライチェーン攻撃とは？～攻撃の起点別に手法と事例を解説～](https://www.trendmicro.com/ja_jp/jp-security/22/j/securitytrend-20221024-03.html)
+
 [エンジニア職のコーディングテストを突破するには？](https://www.lycorp.co.jp/ja/recruit/landingpage/engineering-codingtest/)
 
 [LAPRAS株式会社 - スキルチェック課題(SWE)](https://github.com/lapras-inc/exam-swe-template)
