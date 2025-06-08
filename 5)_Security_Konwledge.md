@@ -11,6 +11,9 @@
 ## NTTコミュニケーションズ
 [痕跡が消えるサイバー攻撃 - Windows標準機能を悪用するファイルレスマルウェア](https://www.ntt.com/content/dam/nttcom/hq/jp/bizon/pdf/sec/cybersec07.pdf)
 
+## トレンドマイクロ
+[北朝鮮背景のサイバー犯罪を支えるロシアのネットワークインフラ](https://www.trendmicro.com/ja_jp/research/25/e/russian-infrastructure-north-korean-cybercrime.html)
+
 ## GMOイエラエ
 [IETFにおける耐量子暗号関連WG(PQUIP)の紹介](https://gmo-cybersecurity.com/blog/ietf117-pquip-report/)
 
