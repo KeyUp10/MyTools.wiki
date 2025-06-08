@@ -61,6 +61,10 @@ intitle:	ページのタイトルに特定の単語が含まれるウェブペ�
 Googleハッキング手法
 キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。例：[file type: csv site:za budget]。結果を得るには、記載順を守ることが大切です。
 
+[Google Dorksを使った脆弱なサービスの検索方法－１](https://infoshield.co.jp/blog/security-news/20200213-699/)
+
+[Google Dorksを使った脆弱なサービスの検索方法－２](https://infoshield.co.jp/blog/security-news/20200221-701/)
+
 ------------------------
 
 intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal
