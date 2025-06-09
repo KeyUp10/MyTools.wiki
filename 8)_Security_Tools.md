@@ -2,6 +2,12 @@
 
 [Virustotal](https://www.virustotal.com/gui/home/upload)
 
+[Virustotal sign-in](https://www.virustotal.com/gui/sign-in)
+
+[Virustotal API1](https://docs.virustotal.com/reference/overview)
+
+[Virustotal API2](https://docs.virustotal.com/reference/url-info)
+
 [トレンドマイクロ 脅威データベース](https://www.trendmicro.com/vinfo/jp/threat-encyclopedia)
 
 [URLhaus](https://urlhaus.abuse.ch/)
