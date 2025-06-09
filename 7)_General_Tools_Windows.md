@@ -143,6 +143,18 @@ SharePoint Online
 ## いつも隣にITのお仕事 
 [【保存版】実務でPowerPoint VBAを使いこなすための初心者向け完全マニュアル](https://tonari-it.com/powerpoint-vba-manual/)
 
+・PowerPointのスライドショー中にレーザーポインターを表示するショートカット
+
+  → 【 Ctrl + L 】
+
+・このショートカットを押すとレーザーポインターが有効になり、
+
+  マウスの動きに合わせてポインターが表示されます。
+
+  レーザーポインターを非表示にするには、
+
+ 【 Escキー 】を押すことで通常のポインターに戻すことができます。
+
 ## PowerPoint最強資料のデザイン教科書
 ### Chapter 01
 ![リボン](https://github.com/user-attachments/assets/b07133ce-a411-4a99-b28d-dd19bdb6b95f)
