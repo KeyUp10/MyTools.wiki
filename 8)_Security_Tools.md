@@ -65,8 +65,6 @@ Googleハッキング手法
 
 [Google Dorksを使った脆弱なサービスの検索方法－２](https://infoshield.co.jp/blog/security-news/20200221-701/)
 
-------------------------
-
 intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal
 
 intitle: GlobalProtect Portal
@@ -86,7 +84,6 @@ inurl: 能動的サイバー防御
 intitle: 能動的サイバー防御
 
 site: go.jp 能動的サイバー防御 after:2025
-------------------------
 
 # フレームワーク
 [MITRE ATT&CK](https://attack.mitre.org/)
