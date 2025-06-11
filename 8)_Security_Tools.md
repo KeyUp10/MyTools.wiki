@@ -92,14 +92,23 @@ intitle: 能動的サイバー防御
 site: go.jp 能動的サイバー防御 after:2025
 
 # Microsoft Defender for Endpoint
+
 https://learn.microsoft.com/ja-jp/
+
 https://lsecurity.microsoft.com
+
 aka.ms/Investigate-Incidents
+
 aka.ms/Investigate-Alerts
+
 aka.ms/MTPVideos(Incident Management Tutorial)
+
 aka.ms/MTPDocsSH
+
 aka.ms/zerotrust
+
 aka.ms/aaddev
+
 aka.ms/power-automate-docs
 
 アラートの重大度
