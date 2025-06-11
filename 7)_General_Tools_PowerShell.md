@@ -75,6 +75,8 @@ New-Item -Type SymbolicLink -Path 【】 -Value 【】
 ### Hash値(SHA256)を取得する
 Get-FileHash 'HogeHoge.EXE'
 
+(Get-FileHash 'HogeHoge.EXE').Hash.ToLower()
+
 ### コンピュータまたはGPOの6to4設定を取得する
 Get-Net6to4Configuration
 
