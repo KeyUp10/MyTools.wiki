@@ -96,6 +96,12 @@ https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A85.html
 
 https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A40.html
 
+# AttackIQ
+[CTEM（Continuous Threat Exposure Management）AttackIQ Adversarial Exposure Validation (AEV) Platform](https://www.attackiq.com/)
+
+# SafeBreach
+[CTEM（Continuous Threat Exposure Management）SafeBreach](https://www.safebreach.com/)
+
 # Rapid7
 [Rapid7](https://www.rapid7.com/)
 
@@ -112,3 +118,4 @@ https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A40.html
 
 # ASEC
 [ASEC](https://asec.ahnlab.com/jp/)
+
