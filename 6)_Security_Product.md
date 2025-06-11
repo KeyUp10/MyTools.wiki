@@ -1,5 +1,15 @@
 # Palo Alto
 
+[GlobalProtectポータルの設定（ユーザー資格情報またはクライアント認証を使用した認証を許可）](https://sdpf.ntt.com/services/docs/fra/tutorials/user_edit_network.html)
+
+[設定方法GlobalProtectどのポートからでもアクセスできるポータル ページ](https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClGKCA0&lang=ja&refURL=http%3A%2F%2Fknowledgebase.paloaltonetworks.com%2FKCSArticleDetail)
+
+[Prisma Cloud クラウド セキュリティ](https://www.paloaltonetworks.jp/prisma/cloud)
+
+[Cortex Cloud クラウド ポスチャ セキュリティ](https://www.paloaltonetworks.jp/cortex/cloud)
+
+[Prisma Access セキュア アクセス サービス エッジ](https://www.paloaltonetworks.jp/sase/access)
+
 [Palo Alto Networks](https://www.scsk.jp/product/common/paloalto/about_palo-alto-networks.html)
 
 [脅威アラートを調査する](https://cloud.google.com/intrusion-detection-system/docs/investigate?hl=ja)
