@@ -34,3 +34,11 @@
 4) Sheet3の行データを3)で作ったsheetの最終行に追加する。
 5) Sheet4以降の各シートで重複を排除する
 
+# 開発者採用活動支援ツール
+https://leetcode.com/
+
+https://leetcode.com/problems/maximum-subarray/description/
+
+https://www.aspicjapan.org/asu/article/36413
+
+https://atcoder.jp/topsic
