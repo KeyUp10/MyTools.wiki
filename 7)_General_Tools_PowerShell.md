@@ -77,6 +77,21 @@ Get-FileHash 'HogeHoge.EXE'
 
 (Get-FileHash 'HogeHoge.EXE').Hash.ToLower()
 
+### アルゴリズムを指定してHash値を取得する
+Get-FileHash 'HogeHoge.EXE' -Algorithm 【】
+
+対応しているハッシュアルゴリズム
+
+・SHA1
+
+・SHA256（デフォルト）
+
+・SHA384
+
+・SHA512
+
+・MD5（セキュリティ的には推奨されません）
+
 ### コンピュータまたはGPOの6to4設定を取得する
 Get-Net6to4Configuration
 
@@ -91,15 +106,6 @@ Get-VMSwitch -Name "(仮想スイッチ名)" | fl
 
 ### 仮想スイッチに関連するNICチーミングの情報を取得する
 Get-VMSwitchTeam -Name "(仮想スイッチ名)" | fl
-
-
-
-
-
-
-
-
-
 
 ### UUIDを取得する
 1. **WMICを使用する方法（古い方法）**
