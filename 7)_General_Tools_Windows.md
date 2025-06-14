@@ -23,7 +23,9 @@
 
 [Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/)
 
-Outlookで作成した会議に参加者を追加する
+[Windows 11/10でUSB機器・Bluetooth機器が認識されない場合、動作が不安定な場合の対処方法](https://www.sanwa.co.jp/seihin_joho/windows10_usb/index.html)
+
+## Outlookで作成した会議に参加者を追加する
 
 ### **手順（Windows版 Outlook）**
 1. **Outlookを開く**  
@@ -44,7 +46,7 @@ Outlookで作成した会議に参加者を追加する
 - 参加者の追加だけでなく、日時や場所の変更も同様の手順で行えます。
 - Microsoft Teams連携の会議であれば、Teamsアプリからも参加者を追加できます。
 
-Teamsのリンクを鍵付きにする
+## Teamsのリンクを鍵付きにする
 
 ### **Teams会議リンクを鍵付きにする方法**
 1. **Outlookで会議を開く**  
