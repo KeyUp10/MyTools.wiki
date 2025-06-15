@@ -10,6 +10,10 @@
 
 [トレンドマイクロ 脅威データベース](https://www.trendmicro.com/vinfo/jp/threat-encyclopedia)
 
+[トレンドマイクロによるWebサイトの安全性の評価](https://global.sitesafety.trendmicro.com/?cc=jp)
+
+[Webサイトの評価について](https://helpcenter.trendmicro.com/ja-jp/article/tmka-17340)
+
 [URLhaus](https://urlhaus.abuse.ch/)
 
 [LOLBAS](https://lolbas-project.github.io/)
