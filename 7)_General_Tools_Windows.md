@@ -45,17 +45,17 @@
 
 ![image](https://github.com/user-attachments/assets/66aa1240-290f-42c9-a96e-d51276dcd73f)
 
-### マウスの設定例
-![image](https://github.com/user-attachments/assets/67b97e22-6994-402a-aea4-c4bc5c31d72a)
-![image](https://github.com/user-attachments/assets/424ed235-59f4-41d6-a4c8-80c701870eb7)
-![image](https://github.com/user-attachments/assets/14acd996-9400-4f2b-b90d-40d2c86d30b2)
-![image](https://github.com/user-attachments/assets/94a479aa-8b1a-4ac8-af59-0e0c6bce6fcd)
-
 ### エクスプローラーをダークモードにする
 - スタートメニューから「設定（歯車マーク）」を開く
 - 「個人用設定」を選択
 - 左側のメニューから「色」をクリック
 - 「既定のアプリモードを選択します」で「ダーク」を選ぶ
+
+### マウスの設定例
+![image](https://github.com/user-attachments/assets/67b97e22-6994-402a-aea4-c4bc5c31d72a)
+![image](https://github.com/user-attachments/assets/424ed235-59f4-41d6-a4c8-80c701870eb7)
+![image](https://github.com/user-attachments/assets/14acd996-9400-4f2b-b90d-40d2c86d30b2)
+![image](https://github.com/user-attachments/assets/94a479aa-8b1a-4ac8-af59-0e0c6bce6fcd)
 
 ## Outlookで作成した会議に参加者を追加する
 
