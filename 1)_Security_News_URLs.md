@@ -66,3 +66,15 @@
 
 ## トレンドマイクロ
 [ViperSoftX Updates Encryption, Steals Data](https://www.trendmicro.com/en_no/research/23/d/vipersoftx-updates-encryption-steals-data.html)
+
+[偽CAPTCHA認証の指示で利用者を操りマルウェア感染させる攻撃キャンペーンを確認](https://www.trendmicro.com/ja_jp/research/25/f/unmasking-fake-captcha-cases.html)
+
+[生成AIや新興技術の台頭で今後想定されるソーシャルエンジニアリングの手法を解説](https://www.trendmicro.com/ja_jp/research/25/d/the-future-of-social-engineering.html)
+
+[攻撃集団「APT41」の新しい子グループ「Earth Longzhi」の攻撃手口](https://www.trendmicro.com/ja_jp/research/23/a/hack-the-real-box-apt41-new-subgroup-earth-longzhi.html)
+
+## Kaspersky
+[Kaspersky、Lazarus攻撃グループ下のAndarielが使用する、新たなマルウェア「EarlyRat」を発見](https://www.kaspersky.co.jp/about/press-releases/vir03072023)
+
+## 三菱電機
+[“情報セキュリティ10大脅威 2025”から読み解く 最新セキュリティトレンドとAIを活用した標的型攻撃メール訓練の重要性](https://www.mind.co.jp/column/055.html)
