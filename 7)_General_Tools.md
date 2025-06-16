@@ -34,6 +34,9 @@
 4) Sheet3の行データを3)で作ったsheetの最終行に追加する。
 5) Sheet4以降の各シートで重複を排除する
 
+# AWS
+[AWS アーキテクチャアイコン](https://aws.amazon.com/jp/architecture/icons/)
+
 # 開発者採用活動支援ツール
 https://leetcode.com/
 
