@@ -51,6 +51,12 @@
 ![image](https://github.com/user-attachments/assets/14acd996-9400-4f2b-b90d-40d2c86d30b2)
 ![image](https://github.com/user-attachments/assets/94a479aa-8b1a-4ac8-af59-0e0c6bce6fcd)
 
+### エクスプローラーをダークモードにする
+- スタートメニューから「設定（歯車マーク）」を開く
+- 「個人用設定」を選択
+- 左側のメニューから「色」をクリック
+- 「既定のアプリモードを選択します」で「ダーク」を選ぶ
+
 ## Outlookで作成した会議に参加者を追加する
 
 ### **手順（Windows版 Outlook）**
