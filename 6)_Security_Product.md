@@ -96,6 +96,9 @@ https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A85.html
 
 https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A40.html
 
+# FortiGate
+[FortiGuard Labs PSIRT](https://www.fortiguard.com/psirt)
+
 # AttackIQ
 [CTEM（Continuous Threat Exposure Management）AttackIQ Adversarial Exposure Validation (AEV) Platform](https://www.attackiq.com/)
 
