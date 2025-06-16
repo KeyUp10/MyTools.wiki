@@ -18,6 +18,8 @@
 
 [LOLBAS](https://lolbas-project.github.io/)
 
+[INTERNET ARCHIVE WAYBACK MACHINE]( https://archive.org/)
+
 [SHODAN](https://www.shodan.io/)
 
 一般的なWeb検索（Googleなどを用いて検索）ではヒットしないような、インターネットに接続されているデバイスを検索できる検索エンジンです。
@@ -32,13 +34,16 @@
 [SPFレコードチェッカーツール](https://powerdmarc.com/ja/spf-record-lookup/)
 
 [DKIMチェッカーツール](https://powerdmarc.com/ja/dkim-record-lookup/)
+
 [DKIMセレクターとは何ですか？](https://www.skysnag.com/ja/blog/what-is-dkim-selector-and-how-does-it-work/)
 
 [DMARCチェッカーツール](https://powerdmarc.com/ja/dmarc-record-checker/)
 
 [BIMIチェッカーツール](https://powerdmarc.com/ja/free-bimi-record-lookup/)
 
-[INTERNET ARCHIVE WAYBACK MACHINE]( https://archive.org/)
+[詐欺サイトチェッカー](https://checker.sagiwall.jp/)
+
+[SAGICHECK](https://sagicheck.jp/)
 
 # Google Dorks（Google検索の高度なコマンド利用）
 
