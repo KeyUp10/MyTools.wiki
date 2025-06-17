@@ -65,6 +65,11 @@ https://www.ipa.go.jp/security/security-alert/2024/alert20250115.html
 https://www.fortiguard.com/psirt/FG-IR-24-535
 
 ## 2025年6月第4週
+
+[脅威アクターの名前大杉問題](https://scan.netsecurity.ne.jp/article/2025/06/17/53059.html)
+
+[You say Cozy Bear, I say Midnight Blizzard, Voodoo Bear, APT29 …](https://www.theregister.com/2025/06/03/microsoft_crowdstrike_cybercrew_naming_clarity/)
+
 [能動的サイバー防御とは？日本でも必要性が高まる理由を解説](https://www.trendmicro.com/ja_jp/jp-security/24/j/expertview-20241009-01.html?)
 
 [トレンドマイクロ研究会の活動報告　『アクティブ・サイバー・ディフェンス』について考える　～企業のセキュリティ成熟度と目指すべき姿～](https://www.trendmicro.com/ja_jp/jp-security/23/c/securitytrend-20230308-02.html?utm_source=marketo&utm_medium=email&utm_campaign=threat&mkt_tok=OTQ1LUNYRC0wNjIAAAGXLdd9S77RnvOM3STt_E0vXOnz8nWXy9lHLc37pWZUvoeaJmDsOKrn_4BqT6JzxrX6967rW0_KQp9JVlbFOrIAH_yzJ6n52zfCNWc583WPQTDeZifkjFVU)
