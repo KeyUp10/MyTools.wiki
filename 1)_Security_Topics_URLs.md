@@ -117,3 +117,5 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 [私が技術者面接のコーディング試験で出している(いた)問題](https://qiita.com/ytyng/items/6febd4fa403325650e6e)
 
 [Pythonコードに隠された悪意のある意図を分析：ケーススタディ](https://www.fortinet.com/jp/blog/threat-research/analyzing-malicious-intent-in-python-code)
+
+[Microsoft Windows OS の Explorer における NTLM 認証の強制につながるライブラリファイルに対する処理の不備（Scan Tech Report）](https://scan.netsecurity.ne.jp/article/2025/06/19/53077.html)
