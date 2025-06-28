@@ -118,6 +118,7 @@ https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A40.html
 
 # Zscaler Blog
 [Zscaler Blog](https://www.zscaler.com/blogs?type=security-research)
+
 [【Zscaler】ZCCってなんだ？！動作確認編【Zscaler Client Connector】](https://licensecounter.jp/engineer-voice/blog/articles/20230724_zscalerzcczscaler_client_connector_1.html)
 
 # ASEC
