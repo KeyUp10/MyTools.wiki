@@ -14,7 +14,7 @@
 
 ![Windows11_スタート画面](https://github.com/user-attachments/assets/dff56cb0-7f6e-448d-a914-76268648160d)
 
-[Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/)
+[Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/) 
 
 ### データ消去
 
@@ -64,6 +64,14 @@
 ### 障害対応
 
 [Windows 11/10でUSB機器・Bluetooth機器が認識されない場合、動作が不安定な場合の対処方法](https://www.sanwa.co.jp/seihin_joho/windows10_usb/index.html)
+
+## アカウントについて
+
+[ユーザーアカウントの種類や権限を確認する方法を知りたい](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/59/)
+
+[[Windows 10] ユーザーアカウントの種類と権限の違い](https://solutions.vaio.com/2213)
+
+[Check if you have local admin rights to install Office (Office をインストールするためのローカル管理者権限があるかどうかを確認する)](https://support.microsoft.com/ja-jp/office/check-if-you-have-local-admin-rights-to-install-office-office-%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%AE%A1%E7%90%86%E8%80%85%E6%A8%A9%E9%99%90%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%81%A9%E3%81%86%E3%81%8B%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B-edc2f78a-e6b7-4041-917b-8136afb0a654)
 
 ## Outlook
 ### Outlookで作成した会議に参加者を追加する
