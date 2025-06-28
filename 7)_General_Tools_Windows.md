@@ -1,4 +1,7 @@
 # Windows OS
+
+## PC操作Tips
+
 ### GodMode
 [「Windows 10」の隠し機能「GodMode」を使えるようにする方法](https://japan.zdnet.com/article/35070320/)
 1. 「Windows 10」のデスクトップ上で右クリックし、「New > Folder」（「新規作成(X) > フォルダー(F)」）を選択する。
@@ -6,9 +9,14 @@
 3. ENTERキーを押す。(フォルダ名とアイコンの形状が変わる)
 4. アイコンをダブルクリックすると、40種類におよぶ設定カテゴリが表示されたGodMode画面が表示される。
 
-### WindowsServer2019ローカライズ手順
+### 
+[パソコン操作のストレスを軽減、まずはWindowsのスタートメニューを整理しよう](https://xtech.nikkei.com/atcl/nxt/column/18/03163/041100001/)
 
-[WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
+![Windows11_スタート画面](https://github.com/user-attachments/assets/dff56cb0-7f6e-448d-a914-76268648160d)
+
+[Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/)
+
+### データ消去
 
 [Windowsのデータ消去機能ではどこまで消去できる？](https://soho-jp.com/windows_function_dataerase/)
 ![image](https://github.com/user-attachments/assets/8ba2ecad-279c-48c1-ab8e-6cd0661702c3)
@@ -16,14 +24,6 @@
 [PCのデータ消去](https://shopping.geocities.jp/lenovo/seo/articletop/pc/data-clear.html)
 
 ![image](https://github.com/user-attachments/assets/7e3377b6-5c93-478e-943a-cd9dd0146b78)
-
-[パソコン操作のストレスを軽減、まずはWindowsのスタートメニューを整理しよう](https://xtech.nikkei.com/atcl/nxt/column/18/03163/041100001/)
-
-![Windows11_スタート画面](https://github.com/user-attachments/assets/dff56cb0-7f6e-448d-a914-76268648160d)
-
-[Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/)
-
-[Windows 11/10でUSB機器・Bluetooth機器が認識されない場合、動作が不安定な場合の対処方法](https://www.sanwa.co.jp/seihin_joho/windows10_usb/index.html)
 
 ### Windowsでファイルやフォルダーをシングルクリックで開くように設定する
 
@@ -57,7 +57,16 @@
 ![image](https://github.com/user-attachments/assets/14acd996-9400-4f2b-b90d-40d2c86d30b2)
 ![image](https://github.com/user-attachments/assets/94a479aa-8b1a-4ac8-af59-0e0c6bce6fcd)
 
-## Outlookで作成した会議に参加者を追加する
+### WindowsServer2019ローカライズ手順
+
+[WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
+
+### 障害対応
+
+[Windows 11/10でUSB機器・Bluetooth機器が認識されない場合、動作が不安定な場合の対処方法](https://www.sanwa.co.jp/seihin_joho/windows10_usb/index.html)
+
+## Outlook
+### Outlookで作成した会議に参加者を追加する
 
 ### **手順（Windows版 Outlook）**
 1. **Outlookを開く**  
@@ -78,7 +87,7 @@
 - 参加者の追加だけでなく、日時や場所の変更も同様の手順で行えます。
 - Microsoft Teams連携の会議であれば、Teamsアプリからも参加者を追加できます。
 
-## Teamsのリンクを鍵付きにする
+### Teamsのリンクを鍵付きにする
 
 ### **Teams会議リンクを鍵付きにする方法**
 1. **Outlookで会議を開く**  
@@ -99,15 +108,15 @@
 この方法で、Teams会議のリンクを鍵付きにし、許可されたユーザーのみが参加できるようになります。  
 [Microsoftの公式サポート](https://support.microsoft.com/ja-jp/office/microsoft-teams%E3%81%A7%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%BE%E3%81%9F%E3%81%AF%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B-11b0de3b-9288-4cb4-bc49-795e7028296f)
 
-## タスクスケジューラを使用して指定した時刻にエクスプローラで所定のフォルダを開く(例: C:\Users\Documentsフォルダを開く)
+### タスクスケジューラを使用して指定した時刻にエクスプローラで所定のフォルダを開く(例: C:\Users\Documentsフォルダを開く)
 - 「プログラム/スクリプト」: explorer.exe
 - 「引数の追加」: C:\Users\Documents
 
 # Office PowerPoint
-## いつも隣にITのお仕事 
+### いつも隣にITのお仕事 
 [【保存版】実務でPowerPoint VBAを使いこなすための初心者向け完全マニュアル](https://tonari-it.com/powerpoint-vba-manual/)
 
-・PowerPointのスライドショー中にレーザーポインターを表示するショートカット
+### PowerPointのスライドショー中にレーザーポインターを表示するショートカット
 
   → 【 Ctrl + L 】
 
@@ -119,7 +128,7 @@
 
  【 Escキー 】を押すことで通常のポインターに戻すことができます。
 
-## PowerPoint最強資料のデザイン教科書
+### PowerPoint最強資料のデザイン教科書
 ### Chapter 01
 ![リボン](https://github.com/user-attachments/assets/b07133ce-a411-4a99-b28d-dd19bdb6b95f)
 
