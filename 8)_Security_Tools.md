@@ -314,5 +314,11 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 # アプリケーション
 [JPCERT/CC 公式GitHub](https://github.com/JPCERTCC)
 
-# 証明書
+# サーバ証明書
 [Let's Encrypt](https://letsencrypt.org/ja/)
+
+[OV証明書とEV証明書の見分け方](https://qiita.com/hisato_imanishi/items/0aed2c3f5f87c1848d34)
+
+[DV証明書/OV証明書/EV証明書の確認方法](https://qiita.com/testnin2/items/51697ad87f896f154a80)
+
+[DV、OV、EVの各 SSL証明書の違いとは？](https://www.digicert.com/jp/difference-between-dv-ov-and-ev-ssl-certificates)
