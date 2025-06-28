@@ -120,7 +120,10 @@
 - 「プログラム/スクリプト」: explorer.exe
 - 「引数の追加」: C:\Users\Documents
 
-# Office PowerPoint
+# Excel
+[Excelで「配色」に迷わない、デフォルトテーマという最適解](https://xtech.nikkei.com/atcl/nxt/column/18/00286/061700367/)
+
+# PowerPoint
 ### いつも隣にITのお仕事 
 [【保存版】実務でPowerPoint VBAを使いこなすための初心者向け完全マニュアル](https://tonari-it.com/powerpoint-vba-manual/)
 
