@@ -34,6 +34,8 @@
 
 [reCAPTCHA（リキャプチャ）とは](https://frauddetection.cacco.co.jp/media/news/1708/)
 
+[IIJが受けた「Living off the Land攻撃」](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800013/061800091/)
+
 [コードをいじらずにPythonアプリケーションのメモリリークを検証する方法](https://tech.curama.jp/entry/2020/12/02/174938)
 
 [メモリーリーク](https://c-lang.sevendays-study.com/column-28.html)
