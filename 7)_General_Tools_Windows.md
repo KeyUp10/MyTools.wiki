@@ -123,6 +123,17 @@
 # Excel
 [Excelで「配色」に迷わない、デフォルトテーマという最適解](https://xtech.nikkei.com/atcl/nxt/column/18/00286/061700367/)
 
+# Clipchamp
+[動画、画像、オーディオアセットをトリミングする方法](https://support.microsoft.com/en-au/topic/how-to-trim-videos-images-or-audio-assets-ebe15340-668e-4c31-a8f3-285a659d7fb3)
+
+[作業用の Microsoft Clipchamp](https://clipchamp.com/ja/clipchamp-for-work/)
+
+[スマートで簡単な動画編集](https://clipchamp.com/ja/video-editor/)
+
+[プロ級の動画トリミングを行う方法を説明します。](https://clipchamp.com/ja/video-trimmer/)
+
+[動画を無料でトリミングする方法](https://clipchamp.com/ja/blog/trim-video-online/)
+
 # PowerPoint
 ### いつも隣にITのお仕事 
 [【保存版】実務でPowerPoint VBAを使いこなすための初心者向け完全マニュアル](https://tonari-it.com/powerpoint-vba-manual/)
