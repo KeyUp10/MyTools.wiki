@@ -14,6 +14,10 @@
 
 [Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/) 
 
+[Windows 10でタッチパッドの感度を調整する方法](https://faq.nec-lavie.jp/qasearch/1007/app/servlet/relatedqa?QID=019352)
+
+[【Windows 10対応】コンピュータを設定時刻に自動でシャットダウンする](https://www.atmarkit.co.jp/ait/articles/1103/18/news103.html)
+
 ### データ消去
 [Windowsのデータ消去機能ではどこまで消去できる？](https://soho-jp.com/windows_function_dataerase/)
 ![image](https://github.com/user-attachments/assets/8ba2ecad-279c-48c1-ab8e-6cd0661702c3)
