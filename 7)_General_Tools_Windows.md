@@ -1,7 +1,5 @@
 # Windows
 
-## PC操作Tips
-
 ### GodMode
 [「Windows 10」の隠し機能「GodMode」を使えるようにする方法](https://japan.zdnet.com/article/35070320/)
 1. 「Windows 10」のデスクトップ上で右クリックし、「New > Folder」（「新規作成(X) > フォルダー(F)」）を選択する。
@@ -9,7 +7,7 @@
 3. ENTERキーを押す。(フォルダ名とアイコンの形状が変わる)
 4. アイコンをダブルクリックすると、40種類におよぶ設定カテゴリが表示されたGodMode画面が表示される。
 
-### 
+### PC操作Tips
 [パソコン操作のストレスを軽減、まずはWindowsのスタートメニューを整理しよう](https://xtech.nikkei.com/atcl/nxt/column/18/03163/041100001/)
 
 ![Windows11_スタート画面](https://github.com/user-attachments/assets/dff56cb0-7f6e-448d-a914-76268648160d)
@@ -17,7 +15,6 @@
 [Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/) 
 
 ### データ消去
-
 [Windowsのデータ消去機能ではどこまで消去できる？](https://soho-jp.com/windows_function_dataerase/)
 ![image](https://github.com/user-attachments/assets/8ba2ecad-279c-48c1-ab8e-6cd0661702c3)
 
@@ -26,7 +23,6 @@
 ![image](https://github.com/user-attachments/assets/7e3377b6-5c93-478e-943a-cd9dd0146b78)
 
 ### Windowsでファイルやフォルダーをシングルクリックで開くように設定する
-
 1. **エクスプローラーを開く**  
 　タスクバーのフォルダーアイコンをクリック、または `Windowsキー + E` を押します。
 
@@ -58,15 +54,12 @@
 ![image](https://github.com/user-attachments/assets/94a479aa-8b1a-4ac8-af59-0e0c6bce6fcd)
 
 ### WindowsServer2019ローカライズ手順
-
 [WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
 
 ### 障害対応
-
 [Windows 11/10でUSB機器・Bluetooth機器が認識されない場合、動作が不安定な場合の対処方法](https://www.sanwa.co.jp/seihin_joho/windows10_usb/index.html)
 
-## アカウントについて
-
+### アカウントについて
 [ユーザーアカウントの種類や権限を確認する方法を知りたい](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/59/)
 
 [[Windows 10] ユーザーアカウントの種類と権限の違い](https://solutions.vaio.com/2213)
@@ -123,6 +116,15 @@
 # Excel
 [Excelで「配色」に迷わない、デフォルトテーマという最適解](https://xtech.nikkei.com/atcl/nxt/column/18/00286/061700367/)
 
+# VBScript
+[「VBScript」の非推奨・削除に備えよ ～MicrosoftがVBS依存を検出する方法を案内](https://forest.watch.impress.co.jp/docs/news/2015096.html)
+
+[「非推奨は終わりではなく、おぽちゅにてぃだ！」Microsoft公式による非推奨化の解説がやけに丁寧すぎる](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1661211.html)
+
+[【まとめ・2023年版】Microsoftが今年「やめる」といったOS機能とアプリ](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1557715.html)
+
+[【まとめ・2024年版】Microsoftが今年「やめる」といったOS機能とアプリ](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1651159.html)
+
 # Clipchamp
 [動画、画像、オーディオアセットをトリミングする方法](https://support.microsoft.com/en-au/topic/how-to-trim-videos-images-or-audio-assets-ebe15340-668e-4c31-a8f3-285a659d7fb3)
 
@@ -160,3 +162,6 @@
 [インデント.pdf](https://github.com/user-attachments/files/19959479/default.pdf)
 
 [タブ、行間、段落前後間隔、段組み.pdf](https://github.com/user-attachments/files/20022493/default.pdf)
+
+### Microsoft Graveyard
+[Microsoft Graveyard](https://killedbymicrosoft.info/)
