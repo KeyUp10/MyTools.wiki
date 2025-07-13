@@ -317,6 +317,8 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 # サーバ証明書
 [Let's Encrypt](https://letsencrypt.org/ja/)
 
+[HTTPSの普及と証明書の無料発行に寄与--「Let's Encrypt」の軌跡](https://japan.zdnet.com/article/35235355/)
+
 [OV証明書とEV証明書の見分け方](https://qiita.com/hisato_imanishi/items/0aed2c3f5f87c1848d34)
 
 [DV証明書/OV証明書/EV証明書の確認方法](https://qiita.com/testnin2/items/51697ad87f896f154a80)
