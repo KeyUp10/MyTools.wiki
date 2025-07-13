@@ -321,6 +321,12 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
 [HTTPSの普及と証明書の無料発行に寄与--「Let's Encrypt」の軌跡](https://japan.zdnet.com/article/35235355/)
 
+[Let's Encryptは最短6日間、加速するサーバー証明書有効期間の短期化](https://xtech.nikkei.com/atcl/nxt/column/18/00001/10361/)
+
+[世界最大の認証局Let's EncryptがOCSPサポート停止、企業ユーザーにも影響](https://xtech.nikkei.com/atcl/nxt/column/18/02958/092600001/?i_cid=nbpnxt_sied_blogcard)
+
+[サーバー証明書はOCSPサポート停止後どうなる、Let's Encryptの別の狙い指摘する声](https://xtech.nikkei.com/atcl/nxt/column/18/02958/092700002/)
+
 [OV証明書とEV証明書の見分け方](https://qiita.com/hisato_imanishi/items/0aed2c3f5f87c1848d34)
 
 [DV証明書/OV証明書/EV証明書の確認方法](https://qiita.com/testnin2/items/51697ad87f896f154a80)
