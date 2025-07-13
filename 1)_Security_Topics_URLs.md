@@ -121,9 +121,4 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 [Microsoft Windows OS の Explorer における NTLM 認証の強制につながるライブラリファイルに対する処理の不備（Scan Tech Report）](https://scan.netsecurity.ne.jp/article/2025/06/19/53077.html)
 
 ## 2025年7月第4週
-
-[Let's Encryptは最短6日間、加速するサーバー証明書有効期間の短期化](https://xtech.nikkei.com/atcl/nxt/column/18/00001/10361/)
-
-[世界最大の認証局Let's EncryptがOCSPサポート停止、企業ユーザーにも影響](https://xtech.nikkei.com/atcl/nxt/column/18/02958/092600001/?i_cid=nbpnxt_sied_blogcard)
-
-[サーバー証明書はOCSPサポート停止後どうなる、Let's Encryptの別の狙い指摘する声](https://xtech.nikkei.com/atcl/nxt/column/18/02958/092700002/)
+[AWS セキュリティ入門 DDoS 攻撃対策ガイド](https://aws.amazon.com/jp/builders-flash/202506/security-ddos-guide/)
