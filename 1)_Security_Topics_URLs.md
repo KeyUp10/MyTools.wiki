@@ -122,3 +122,8 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 ## 2025年7月第4週
 [AWS セキュリティ入門 DDoS 攻撃対策ガイド](https://aws.amazon.com/jp/builders-flash/202506/security-ddos-guide/)
+
+[JPRS が終了プロジェクトのドメイン乗っ取り問題の対策資料を公開](https://scan.netsecurity.ne.jp/article/2025/07/09/53184.html)
+
+C23_ドメイン名の登録や維持管理に潜むリスクと考えておくべきこと
+[c23-koreeda.pdf](https://github.com/user-attachments/files/21222878/c23-koreeda.pdf)
