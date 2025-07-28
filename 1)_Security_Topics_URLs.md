@@ -127,3 +127,9 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 C23_ドメイン名の登録や維持管理に潜むリスクと考えておくべきこと
 [c23-koreeda.pdf](https://github.com/user-attachments/files/21222878/c23-koreeda.pdf)
+
+## 2025年8月第2週
+[c9-aoki.pdf](https://github.com/user-attachments/files/21477717/c9-aoki.pdf)
+[c9-hiratsuka.pdf](https://github.com/user-attachments/files/21477720/c9-hiratsuka.pdf)
+[c9-kimura.pdf](https://github.com/user-attachments/files/21477721/c9-kimura.pdf)
+[c9-watanabe.pdf](https://github.com/user-attachments/files/21477722/c9-watanabe.pdf)
