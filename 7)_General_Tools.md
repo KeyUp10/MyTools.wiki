@@ -37,6 +37,11 @@
 # AWS
 [AWS アーキテクチャアイコン](https://aws.amazon.com/jp/architecture/icons/)
 
+# Box
+[Box Support](https://support.box.com/hc/ja/)
+
+[Boxをさらに便利にするアプリをダウンロード](https://www.box.com/ja-jp/resources/downloads?_gl=1*t2sqki*_gcl_au*MTIxMTgzNzUxNi4xNzU0MTI3NzMz5)
+
 # 開発者採用活動支援ツール
 https://leetcode.com/
 
