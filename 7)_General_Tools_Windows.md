@@ -51,6 +51,9 @@
 - 左側のメニューから「色」をクリック
 - 「既定のアプリモードを選択します」で「ダーク」を選ぶ
 
+### エクスプローラーでファイル選択時にチェックボックス、拡張子を表示させる
+<img width="365" height="594" alt="checkbox" src="https://github.com/user-attachments/assets/0d4c36ae-bcc1-4a6a-a669-59f8e7538d6c" />
+
 ### マウスの設定例
 ![image](https://github.com/user-attachments/assets/67b97e22-6994-402a-aea4-c4bc5c31d72a)
 ![image](https://github.com/user-attachments/assets/424ed235-59f4-41d6-a4c8-80c701870eb7)
