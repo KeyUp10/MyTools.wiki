@@ -159,5 +159,5 @@
 
 [タブ、行間、段落前後間隔、段組み.pdf](https://github.com/user-attachments/files/20022493/default.pdf)
 
-### Microsoft Graveyard
+# Microsoft Graveyard
 [Microsoft Graveyard](https://killedbymicrosoft.info/)
