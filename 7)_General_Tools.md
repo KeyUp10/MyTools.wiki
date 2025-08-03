@@ -13,6 +13,11 @@
 ### 評価関連
 [カオナビ](https://service.kaonavi.jp/login)
 
+### Microsoft資格関連
+https://esi.microsoft.com/landing
+
+https://learn.microsoft.com/ja-jp/users/
+
 # デジタル庁
 [イラストレーション・アイコン素材](https://www.digital.go.jp/policies/servicedesign/designsystem/Illustration_Icons)
 
