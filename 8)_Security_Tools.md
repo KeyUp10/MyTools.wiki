@@ -11,15 +11,28 @@
   - [URLhaus](https://urlhaus.abuse.ch/)
   - [LOLBAS](https://lolbas-project.github.io/)
 
-- アーカイブ
-  - [INTERNET ARCHIVE WAYBACK MACHINE]( https://archive.org/)
-
 - URLカテゴリ
   - [PaloAlto Test A Site](https://urlfiltering.paloaltonetworks.com/)
   - [トレンドマイクロによるWebサイトの安全性の評価](https://global.sitesafety.trendmicro.com/?cc=jp)
     - [Webサイトの評価について](https://helpcenter.trendmicro.com/ja-jp/article/tmka-17340)
   - [詐欺サイトチェッカー](https://checker.sagiwall.jp/)
   - [SAGICHECK](https://sagicheck.jp/)
+
+- 脆弱性
+  - [CVE Program](https://www.cve.org/)
+  - [Search Common Platform Enumerations (CPE)](https://nvd.nist.gov/products/cpe/search)
+  - [NVD Dashboard](https://nvd.nist.gov/general/nvd-dashboard)
+  - [Search Vulnerability Database](https://nvd.nist.gov/vuln/search)
+  - [Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+  - [JVN](https://jvn.jp/)
+  - [MyJVN にようこそ](https://jvndb.jvn.jp/apis/myjvn/index.html)
+  - [JVN iPedia](https://jvndb.jvn.jp/)
+  - [JVN 注意警戒情報サービス](https://jvndb.jvn.jp/alert/)
+  - [CVSS計算ソフトウェア多国語版](https://jvndb.jvn.jp/cvss/) 
+  - [CVEをサーチするツール](https://zenn.dev/nana/articles/29db73f84f144f)
+  - [CVEdetails.com](https://www.cvedetails.com/)
+  - [CVEdetails.com APIs](https://www.cvedetails.com/documentation/apis)
+  - [VI-Engine](https://vi-engine.com/general-vieuser/login?redirect=%2Fgeneral-vieuser%2Fhome)
 
 - OSINT
   - [SHODAN](https://www.shodan.io/)
@@ -36,6 +49,9 @@
     - [DKIMセレクターとは何ですか？](https://www.skysnag.com/ja/blog/what-is-dkim-selector-and-how-does-it-work/)
   - [DMARCチェッカーツール](https://powerdmarc.com/ja/dmarc-record-checker/)
   - [BIMIチェッカーツール](https://powerdmarc.com/ja/free-bimi-record-lookup/)
+
+- アーカイブ
+  - [INTERNET ARCHIVE WAYBACK MACHINE]( https://archive.org/)
 
 - Google Dorks（Google検索の高度なコマンド利用）
   - [Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
