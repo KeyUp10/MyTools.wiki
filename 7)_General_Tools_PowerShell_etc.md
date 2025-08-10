@@ -147,7 +147,7 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
   - Microsoft Defender ウイルス対策の状態を確認する
 ```Get-MpComputerStatus```
 
-[AMRunningMode]
+- AMRunningMode
 
 通常: 
 Microsoft Defender ウイルス対策がアクティブ モードで実行されている
@@ -168,7 +168,7 @@ Microsoft Defenderウイルス対策が別のウイルス対策/マルウェア�
     - Private: (社内ネットワーク等利用者が限定される想定のため) 緩め
     - Domain: ActiveDirectory 環境に適した設定
 
-  - Windowsのnetコマンドについて
+- Windowsのnetコマンドについて
 Windowsのnetコマンドは、ネットワークなどの状態を調査したり、設定を変更したりすることのできるコマンドです。
 Linuxサーバのファイルサービスやプリントサービスにアクセスできない場合など、Windowsネットワークのトラブルシューティングを行う場合、
 netコマンドを使うことで問題の切り分けを行うことができます。
