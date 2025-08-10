@@ -29,36 +29,55 @@
 
 - Google Dorks（Google検索の高度なコマンド利用）
   - [Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
+    - Googleが提供している検索機能は高度なコマンドを組み合わせることで、通常の検索では得られない詳細な情報や特定のデータを効率的に抽出できます。
+そのような検索機能の使い方は「Google Dorks」と呼ばれており、インデックスされた情報が検索結果に表示されます。
+この機能を利用することで自組織が公開すべきでない情報を誤って公開していないかを確認できます。
+    - Googleハッキング手法: キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。例：```file type: csv site:za budget``` 結果を得るには、記載順を守ることが大切です。
   - [「Google Hacking（グーグル ハッキング）」とは](https://atmarkit.itmedia.co.jp/ait/articles/1605/20/news026.html)
   - [Google Hacking Database – ハック向けGoogleキーワード集](https://web.archive.org/web/20150524142458/http://developer.cybozu.co.jp/akky/2007/03/google-hacking-database/)
   - [Google Dorks（Google検索の高度なコマンド利用）](https://www.wallarm.com/jp/what/google-dork-concepts-and-commands)
   - [Google Hack](https://www.wallarm.com/what/what-is-a-google-hack)
-Googleが提供している検索機能は高度なコマンドを組み合わせることで、通常の検索では得られない詳細な情報や特定のデータを効率的に抽出できます。
-そのような検索機能の使い方は「Google Dorks」と呼ばれており、インデックスされた情報が検索結果に表示されます。
-この機能を利用することで自組織が公開すべきでない情報を誤って公開していないかを確認できます。
-
-    - ```cache:``` 特定のWebページのGoogleによるキャッシュバージョンを表示
-    - ```filetype:``` 特定のファイル形式のドキュメントを表示
-    - ```imagesize:``` 特定サイズの画像を表示
-    - ```site:``` 特定のWebサイト限定で表示
-    - ```inurl:``` URL内に特定の単語が含まれるページを表示
-    - ```intitle:``` ページのタイトルに特定の単語が含まれるウェブページを表示
-
   - [Google Dorksを使った脆弱なサービスの検索方法－１](https://infoshield.co.jp/blog/security-news/20200213-699/)
   - [Google Dorksを使った脆弱なサービスの検索方法－２](https://infoshield.co.jp/blog/security-news/20200221-701/)
-    - ```intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal```
-    - ```intitle:GlobalProtect Portal```
-    - ```site:github.com exam```
-    - ```site:fortinet.com Pythonコード```
-    - ```site:qiita.com Maltego```
-    - ```filetype:PDF inurl: 能動的サイバー防御```
-    - ```site:go.jp 能動的サイバー防御```
-    - ```inurl:能動的サイバー防御```
-    - ```intitle:能動的サイバー防御```
+
+    - 検索条件の例
+      - ```cache:``` 特定のWebページのGoogleによるキャッシュバージョンを表示
+      - ```filetype:``` 特定のファイル形式のドキュメントを表示
+      - ```imagesize:``` 特定サイズの画像を表示
+      - ```site:``` 特定のWebサイト限定で表示
+      - ```inurl:``` URL内に特定の単語が含まれるページを表示
+      - ```intitle:``` ページのタイトルに特定の単語が含まれるウェブページを表示
+
+    - 単独指定の例
+      - URL内に特定の単語が含まれるページを表示する
+        - ```inurl:/global-protect```
+
+      - ページのタイトルに特定の単語が含まれるウェブページを表示する
+        - ```intitle:能動的サイバー防御```
+        - ```intitle:GlobalProtect Portal```
+
+    - 複数指定の例
+      - サイト指定 + URL内のワードを指定する
+        - ```site:github.com inurl: exam``` 「inurl:」は、URLに「exam」が含まれているかだけを見ている。Webページ本文内に「exam」があっても、「exam」がURLに含まれていなければヒットしない。
+
+      - サイト指定 + Webページの本文やタイトルも対象とする
+        - ```site:github.com exam``` 
+        - ```site:fortinet.com Pythonコード```
+        - ```site:qiita.com Maltego```
+        - ```site:go.jp 能動的サイバー防御```
+
+
+
+
+
+
+
+
+    - ```filetype:PDF 能動的サイバー防御```
+
     - ```site:go.jp 能動的サイバー防御 after:2025```
 
-Googleハッキング手法
-キーワード、ファイル形式、サイトタイプを組み合わせる – 文書内の情報を取得するには、特定のキーワード（例：budget、revenue）、ファイル形式（csv、xlsx）とサイトタイプを組み合わせます。例：```file type: csv site:za budget``` 結果を得るには、記載順を守ることが大切です。
+    - ```intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal```
 
 # Microsoft Defender for Endpoint
 
