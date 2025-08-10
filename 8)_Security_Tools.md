@@ -1,17 +1,27 @@
-- Webベース
+- ドメイン
   - [JPRS whois(.jpの場合)](https://whois.jprs.jp/)
   - [InterNIC whois(.comや.netなどの場合)](https://lookup.icann.org/en)
+
+- マルウェア
   - [Virustotal](https://www.virustotal.com/gui/home/upload)
     - [Virustotal sign-in](https://www.virustotal.com/gui/sign-in)
     - [Virustotal API1](https://docs.virustotal.com/reference/overview)
     - [Virustotal API2](https://docs.virustotal.com/reference/url-info)
-  - [PaloAlto Test A Site](https://urlfiltering.paloaltonetworks.com/)
   - [トレンドマイクロ 脅威データベース](https://www.trendmicro.com/vinfo/jp/threat-encyclopedia)
-  - [トレンドマイクロによるWebサイトの安全性の評価](https://global.sitesafety.trendmicro.com/?cc=jp)
-    - [Webサイトの評価について](https://helpcenter.trendmicro.com/ja-jp/article/tmka-17340)
   - [URLhaus](https://urlhaus.abuse.ch/)
   - [LOLBAS](https://lolbas-project.github.io/)
+
+- アーカイブ
   - [INTERNET ARCHIVE WAYBACK MACHINE]( https://archive.org/)
+
+- URLカテゴリ
+  - [PaloAlto Test A Site](https://urlfiltering.paloaltonetworks.com/)
+  - [トレンドマイクロによるWebサイトの安全性の評価](https://global.sitesafety.trendmicro.com/?cc=jp)
+    - [Webサイトの評価について](https://helpcenter.trendmicro.com/ja-jp/article/tmka-17340)
+  - [詐欺サイトチェッカー](https://checker.sagiwall.jp/)
+  - [SAGICHECK](https://sagicheck.jp/)
+
+- OSINT
   - [SHODAN](https://www.shodan.io/)
 一般的なWeb検索（Googleなどを用いて検索）ではヒットしないような、インターネットに接続されているデバイスを検索できる検索エンジンです。
 公開されているサーバやIoT機器のポート番号やIPアドレス、位置情報などを収集しています。脆弱性情報やアクセス制御の確認などに用いることができます。
@@ -19,13 +29,13 @@
 データの関連付けとビジュアル分析を行うツールで、
 人物、グループ、組織、Webサイト、インターネットインフラ、社会ネットワークなどの関連性を視覚的にマッピングできます。
 複雑な関連性の可視化ができるため、情報を結びつけた全体像を理解するうえで役立ちます。
+
+- メール
   - [SPFレコードチェッカーツール](https://powerdmarc.com/ja/spf-record-lookup/)
   - [DKIMチェッカーツール](https://powerdmarc.com/ja/dkim-record-lookup/)
-  - [DKIMセレクターとは何ですか？](https://www.skysnag.com/ja/blog/what-is-dkim-selector-and-how-does-it-work/)
+    - [DKIMセレクターとは何ですか？](https://www.skysnag.com/ja/blog/what-is-dkim-selector-and-how-does-it-work/)
   - [DMARCチェッカーツール](https://powerdmarc.com/ja/dmarc-record-checker/)
   - [BIMIチェッカーツール](https://powerdmarc.com/ja/free-bimi-record-lookup/)
-  - [詐欺サイトチェッカー](https://checker.sagiwall.jp/)
-  - [SAGICHECK](https://sagicheck.jp/)
 
 - Google Dorks（Google検索の高度なコマンド利用）
   - [Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
@@ -40,7 +50,7 @@
   - [Google Dorksを使った脆弱なサービスの検索方法－１](https://infoshield.co.jp/blog/security-news/20200213-699/)
   - [Google Dorksを使った脆弱なサービスの検索方法－２](https://infoshield.co.jp/blog/security-news/20200221-701/)
 
-    - 検索条件の例
+  - 検索条件の例
       - ```cache:``` 特定のWebページのGoogleによるキャッシュバージョンを表示
       - ```filetype:``` 特定のファイル形式のドキュメントを表示
       - ```imagesize:``` 特定サイズの画像を表示
@@ -48,7 +58,7 @@
       - ```inurl:``` URL内に特定の単語が含まれるページを表示
       - ```intitle:``` ページのタイトルに特定の単語が含まれるウェブページを表示
 
-    - 単独指定の例
+  - 単独指定の例
       - URL内に特定の単語が含まれるページを表示する
         - ```inurl:/global-protect```
 
@@ -56,11 +66,12 @@
         - ```intitle:能動的サイバー防御```
         - ```intitle:GlobalProtect Portal```
 
-    - 複数指定の例
+  - 複数指定の例
       - サイト指定 + URL内のワードを指定する
-        - ```site:github.com inurl: exam``` 「inurl:」は、URLに「exam」が含まれているかだけを見ている。Webページ本文内に「exam」があっても、「exam」がURLに含まれていなければヒットしない。
+        - ```site:github.com inurl: exam```
+「inurl:」は、URLに「exam」が含まれているかだけを見ている。Webページ本文内に「exam」があっても、「exam」がURLに含まれていなければヒットしない。
 
-      - サイト指定 + Webページの本文やタイトルも対象とする
+      - サイト指定 + Webページの本文やタイトルを指定する
         - ```site:github.com exam``` 
         - ```site:fortinet.com Pythonコード```
         - ```site:qiita.com Maltego```
