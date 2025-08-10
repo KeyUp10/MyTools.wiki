@@ -130,9 +130,6 @@
 ### VPN機能(20250810追加)
 <img width="1388" height="534" alt="Edge新機能(VPN)_20250810" src="https://github.com/user-attachments/assets/168e5106-1b2e-4dbd-82ac-37a6b1800f2a" />
 
-# Excel
-[Excelで「配色」に迷わない、デフォルトテーマという最適解](https://xtech.nikkei.com/atcl/nxt/column/18/00286/061700367/)
-
 # VBScript
 [「VBScript」の非推奨・削除に備えよ ～MicrosoftがVBS依存を検出する方法を案内](https://forest.watch.impress.co.jp/docs/news/2015096.html)
 
