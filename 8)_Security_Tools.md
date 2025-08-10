@@ -59,7 +59,7 @@
       - ```intitle:``` ページのタイトルに特定の単語が含まれるウェブページを表示
 
   - 単独指定の例
-      - URL内に特定の単語が含まれるページを表示する
+      - URLの一部に特定の単語が含まれるページを表示する
         - ```inurl:/global-protect```
 
       - ページのタイトルに特定の単語が含まれるウェブページを表示する
@@ -67,26 +67,29 @@
         - ```intitle:GlobalProtect Portal```
 
   - 複数指定の例
-      - サイト指定 + URL内のワードを指定する
+      - Webサイトのドメイン + URLの特定の単語を指定する
         - ```site:github.com inurl: exam```
 「inurl:」は、URLに「exam」が含まれているかだけを見ている。Webページ本文内に「exam」があっても、「exam」がURLに含まれていなければヒットしない。
 
-      - サイト指定 + Webページの本文やタイトルを指定する
+      - Webサイトのドメイン + Webページの本文やタイトルを指定する
         - ```site:github.com exam``` 
         - ```site:fortinet.com Pythonコード```
         - ```site:qiita.com Maltego```
         - ```site:go.jp 能動的サイバー防御```
 
+     - Webサイトのドメイン + URLの特定の単語を指定する + Webページの本文やタイトルを指定する
+        - ```site:github.com inurl:exam exam``` URLにexamを含み、かつページ内にもexamがあるものを探す。
 
-
-
-
+     - Webサイトのドメイン + タイトルの特定の単語を指定する + Webページの本文やタイトルを指定する
+        - ```site:github.com intitle:exam exam``` タイトルにexamを含み、かつページ内にもexamがあるものを探す。
 
 
 
     - ```filetype:PDF 能動的サイバー防御```
 
     - ```site:go.jp 能動的サイバー防御 after:2025```
+
+
 
     - ```intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal```
 
