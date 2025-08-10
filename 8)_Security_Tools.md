@@ -240,12 +240,6 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
 [脆弱性対応におけるリスク評価手法のまとめ_ver1.1](https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003v30-att/f55m8k0000003v94.pdf)
 
-[NVD Dashboard](https://nvd.nist.gov/general/nvd-dashboard)
-
-[JVN](https://jvn.jp/)
-
-[MyJVN にようこそ](https://jvndb.jvn.jp/apis/myjvn/index.html)
-
 # Splunk
 ### 概要
 [Splunk技術コンテンツのご紹介](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_1.html)
