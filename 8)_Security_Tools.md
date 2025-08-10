@@ -88,10 +88,10 @@
 
      - 特定のWebサイト + ファイルの拡張子 + 本文中の特定の単語を指定する(完全一致) 
         - ```site:go.jp filetype:pdf "能動的サイバー防御"``` 日本政府関連サイト（*.go.jp）に限定して検索する。
-        - ```site:mod.go.jp filetype:pdf "能動的サイバー防御``` 防衛省関連サイト（*.mod.go.jp）に限定して検索する。
+        - ```site:mod.go.jp filetype:pdf "能動的サイバー防御"``` 防衛省関連サイト（*.mod.go.jp）に限定して検索する。
 
      - 特定のサブドメインを除外する場合
-        - ```site:mod.go.jp -site:nids.mod.go.jp filetype:pdf "能動的サイバー防御``` 上記条件から防衛研究所関連サイト（nids.mod.go.jp）を除外して検索する。
+        - ```site:mod.go.jp -site:nids.mod.go.jp filetype:pdf "能動的サイバー防御"``` 上記条件から防衛研究所関連サイト（nids.mod.go.jp）を除外して検索する。
 
      - 複数のサブドメインを対象にしたい場合
         - ```site:nisc.go.jp OR site:mod.go.jp filetype:pdf "能動的サイバー防御"``` (nisc.go.jp)と(mod.go.jp)をOR演算子で連結して複数のサブドメインを対象とする。
