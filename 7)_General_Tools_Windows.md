@@ -12,6 +12,12 @@
 
 ![Windows11_スタート画面](https://github.com/user-attachments/assets/dff56cb0-7f6e-448d-a914-76268648160d)
 
+### スタート画面の設定について
+
+<img width="813" height="833" alt="個人用設定(1)" src="https://github.com/user-attachments/assets/1b0e9e9a-500a-4aac-a4ab-3371a7e71b1e" />
+
+<img width="816" height="781" alt="個人用設定(2)" src="https://github.com/user-attachments/assets/503c30f4-9944-4faa-af77-4dce827f3126" />
+
 [Windows11の自動変換をオフにする方法](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/94/) 
 
 [Windows 10でタッチパッドの感度を調整する方法](https://faq.nec-lavie.jp/qasearch/1007/app/servlet/relatedqa?QID=019352)
