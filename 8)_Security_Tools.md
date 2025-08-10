@@ -50,7 +50,7 @@
   - [Google Dorksを使った脆弱なサービスの検索方法－１](https://infoshield.co.jp/blog/security-news/20200213-699/)
   - [Google Dorksを使った脆弱なサービスの検索方法－２](https://infoshield.co.jp/blog/security-news/20200221-701/)
 
-  - 検索条件の例
+  - 演算子の例
       - ```cache:``` 特定のWebページのGoogleによるキャッシュバージョンを表示
       - ```filetype:``` 特定のファイル形式のドキュメントを表示
       - ```imagesize:``` 特定サイズの画像を表示
@@ -83,15 +83,25 @@
      - Webサイトのドメイン + タイトルの特定の単語を指定する + Webページの本文やタイトルを指定する
         - ```site:github.com intitle:exam exam``` タイトルにexamを含み、かつページ内にもexamがあるものを探す。
 
+     - ファイルの拡張子 + 本文中の特定の単語を指定する(完全一致) 
+        - ```filetype:pdf "能動的サイバー防御" ```  拡張子が `.pdf` のファイル、かつPDFファイルの本文・タイトルに「能動的サイバー防御」を含むものを探す。
+
+     - 特定のWebサイト + ファイルの拡張子 + 本文中の特定の単語を指定する(完全一致) 
+        - ```site:go.jp filetype:pdf "能動的サイバー防御" ``` 日本政府関連サイト（*.go.jp）に限定して検索する。
+        - ```site:mod.go.jp filetype:pdf "能動的サイバー防御 ``` 防衛省関連サイト（*mod..go.jp）に限定して検索する。
+
+     - 特定のサブドメインを除外する場合
+        - ```site:mod.go.jp -site:nids.mod.go.jp filetype:pdf "能動的サイバー防御 ``` 上記条件から防衛研究所関連サイト（nids.mod.go.jp）を除外して検索する。
 
 
-    - ```filetype:PDF 能動的サイバー防御```
-
-    - ```site:go.jp 能動的サイバー防御 after:2025```
 
 
+        - ```site:go.jp "能動的サイバー防御" after:2025```
 
-    - ```intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal```
+
+
+     - GHDBより
+        - ```intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal```
 
 # Microsoft Defender for Endpoint
 
