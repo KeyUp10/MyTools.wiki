@@ -94,13 +94,12 @@
         - ```site:mod.go.jp -site:nids.mod.go.jp filetype:pdf "能動的サイバー防御``` 上記条件から防衛研究所関連サイト（nids.mod.go.jp）を除外して検索する。
 
      - 複数のサブドメインを対象にしたい場合
-        - ```site:nisc.go.jp OR site:mod.go.jp filetype:pdf "能動的サイバー防御"``` OR演算子で(nisc.go.jp)と(mod.go.jp)を複数のサブドメインを対象にする。
+        - ```site:nisc.go.jp OR site:mod.go.jp filetype:pdf "能動的サイバー防御"``` (nisc.go.jp)と(mod.go.jp)をOR演算子で連結して複数のサブドメインを対象とする。
 
      - ページの公開日を指定したい場合
         - ```site:go.jp "能動的サイバー防御" after:2025-01-01``` 2025年1月1日以降に公開・更新されたページ
-          - Google検索の after: 演算子は、単に年号(例:after:2025)を指定するだけでなく、日付形式(例:after:2025-01-01)を指定することで精度が上がる。
-
         - ```site:go.jp "能動的サイバー防御" after:2025-01-01 before:2025-08-01``` 2025年1月1日から2025年8月1日に公開・更新されたページ
+          - Google検索の after: 演算子は、単に年号(例:after:2025)を指定するだけでなく、日付形式(例:after:2025-01-01)を指定することで精度が上がる。
 
      - GHDBより
         - ```intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal```
