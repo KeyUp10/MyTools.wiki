@@ -240,33 +240,11 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
 [脆弱性対応におけるリスク評価手法のまとめ_ver1.1](https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003v30-att/f55m8k0000003v94.pdf)
 
-[CVE Program](https://www.cve.org/)
-
-[Search Vulnerability Database](https://nvd.nist.gov/vuln/search)
-
-[Search Common Platform Enumerations (CPE)](https://nvd.nist.gov/products/cpe/search)
-
 [NVD Dashboard](https://nvd.nist.gov/general/nvd-dashboard)
 
 [JVN](https://jvn.jp/)
 
-[JVN iPedia](https://jvndb.jvn.jp/)
-
-[JVN 注意警戒情報サービス](https://jvndb.jvn.jp/alert/)
-
 [MyJVN にようこそ](https://jvndb.jvn.jp/apis/myjvn/index.html)
-
-[CVSS計算ソフトウェア多国語版](https://jvndb.jvn.jp/cvss/) (https://jvndb.jvn.jp/cvss/ja/v31.html#CVSS:3.1/【AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N】)
-
-[Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
-
-[CVEdetails.com](https://www.cvedetails.com/)
-
-[CVEdetails.com APIs](https://www.cvedetails.com/documentation/apis)
-
-[VI-Engine](https://vi-engine.com/general-vieuser/login?redirect=%2Fgeneral-vieuser%2Fhome)
-
-[CVEをサーチするツール](https://zenn.dev/nana/articles/29db73f84f144f)
 
 # Splunk
 ### 概要
