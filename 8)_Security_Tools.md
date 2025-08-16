@@ -7,6 +7,7 @@
     - [Virustotal sign-in](https://www.virustotal.com/gui/sign-in)
     - [Virustotal API1](https://docs.virustotal.com/reference/overview)
     - [Virustotal API2](https://docs.virustotal.com/reference/url-info)
+    - [70以上のウイルス対策エンジンで一括検査！ VirusTotalの信頼性と使い方](https://vpn-taizen.com/virustotal_reliability/)
   - [トレンドマイクロ 脅威データベース](https://www.trendmicro.com/vinfo/jp/threat-encyclopedia)
   - [URLhaus](https://urlhaus.abuse.ch/)
   - [LOLBAS](https://lolbas-project.github.io/)
