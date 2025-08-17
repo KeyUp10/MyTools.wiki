@@ -169,8 +169,8 @@
 
 [タブ、行間、段落前後間隔、段組み.pdf](https://github.com/user-attachments/files/20022493/default.pdf)
 
-# Microsoft Graveyard
-[Microsoft Graveyard](https://killedbymicrosoft.info/)
+- Microsoft Graveyard
+  - [Microsoft Graveyard](https://killedbymicrosoft.info/)
 
 - Microsoft Defender for Endpoint
     - https://learn.microsoft.com/ja-jp/
@@ -234,6 +234,3 @@
 
 - スコアを改善するためのアクションを実行する】
   - [ 推奨されるアクション ] タブには、考えられる攻撃対象領域に対処するセキュリティに関する推奨事項が一覧表示されます。 また、それら状態 (対処予定、計画済み、リスクの許容、サード パーティによる解決、代替の軽減策による解決、完了) も示されます。すべての改善アクションを検索、フィルター処理、およびグループ化できます。
-
-
-
