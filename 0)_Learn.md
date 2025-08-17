@@ -1,9 +1,7 @@
 【2025年8月度】
-- NIST800
-- AZ-900
-- MS-900
-- LinuC101, 102
+- SC
 - CCNA
+- DNS
+- LinuC101, 102
 - Python
 - Vi
-- SC
