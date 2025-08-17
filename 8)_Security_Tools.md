@@ -201,8 +201,10 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
 - NIST関連記事
   - [NIST サイバーセキュリティフレームワーク 2.0を解説｜約10年ぶりの大幅改訂、押さえるべき要点とは？](https://www.nri-secure.co.jp/blog/nist-cybersecurity-framework-2.0)
-
   - [ソフトウェア協会、NISTのセキュアソフトウェア開発フレームワーク日本語翻訳版を公開](https://japan.zdnet.com/article/35235311/)
+  - [NIST（米国標準技術研究所）とセキュリティ（その２）～NIST SP800-53の概要～](https://www.intellilink.co.jp/column/security/2019/091100.aspx)
+  - [The Ultimate Guide to NIST SP 800-53](https://hyperproof.io/nist-800-53/)
+  - [NIST SP 800-53とは？　解説と対策](https://www.manageengine.jp/solutions/nist_publications/nist_SP800-53/lp/)
 
 # 暗号鍵管理
 [CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
