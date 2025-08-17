@@ -234,11 +234,11 @@
   - [DV、OV、EVの各 SSL証明書の違いとは？](https://www.digicert.com/jp/difference-between-dv-ov-and-ev-ssl-certificates)
 
 - パスキー、パスワードレス、FIDO認証
-  - [FIDO認証を回避するダウングレード攻撃手法、プルーフポイントが危険性を指摘](https://japan.zdnet.com/article/35236693/)
   - [パスキー管理の注意点：変更も削除もあなたの手で--実はけっこう複雑な仕組みとは - (page 3)](https://japan.zdnet.com/article/35236443/3/)
-  - 特定のFIDOベースの認証実装がダウングレード攻撃に対して脆弱（ぜいじゃく）である可能性
-    - 「Windows」上で「Safari」ブラウザーを使用する場合は、「Microsoft Entra ID」によるパスキー（FIDO2）認証がサポートされていない。
-    - 「ChromeOS」でも「Chrome」以外の主要ブラウザーではMicrosoft Entra IDのFIDO2認証がサポートされていない。
+  - [FIDO認証を回避するダウングレード攻撃手法、プルーフポイントが危険性を指摘](https://japan.zdnet.com/article/35236693/)
+    - 特定のFIDOベースの認証実装がダウングレード攻撃に対して脆弱（ぜいじゃく）である可能性
+      - 「Windows」上で「Safari」ブラウザーを使用する場合は、「Microsoft Entra ID」によるパスキー（FIDO2）認証がサポートされていない。
+      - 「ChromeOS」でも「Chrome」以外の主要ブラウザーではMicrosoft Entra IDのFIDO2認証がサポートされていない。
       - FIDO以外の代替認証方法が用意されていることを前提とする。
       - 標的（被害者）に、メールやショートメッセージ（SMS）、OAuth同意リクエストなどを通じてフィッシングサイトなどへのリンクを送り付ける。
       - 被害者がリンクをクリックすると、上述のフィッシュレットによって被害者に認証エラーのメッセージが表示され、別の方法を選択するよう促される。
