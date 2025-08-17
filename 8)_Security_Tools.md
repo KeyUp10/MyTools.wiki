@@ -147,26 +147,26 @@
      - GHDBより
         - ```intext:GlobalProtect Portal inurl:/global-protect intitle:GlobalProtect Portal```
 
-# フレームワーク
-[MITRE ATT&CK](https://attack.mitre.org/)
+- MITRE ATT&CK
+  - [MITRE ATT&CK](https://attack.mitre.org/)
+  - [MITRE ATLASとは何か？：概要編](https://www.trendmicro.com/ja_jp/jp-security/25/b/expertview-20250228-01.html)
 
-[MITRE ATLASとは何か？：概要編](https://www.trendmicro.com/ja_jp/jp-security/25/b/expertview-20250228-01.html)
+- FedRAMP
+  - [FedRAMP](https://www.trendmicro.com/ja_jp/jp-security/23/k/securitytrend-20231130-01.html#1)
 
-[FedRAMP](https://www.trendmicro.com/ja_jp/jp-security/23/k/securitytrend-20231130-01.html#1)
+- 生成AI関連
+  - [日本ネットワークセキュリティ協会(JNSA) 生成AIを利用する上でのセキュリティ成熟度モデル 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
+  - [IPA AIセーフティに関するレッドチーミング手法ガイド](https://aisi.go.jp/effort/effort_framework/guide_to_red_teaming_methodology_on_ai_safety/)
 
-[日本ネットワークセキュリティ協会(JNSA) 生成AIを利用する上でのセキュリティ成熟度モデル 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
+- SOC2
+  - [サービスの統制を保証する「SOC2」の概要をざっくりまとめてみた](https://dev.classmethod.jp/articles/soc2_overview/)
 
-[IPA AIセーフティに関するレッドチーミング手法ガイド](https://aisi.go.jp/effort/effort_framework/guide_to_red_teaming_methodology_on_ai_safety/)
+- 経産省
+  - [経産省「サプライチェーン強化に向けたセキュリティ対策評価制度構築に向けた中間取りまとめ」公表](https://scan.netsecurity.ne.jp/article/2025/04/28/52761.html)
+  - https://www.meti.go.jp/press/2025/04/20250414002/20250414002.html
+  - https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 
-[サービスの統制を保証する「SOC2」の概要をざっくりまとめてみた](https://dev.classmethod.jp/articles/soc2_overview/)
-
-[経産省「サプライチェーン強化に向けたセキュリティ対策評価制度構築に向けた中間取りまとめ」公表](https://scan.netsecurity.ne.jp/article/2025/04/28/52761.html)
-
-https://www.meti.go.jp/press/2025/04/20250414002/20250414002.html
-
-https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
-
-- NIST文書
+- NIST
   - [NIST Special Publication 800-37 Revision 2](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/NIST.SP.800-37r2_JA.pdf)
   - [NIST Special Publication 800-53 Revision 5](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/begoj9000000bbdx.pdf)
   - [NIST Special Publication 800-53B](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/begoj9000000bbez.pdf)
@@ -206,41 +206,29 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
   - [The Ultimate Guide to NIST SP 800-53](https://hyperproof.io/nist-800-53/)
   - [NIST SP 800-53とは？　解説と対策](https://www.manageengine.jp/solutions/nist_publications/nist_SP800-53/lp/)
 
-# 暗号鍵管理
-[CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
+- 暗号鍵管理
+  - [CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
+  - [NIST cryptographic Key Management System (CKMS)](https://csrc.nist.gov/glossary/term/cryptographic_key_management_system)
+  - [IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイドライン](https://www.ipa.go.jp/security/crypto/guideline/ckms.html)
+  - [IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理システム設計指針（基本編）Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0.pdf)
+  - [IPA CKMS（Cryptographic Key Management System）関連 CKMS設計指針（基本編）チェックシート](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0-checksheets.pdf)
+  - [IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイダンス ～暗号鍵管理システム設計指針の理解を助ける副読本～ Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3004-1.0.pdf)
 
-[NIST cryptographic Key Management System (CKMS)](https://csrc.nist.gov/glossary/term/cryptographic_key_management_system)
+- データ
+  - [AkaRank Web サイトランキング](https://www.akamai.com/ja/security-research/akarank)
 
-[IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイドライン](https://www.ipa.go.jp/security/crypto/guideline/ckms.html)
+- ダークウェブ
+  - [NICTER Blog](https://blog.nicter.jp/)
 
-[IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理システム設計指針（基本編）Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0.pdf)
+- アプリケーション
+  - [JPCERT/CC 公式GitHub](https://github.com/JPCERTCC)
 
-[IPA CKMS（Cryptographic Key Management System）関連 CKMS設計指針（基本編）チェックシート](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0-checksheets.pdf)
-
-[IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイダンス ～暗号鍵管理システム設計指針の理解を助ける副読本～ Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3004-1.0.pdf)
-
-# データ
-[AkaRank Web サイトランキング](https://www.akamai.com/ja/security-research/akarank)
-
-# ダークウェブ
-[NICTER Blog](https://blog.nicter.jp/)
-
-# アプリケーション
-[JPCERT/CC 公式GitHub](https://github.com/JPCERTCC)
-
-# サーバ証明書
-[Let's Encrypt](https://letsencrypt.org/ja/)
-
-[HTTPSの普及と証明書の無料発行に寄与--「Let's Encrypt」の軌跡](https://japan.zdnet.com/article/35235355/)
-
-[Let's Encryptは最短6日間、加速するサーバー証明書有効期間の短期化](https://xtech.nikkei.com/atcl/nxt/column/18/00001/10361/)
-
-[世界最大の認証局Let's EncryptがOCSPサポート停止、企業ユーザーにも影響](https://xtech.nikkei.com/atcl/nxt/column/18/02958/092600001/?i_cid=nbpnxt_sied_blogcard)
-
-[サーバー証明書はOCSPサポート停止後どうなる、Let's Encryptの別の狙い指摘する声](https://xtech.nikkei.com/atcl/nxt/column/18/02958/092700002/)
-
-[OV証明書とEV証明書の見分け方](https://qiita.com/hisato_imanishi/items/0aed2c3f5f87c1848d34)
-
-[DV証明書/OV証明書/EV証明書の確認方法](https://qiita.com/testnin2/items/51697ad87f896f154a80)
-
-[DV、OV、EVの各 SSL証明書の違いとは？](https://www.digicert.com/jp/difference-between-dv-ov-and-ev-ssl-certificates)
+- サーバ証明書
+  - [Let's Encrypt](https://letsencrypt.org/ja/)
+  - [HTTPSの普及と証明書の無料発行に寄与--「Let's Encrypt」の軌跡](https://japan.zdnet.com/article/35235355/)
+  - [Let's Encryptは最短6日間、加速するサーバー証明書有効期間の短期化](https://xtech.nikkei.com/atcl/nxt/column/18/00001/10361/)
+  - [世界最大の認証局Let's EncryptがOCSPサポート停止、企業ユーザーにも影響](https://xtech.nikkei.com/atcl/nxt/column/18/02958/092600001/?i_cid=nbpnxt_sied_blogcard)
+  - [サーバー証明書はOCSPサポート停止後どうなる、Let's Encryptの別の狙い指摘する声](https://xtech.nikkei.com/atcl/nxt/column/18/02958/092700002/)
+  - [OV証明書とEV証明書の見分け方](https://qiita.com/hisato_imanishi/items/0aed2c3f5f87c1848d34)
+  - [DV証明書/OV証明書/EV証明書の確認方法](https://qiita.com/testnin2/items/51697ad87f896f154a80)
+  - [DV、OV、EVの各 SSL証明書の違いとは？](https://www.digicert.com/jp/difference-between-dv-ov-and-ev-ssl-certificates)
