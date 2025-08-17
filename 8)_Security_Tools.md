@@ -35,6 +35,32 @@
   - [CVEdetails.com APIs](https://www.cvedetails.com/documentation/apis)
   - [VI-Engine](https://vi-engine.com/general-vieuser/login?redirect=%2Fgeneral-vieuser%2Fhome)
 
+- 脆弱性評価・管理
+    - [IPA 脆弱性対策関連情報](https://www.ipa.go.jp/security/vuln/scap/index.html)
+    - [IPA 共通脆弱性評価システムCVSS v3概説](https://www.ipa.go.jp/security/vuln/scap/cvssv3.html)
+    - [4年ぶりの改訂となった「CVSS v4.0」‐脆弱性管理で抑えておくべきポイントは？](https://www.trendmicro.com/ja_jp/jp-security/23/k/securitytrend-20231122-02.html#4)
+    - [CVSSバージョン4.0の変更点と活用可能性](https://www.pwc.com/jp/ja/knowledge/column/awareness-cyber-security/cvss-ver4.html)
+    - [脆弱性対応におけるリスク評価手法のまとめ_ver1.1](https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003v30-att/f55m8k0000003v94.pdf)
+    - [脆弱性管理の手引書_システム管理者編（Ver.1.0）公開版](https://www.nca.gr.jp/activity/pub_doc/2024/imgs_u/%E8%84%86%E5%BC%B1%E6%80%A7%E7%AE%A1%E7%90%86%E3%81%AE%E6%89%8B%E5%BC%95%E6%9B%B8_%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E7%AE%A1%E7%90%86%E8%80%85%E7%B7%A8%201.0%E7%89%88(%E5%85%AC%E9%96%8B%E7%89%88).pdf)
+
+- 脆弱性評価指標の例
+  - CVSS
+    - CVSS は潜在的な危険度を示すもので、実際に悪用される可能性までは考慮されていない。
+    - スコアに利用されるのは「攻撃経路」「複雑さ」「必要な特権」「ユーザーインタラクションの有無」「情報の CIA（機密性 完全性 可用性）への影響」といったパラメータである。
+    - 攻撃が発見者の PoC だけなのか、実際に攻撃が発生しているのか、必要な条件に適合する業界やシステムといった要素は含まれない。
+
+  - EPSS（Exploit Prediction Scoring System）
+    - CVSS の課題点を補うものとして、ソフトウェアの脆弱性が悪用される可能性（確率）をデータ駆動型で推定するもので、攻撃の可能性を指標化する。
+    - 指標は 0 から 1 の間で 1 がもっとも危険ということになる。逆に言えば、CVSS で考慮されるようなシナリオは含まれない。
+
+  - KEVカタログ
+    - CISA が公開しているもので、実際に攻撃が発生しており即応が求められる脆弱性のカタログである。
+    - EPSS でスコアが高いものは KEVカタログにも掲載される脆弱性が多い。
+
+- CVSS と EPSS 双方の組み合わせによる効果
+  - CVSS が 7 以上の脆弱性について、実際に攻撃が発生したものは 6.1 ％程度という統計が EPSS の論文で出されている。
+  - EPSS や KEVカタログの情報を組み合わせることでより効果的な脆弱性対応が可能になる。
+
 - OSINT
   - [SHODAN](https://www.shodan.io/)
 一般的なWeb検索（Googleなどを用いて検索）ではヒットしないような、インターネットに接続されているデバイスを検索できる検索エンジンです。
@@ -190,32 +216,6 @@ https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
 [IPA CKMS（Cryptographic Key Management System）関連 CKMS設計指針（基本編）チェックシート](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3002-1.0-checksheets.pdf)
 
 [IPA CKMS（Cryptographic Key Management System）関連 暗号鍵管理ガイダンス ～暗号鍵管理システム設計指針の理解を助ける副読本～ Ver.1](https://www.ipa.go.jp/security/crypto/guideline/gmcbt80000005u7d-att/ipa-cryptrec-gl-3004-1.0.pdf)
-
-- 脆弱性評価・管理
-    - [IPA 脆弱性対策関連情報](https://www.ipa.go.jp/security/vuln/scap/index.html)
-    - [IPA 共通脆弱性評価システムCVSS v3概説](https://www.ipa.go.jp/security/vuln/scap/cvssv3.html)
-    - [4年ぶりの改訂となった「CVSS v4.0」‐脆弱性管理で抑えておくべきポイントは？](https://www.trendmicro.com/ja_jp/jp-security/23/k/securitytrend-20231122-02.html#4)
-    - [CVSSバージョン4.0の変更点と活用可能性](https://www.pwc.com/jp/ja/knowledge/column/awareness-cyber-security/cvss-ver4.html)
-    - [脆弱性対応におけるリスク評価手法のまとめ_ver1.1](https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003v30-att/f55m8k0000003v94.pdf)
-    - [脆弱性管理の手引書_システム管理者編（Ver.1.0）公開版](https://www.nca.gr.jp/activity/pub_doc/2024/imgs_u/%E8%84%86%E5%BC%B1%E6%80%A7%E7%AE%A1%E7%90%86%E3%81%AE%E6%89%8B%E5%BC%95%E6%9B%B8_%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E7%AE%A1%E7%90%86%E8%80%85%E7%B7%A8%201.0%E7%89%88(%E5%85%AC%E9%96%8B%E7%89%88).pdf)
-
-- 脆弱性評価指標の例
-  - CVSS
-    - CVSS は潜在的な危険度を示すもので、実際に悪用される可能性までは考慮されていない。
-    - スコアに利用されるのは「攻撃経路」「複雑さ」「必要な特権」「ユーザーインタラクションの有無」「情報の CIA（機密性 完全性 可用性）への影響」といったパラメータである。
-    - 攻撃が発見者の PoC だけなのか、実際に攻撃が発生しているのか、必要な条件に適合する業界やシステムといった要素は含まれない。
-
-  - EPSS（Exploit Prediction Scoring System）
-    - CVSS の課題点を補うものとして、ソフトウェアの脆弱性が悪用される可能性（確率）をデータ駆動型で推定するもので、攻撃の可能性を指標化する。
-    - 指標は 0 から 1 の間で 1 がもっとも危険ということになる。逆に言えば、CVSS で考慮されるようなシナリオは含まれない。
-
-  - KEVカタログ
-    - CISA が公開しているもので、実際に攻撃が発生しており即応が求められる脆弱性のカタログである。
-    - EPSS でスコアが高いものは KEVカタログにも掲載される脆弱性が多い。
-
-- CVSS と EPSS 双方の組み合わせによる効果
-  - CVSS が 7 以上の脆弱性について、実際に攻撃が発生したものは 6.1 ％程度という統計が EPSS の論文で出されている。
-  - EPSS や KEVカタログの情報を組み合わせることでより効果的な脆弱性対応が可能になる。
 
 # データ
 [AkaRank Web サイトランキング](https://www.akamai.com/ja/security-research/akarank)
