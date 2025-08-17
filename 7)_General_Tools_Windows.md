@@ -171,3 +171,69 @@
 
 # Microsoft Graveyard
 [Microsoft Graveyard](https://killedbymicrosoft.info/)
+
+- Microsoft Defender for Endpoint
+    - https://learn.microsoft.com/ja-jp/
+    - https://lsecurity.microsoft.com
+    - aka.ms/Investigate-Incidents
+    - aka.ms/Investigate-Alerts
+    - aka.ms/MTPVideos(Incident Management Tutorial)
+    - aka.ms/MTPDocsSH
+    - aka.ms/zerotrust
+    - aka.ms/aaddev
+    - aka.ms/power-automate-docs
+
+  - アラートの重大度
+    - 重大度
+      - 高 (赤) 
+      - 高度な永続的な脅威 (APT) に関連してよく見られるアラート。これらのアラートは、デバイスに与える可能性のある損害の重大度が高いため、リスクが高いことを示します。たとえば、資格情報盗難ツールのアクティビティ、グループに関連付けられていないランサムウェア アクティビティ、セキュリティ センサーの改ざん、人間の敵対者を示す悪意のあるアクティビティなどがあります。
+
+      - 中 (オレンジ) 
+      - 高度な永続的脅威 (APT) の一部である可能性がある、エンドポイント検出と侵害後の動作からのアラート。 これには、攻撃段階の一般的な動作、異常なレジストリの変更、疑わしいファイルの実行などが含まれます。内部セキュリティ テストの一部である場合もありますが、高度な攻撃の一部でもある可能性があるため、調査が必要です。
+
+      - 低 (黄色) 
+      - 一般的なマルウェアに関連する脅威に関するアラート。 たとえば、hack-tools、探索コマンドの実行、ログのクリアなどのマルウェア以外のハッキング ツールは、多くの場合、組織を対象とする高度な脅威を示していません。 また、organization内のユーザーによる分離されたセキュリティ ツールのテストからも発生する可能性があります。
+
+      - 情報 (灰色)
+      - ネットワークに有害と見なされない可能性があるが、潜在的なセキュリティ問題に対する組織のセキュリティ認識を促進できるアラート。
+
+  - Microsoft Defender ウイルス対策 (Microsoft Defender AV) と Defender for Endpoint アラートの比較
+    - 異なるスコープを表しているため、重大度は異なります。 
+    - Microsoft Defender AV の脅威の重大度は、検出された脅威 (マルウェア) の絶対重大度を表し、感染した場合に個々のデバイスに潜在的なリスクに基づいて割り当てられます。
+    - Microsoft Defender for Endpoint アラートの重大度は、検出された動作の重大度、デバイスに対する実際のリスク、および最も重要なのは組織に対する潜在的なリスクを表します。
+    - Microsoft Defender AV によって検出された脅威を対象とする Defender for Endpoint アラートの深刻度は、脅威がデバイスに感染せず、実際の損害がなかったため "通知" として分類されます。
+    - 実行中に商用マルウェアに関するアラートが検出されましたが、Microsoft Defender AV によってブロックおよび修復されたアラートは、個々のデバイスに何らかの損害を与えた可能性がありますが、組織の脅威を引き起こさないため、"低" に分類されます。
+    - 実行中に検出されたマルウェアに関するアラート。個々のデバイスだけでなく、最終的にブロックされたかどうかにかかわらず、organizationに脅威を与える可能性があるアラートは、"Medium" または "High" にランク付けされる可能性があります。
+    - ブロックまたは修復されなかった疑わしい動作アラートは、同じ組織の脅威に関する考慮事項に従って、"Low"、"Medium"、または "High" とランク付けされます。
+
+- Microsoft セキュア スコアについて
+  - Microsoft Defender ポータルの 露出管理 ツールの一部です。セキュリティ スコアの推奨事項に従うことで、組織を脅威から保護できます。 
+  -組織は Microsoft Defender ポータルの一元化されたダッシュボードから、Microsoft 365 の ID、アプリ、デバイスを監視してセキュリティを改善できます。
+
+- セキュア スコアに含まれる製品
+  - 現在、次の製品が推奨されています。
+
+    - Microsoft Defender for Office
+    - Exchange Online
+    - Microsoft Entra ID
+    - Microsoft Defender for Endpoint
+    - Microsoft Defender for Identity
+    - クラウドアプリ向けのMicrosoft Defender
+    - Microsoft Purview 情報保護
+    - Defender for Cloud Apps（クラウドアプリケーション用ディフェンダー）
+    - Microsoft Teams
+    - アプリ ガバナンス
+    - Citrix ShareFile
+    - Docusign
+    - GitHub
+    - Okta
+    - セールスフォース
+    - ServiceNow
+    - SharePoint Online
+    - Zoom
+
+- スコアを改善するためのアクションを実行する】
+  - [ 推奨されるアクション ] タブには、考えられる攻撃対象領域に対処するセキュリティに関する推奨事項が一覧表示されます。 また、それら状態 (対処予定、計画済み、リスクの許容、サード パーティによる解決、代替の軽減策による解決、完了) も示されます。すべての改善アクションを検索、フィルター処理、およびグループ化できます。
+
+
+
