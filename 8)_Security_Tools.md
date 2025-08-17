@@ -217,10 +217,6 @@ SharePoint Online
 
 [FedRAMP](https://www.trendmicro.com/ja_jp/jp-security/23/k/securitytrend-20231130-01.html#1)
 
-[NIST サイバーセキュリティフレームワーク 2.0を解説｜約10年ぶりの大幅改訂、押さえるべき要点とは？](https://www.nri-secure.co.jp/blog/nist-cybersecurity-framework-2.0)
-
-[ソフトウェア協会、NISTのセキュアソフトウェア開発フレームワーク日本語翻訳版を公開](https://japan.zdnet.com/article/35235311/)
-
 [日本ネットワークセキュリティ協会(JNSA) 生成AIを利用する上でのセキュリティ成熟度モデル 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
 
 [IPA AIセーフティに関するレッドチーミング手法ガイド](https://aisi.go.jp/effort/effort_framework/guide_to_red_teaming_methodology_on_ai_safety/)
@@ -232,6 +228,44 @@ SharePoint Online
 https://www.meti.go.jp/press/2025/04/20250414002/20250414002.html
 
 https://www.meti.go.jp/press/2025/04/20250414002/20250414002-1.pdf
+
+- NIST文書
+  - [NIST Special Publication 800-37 Revision 2](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/NIST.SP.800-37r2_JA.pdf)
+  - [NIST Special Publication 800-53 Revision 5](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/begoj9000000bbdx.pdf)
+  - [NIST Special Publication 800-53B](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/begoj9000000bbez.pdf)
+
+- NIST SP 800-53 の概要
+  - 目的:
+    - 情報システムをより安全にし、効果的にリスク管理を行うことを目的としています。﻿
+  - 対象:
+    - 米国連邦政府機関、民間企業、国際組織など、情報システムを扱うあらゆる組織が対象となります。﻿
+  - 内容:
+    - セキュリティ管理策とプライバシー管理策の2つの側面から構成されています。﻿
+  - 改訂版:
+    - 現在、最新版はRevision 5です。﻿
+  - 活用:
+    - 米国政府機関では、連邦情報セキュリティ管理法（FISMA）に基づき、NIST SP 800-53の遵守が義務付けられています。また、民間企業や国際組織でも、セキュリティ対策のフレームワークとして広く活用されています。
+
+- NIST SP 800-53 の主な内容
+  - セキュリティ管理策:
+    - アクセス制御、メディアの保護、インシデント対応、システムおよび情報の完全性など、多岐にわたるセキュリティ対策が規定されています。﻿
+  - プライバシー管理策:
+    - 個人情報の公正な運用に関する原則（Fair Information Practice Principles）に基づき、プライバシー保護のための管理策が定められています。﻿
+  - ファミリー:
+    - 管理策は20のファミリーに分類され、それぞれに複数の管理策が含まれています。﻿
+  - ベースライン管理策:
+    - 情報システムの重要度（高、中、低）に応じて、必須となる管理策がベースラインとして規定されています。﻿
+
+- NIST SP 800-53 と関連文書
+  - NIST SP 800-171:
+    - NIST SP 800-53を基に、民間企業やサプライチェーン向けに要件を抽出したものです。﻿
+  - NIST SP 800-161:
+    - サプライチェーンのリスクマネジメントに関する管理策が規定されています。﻿
+
+- NIST関連記事
+  - [NIST サイバーセキュリティフレームワーク 2.0を解説｜約10年ぶりの大幅改訂、押さえるべき要点とは？](https://www.nri-secure.co.jp/blog/nist-cybersecurity-framework-2.0)
+
+  - [ソフトウェア協会、NISTのセキュアソフトウェア開発フレームワーク日本語翻訳版を公開](https://japan.zdnet.com/article/35235311/)
 
 # 暗号鍵管理
 [CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
