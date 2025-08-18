@@ -8,7 +8,7 @@
 [eValue](https://akbev2.anet-intra.jp/vwebapp/Account/Logon?ReturnUrl=%2Fvwebapp%2FPortal)
 
 ### 社内メール関連
-[アルファメールプレミア ログイン](https://www.alpha-prm.jp/login.html)
+[Outlook](https://outlook.office.com/mail/)
 
 ### 評価関連
 [カオナビ](https://service.kaonavi.jp/login)
