@@ -124,3 +124,30 @@ https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A40.html
 # ASEC
 [ASEC](https://asec.ahnlab.com/jp/)
 
+- Splunk
+  - 概要
+    - [Splunk技術コンテンツのご紹介](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_1.html)
+    - [Splunkを体験してみよう！](https://licensecounter.jp/engineer-voice/blog/articles/20191004_splunk.html)
+    - [はじめてのSplunk その1：サーチ言語(SPL)とは？](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_1spl.html)
+    - [はじめてのSplunk その2：データを検索してみる](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_2.html)
+    - [はじめてのSplunk その3：フィールドを抽出する](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_3.html)
+    - [はじめてのSplunk その5：Splunk Appsとは](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_5splunk_apps.html)
+    - [Splunk Dashboard Studioのソースコードについて改めて整理してみた](https://qiita.com/ykoe/items/474f34e282ef860cf700)
+    - [デプロイメントサーバークラスターによってフォワーダー管理の可用性向上！ダッシュボードスタジオでより柔軟なカスタマイズが可能になりました。](https://www.macnica.co.jp/public-relations/news/2024/144978/)
+    - [Splunkにおけるダッシュボードの機能比較](https://jpn.nec.com/cybersecurity/blog/250307/index.html)
+
+  -  ダッシュボード作成
+    - [はじめてのSplunk その4：ダッシュボードを作ってみる](https://licensecounter.jp/engineer-voice/blog/articles/20200116_splunk_4.html)
+    - [Splunk ダッシュボードの作成](https://docs.sophos.com/esg/sls/help/ja-jp/managingAlerts/exportAlerts/KB0010046-Creating_a_Splunk_Dashboard/index.html)
+    - [使い勝手の良いSplunkダッシュボードの作り方](https://techblog.zozo.com/entry/splunk-easy-to-use-dashboard)
+
+  -  トラブルシュート
+    - [splunkにデータが取り込まれない時のトラブルシュートtips](https://qiita.com/bashi100kmrun/items/a962dbbc6e782f6921e3)
+
+  -  公式
+    - [ダッシュボード設計：ベストプラクティスをもとに作成を始める(パート1)](https://www.splunk.com/ja_jp/blog/tips-and-tricks/dashboard-design-getting-started-with-best-practices-part-1.html)
+    - [Dashboard Studio：ダッシュボードのカスタマイズが簡単に](https://www.splunk.com/ja_jp/blog/platform/dashboard-studio-dashboard-customization-made-easy.html)
+    - [Splunkクイックリファレンスガイド](https://www.splunk.com/ja_jp/resources/splunk-quick-reference-guide.html)
+    - [Lizzy Li's Blog Posts](https://www.splunk.com/en_us/blog/author/elizabethl.html)
+    - [無料トライアル版とダウンロード](https://www.splunk.com/ja_jp/download.html)
+    - [コースカタログ](https://www.splunk.com/ja_jp/training/course-catalog.html?sort=Newest&search=dashboards)
