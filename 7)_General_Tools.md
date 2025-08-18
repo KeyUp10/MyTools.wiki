@@ -48,3 +48,6 @@ https://leetcode.com/problems/maximum-subarray/description/
 https://www.aspicjapan.org/asu/article/36413
 
 https://atcoder.jp/topsic
+
+- 技術者ブログ
+  - [whakamarie](https://pixcelo.github.io/whakamarie/)
