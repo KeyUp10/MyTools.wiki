@@ -57,3 +57,59 @@ MsgBox "以下の処理が完了しました。" + vbCrLf + "  ・全シート�
 
 End Sub
 ```
+
+- 全シートの右側ヘッダーにユーザ入力の値を挿入するマクロ
+```
+Sub MyTool_2()
+
+Dim ws As Worksheet
+Dim DocuNum As Variant
+Dim MyResult As String
+
+DocuNum = InputBox("文書番号を入力してください", "文書番号の入力", "6桁の数字を指定してください")
+
+If DocuNum Like "######" = False Then
+
+    MsgBox "6桁の数字が入力されなかったため、処理をせずに終了します。"
+    
+    Exit Sub
+
+End If
+
+MyResult = TypeName(DocuNum)
+
+If MyResult = "String" Then
+
+    DocuNum = CLng(DocuNum)
+
+Else
+
+    MsgBox "想定外の値が入力されたため、処理をせずに終了します。"
+
+    Exit Sub
+
+End If
+
+For Each ws In Application.ActiveWorkbook.Worksheets
+
+    ws.Activate
+
+    With ActiveSheet.PageSetup
+    
+    .LeftHeader = "" '左側ヘッダー: なし
+    .CenterHeader = ""  '中央ヘッダー: なし
+    .RightHeader = "&""游ゴシック""&11文書番号:" & DocuNum
+    .LeftFooter = "" '左側フッター: なし
+    .CenterFooter = "" '中央フッター: なし
+    .RightFooter = "" '右側 フッター: なし
+
+    End With
+
+Next ws
+
+Application.ActiveWorkbook.Worksheets(1).Activate
+
+MsgBox "以下の処理が完了しました。" + vbCrLf + "  ・右側フッターへの文書番号入力"
+
+End Sub
+```
