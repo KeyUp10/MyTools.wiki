@@ -109,7 +109,7 @@ Next ws
 
 Application.ActiveWorkbook.Worksheets(1).Activate
 
-MsgBox "以下の処理が完了しました。" + vbCrLf + "  ・右側フッターへの文書番号入力"
+MsgBox "以下の処理が完了しました。" + vbCrLf + "  ・右側ヘッダーへの文書番号入力"
 
 End Sub
 ```
