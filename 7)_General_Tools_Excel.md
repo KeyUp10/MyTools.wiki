@@ -98,7 +98,7 @@ For Each ws In Application.ActiveWorkbook.Worksheets
     
     .LeftHeader = "" '左側ヘッダー: なし
     .CenterHeader = ""  '中央ヘッダー: なし
-    .RightHeader = "&""游ゴシック""&11文書番号:" & DocuNum
+    .RightHeader = "&""游ゴシック""&11文書番号: " & DocuNum
     .LeftFooter = "" '左側フッター: なし
     .CenterFooter = "" '中央フッター: なし
     .RightFooter = "" '右側 フッター: なし
@@ -208,7 +208,7 @@ For Each ws In Application.ActiveWorkbook.Worksheets
 
     With ActiveSheet.PageSetup
     
-    .RightHeader = "&amp;""游ゴシック""&amp;11文書番号: " &amp; DocuNum
+    .RightHeader = "&""游ゴシック""&11文書番号: " &amp; DocuNum
 
     End With
 
