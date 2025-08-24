@@ -25,6 +25,7 @@
   - [NVD Dashboard](https://nvd.nist.gov/general/nvd-dashboard)
   - [Search Vulnerability Database](https://nvd.nist.gov/vuln/search)
   - [Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+  - [SSVC-Calculator](https://www.cisa.gov/ssvc-calculator)
   - [JVN](https://jvn.jp/)
   - [MyJVN にようこそ](https://jvndb.jvn.jp/apis/myjvn/index.html)
   - [JVN iPedia](https://jvndb.jvn.jp/)
