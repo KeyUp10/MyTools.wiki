@@ -10,6 +10,9 @@
 ### 社内メール関連
 [Outlook](https://outlook.office.com/mail/)
 
+### LINE WORKS
+[LINE WORKS](https://auth.worksmobile.com/login/login?accessUrl=https://talk.worksmobile.com/)
+
 ### 評価関連
 [カオナビ](https://service.kaonavi.jp/login)
 
