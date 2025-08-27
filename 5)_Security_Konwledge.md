@@ -87,6 +87,10 @@
 
 [メモリーリーク](https://c-lang.sevendays-study.com/column-28.html)
 
+[「デジタルサイネージサービス選定時のセキュリティ面での注意点」発行 ～ デジタルサイネージコンソーシアム](https://scan.netsecurity.ne.jp/article/2025/06/04/52984.html?pickup_list_click1=true)
+
+[デジタルサイネージ向けのセキュリティ点検ガイド公開](https://scan.netsecurity.ne.jp/article/2024/08/01/51399.html?pickup_list_click2=true)
+
 [令状のカナリア（Warrant Canary）とは](https://www.cloudflare.com/ja-jp/learning/privacy/what-is-warrant-canary/)
 
 令状のカナリアとは、サービスプロバイダーが行為を行っていないことを記述した公的な声明であり、
