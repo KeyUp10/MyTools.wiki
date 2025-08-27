@@ -1,7 +1,23 @@
-【2025年8月度】
+【2025年9月度】
 - SC
+  - HTML/CSS
+  - HTTP/1.1
+  - JAVA
+  - JapaScript
+  - SQL
+  - TCP/IP
+  - TLS/SSL
+  - DHCP
+  - DNS
+  - シングルサインオン/SAML認証
+  - OAuth2.0
+  - パスワードレス認証/パスキー認証/FIDO2 
+  - AAAフレームワーク(認証(Authentication)・認可(Authorization)・Accounting)
+  - 公開鍵方式/デジタル署名/ハイブリッド方式
+  - 危殆化
+  - 耐量子暗号
+  - CSPM/CASB/SASE
 - CCNA
-- DNS
 - LinuC101, 102
 - Python
 - Vi
