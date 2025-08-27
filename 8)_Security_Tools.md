@@ -171,6 +171,8 @@
   - [NIST Special Publication 800-37 Revision 2](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/NIST.SP.800-37r2_JA.pdf)
   - [NIST Special Publication 800-53 Revision 5](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/begoj9000000bbdx.pdf)
   - [NIST Special Publication 800-53B](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/begoj9000000bbez.pdf)
+  - [CSF2.0](https://www.ipa.go.jp/security/reports/oversea/nist/ug65p90000019cp4-att/begoj9000000d400.pdf)
+  - [サイバー・フィジカル・セキュリティ対策 フレームワーク（案）](https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/pdf/004_06_00.pdf)
 
 - NIST SP 800-53 の概要
   - 目的:
@@ -206,6 +208,12 @@
   - [NIST（米国標準技術研究所）とセキュリティ（その２）～NIST SP800-53の概要～](https://www.intellilink.co.jp/column/security/2019/091100.aspx)
   - [The Ultimate Guide to NIST SP 800-53](https://hyperproof.io/nist-800-53/)
   - [NIST SP 800-53とは？　解説と対策](https://www.manageengine.jp/solutions/nist_publications/nist_SP800-53/lp/)
+  - [【解説】NIST サイバーセキュリティフレームワークの実践的な使い方](https://www.nri-secure.co.jp/blog/nist-cybersecurity-framework)
+  - [ゼロトラスト導入指南書 〜情報系・制御系システムへのゼロトラスト導入〜](https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2021/ngi93u0000002klo-att/000092243.pdf)
+    - (7.2 境界型防御とゼロトラストの組み合わせ)
+    - (図7-1 サイバーセキュリティフレームワークへの防御機能の落とし込み)
+
+
 
 - 暗号鍵管理
   - [CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
