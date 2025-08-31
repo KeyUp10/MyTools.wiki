@@ -12,6 +12,8 @@
 
 ![Windows11_スタート画面](https://github.com/user-attachments/assets/dff56cb0-7f6e-448d-a914-76268648160d)
 
+[Windows でパスワードを変更またはリセットする](https://support.microsoft.com/ja-jp/windows/windows-%E3%81%A7%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%BE%E3%81%9F%E3%81%AF%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B-8271d17c-9f9e-443f-835a-8318c8f68b9c)
+
 ### スタート画面の設定について
 
 <img width="813" height="833" alt="個人用設定(1)" src="https://github.com/user-attachments/assets/1b0e9e9a-500a-4aac-a4ab-3371a7e71b1e" />
