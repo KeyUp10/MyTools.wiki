@@ -71,6 +71,8 @@
 ## その他
 [Alexaランキングとは（徹底解説）](https://kinsta.com/jp/blog/alexa-rank/)
 
+[セキュリティ用語集](https://www.nec-solutioninnovators.co.jp/ss/insider/security-words/)
+
 [500個以上の共有アカウントをどう管理し、2要素認証を運用しているか](https://zenn.dev/gmomedia/articles/f24377fbabbf84)
 
 [データ漏えいから守る！記録媒体の破壊とデータ消去サービスの詳細解説](https://soho-jp.com/column16332/)
