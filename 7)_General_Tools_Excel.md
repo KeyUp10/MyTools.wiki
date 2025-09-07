@@ -8,6 +8,17 @@
   - Sheet3の行データを3)で作ったsheetの最終行に追加する。
   - Sheet4以降の各シートで重複を排除する
 
+- [脱VBA初心者！VLOOKUP関数の基礎の基礎をわかりやすく解説！](https://www.sejuku.net/blog/29654)
+
+- [【VBA】VLookupで別シートを参照する【Worksheetsを使います】](https://daitaideit.com/vba-vlookup-sheet/)
+
+```
+=IF(COUNTIF($A$2:A2,A2)=1,"","〇")
+```
+- [Excelの重複データ、該当箇所に「○」をつけるやり方は？　関数トレーニングに最適](https://xtech.nikkei.com/atcl/nxt/column/18/00286/082500377/)
+  - COUNTIF関数は引数「範囲」から引数「検索条件」に指定した値の個数を返す。
+  - 範囲の始点は「＄A＄2」の絶対参照、終点は「A2」の相対参照になっている点がポイント。オートフィルにより、相対参照部分が変化する。
+
 - 全シートでA1を選択し、倍率100%を指定するマクロ
 ```
 Sub MyTool_1()
