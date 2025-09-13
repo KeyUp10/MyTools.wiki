@@ -243,3 +243,47 @@ netコマンドを使うことで問題の切り分けを行うことができ�
 
 ```net accounts /minpwlen:8 /maxpwage:30 /minpwage:1 /uniquepw:5```
 複数のポリシーを一括で設定することも可能。
+
+- 「Windows + R」(ファイル名を指定して実行)
+  - 1. システム情報・管理ツール
+    - ```cmd```  コマンドプロンプトを起動
+    - ```powershell```  PowerShell（最新版）を起動
+    - ```winver```  Windowsのバージョン情報を表示
+    - ```msinfo32```  システム情報（ハードウェアやドライバーを詳しく表示）
+    - ```eventvwr.msc```  イベントビューワーを起動
+    - ```perfmon.msc```  パフォーマンスモニターを起動
+    - ```taskmgr```  タスクマネージャーを起動
+    - ```regedit```  レジストリエディターを起動
+    - ```services.msc```  サービス管理コンソールを起動
+    - ```compmgmt.msc```  コンピュータの管理（ディスク管理や共有フォルダなど統合ツール）
+  - 2. コントロールパネルの設定項目
+    - ```control printers```  デバイスとプリンターを開く
+    - ```ncpa.cpl```  ネットワーク接続画面を開く
+    - ```sysdm.cpl```  システムのプロパティ（コンピュータ名、環境変数など）
+    - ```powercfg.cpl```  電源オプションを開く
+    - ```timedate.cpl```  日付と時刻の設定を開く
+    - ```inetcpl.cpl```  インターネットオプションを開く
+    - ```appwiz.cpl```  
+      - プログラムと機能（アプリのアンインストール／変更）
+      - 主に「従来型のデスクトップアプリ（Win32アプリ）」が表示されます。(コントロールパネル > プログラム > プログラムと機能)
+    - optionalfeatures  Windowsの機能の有効化または無効化
+  - 3. ローカルグループポリシー・セキュリティ
+    - ```gpedit.msc```  ローカルグループポリシーエディターを起動
+      - Windows 11 Homeエディションでは、Administrator権限があってもgpedit.mscは標準では使用できません。実行すると「Windowsがgpedit.mscを見つけられません」と表示されます。これはHomeエディションにグループポリシーエディターが含まれていないためです。もしgpedit.mscが使えない場合でも、以下の方法で類似の設定が可能です：- レジストリ編集（regedit）グループポリシーで設定できる項目の多くは、レジストリでも変更可能です。
+    - ```secpol.msc```  ローカルセキュリティポリシーを起動
+    - ```lusrmgr.msc```  ローカルユーザーとグループを管理（Proエディション以上）
+    - ```gpupdate /force```  グループポリシーの即時更新
+  - 4. Windows 10/11 設定アプリ（ms-settings:）
+    - ```ms-settings:about```  設定 > システム > バージョン情報
+    - ```ms-settings:windowsupdate```  設定 > Windows Update
+    - ```ms-settings:network```  設定 > ネットワークとインターネット
+    - ```ms-settings:privacy```  設定 > プライバシーとセキュリティ
+    - ```ms-settings:display```  設定 > システム > ディスプレイ
+    - ```ms-settings:appsfeatures```  設定 > アプリ > インストール済みアプリ
+      - Microsoft Storeアプリと一部のデスクトップアプリが表示されます。(設定 > アプリ > インストールされているアプリ)
+  - 5. トラブルシューティング・ユーティリティ
+    - ```chkdsk C: /f```  ドライブのファイルシステムチェックと自動修復
+    - ```sfc /scannow```  システムファイルチェッカーで整合性を検証・修復
+    - ```dxdiag```  DirectX診断ツールを起動
+    - ```msconfig```  システム構成ユーティリティ（起動項目、サービス管理）
+    - ```cleanmgr```  ディスククリーンアップを起動
