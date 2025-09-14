@@ -125,25 +125,23 @@
   - PMが無効または未使用の場合の典型的な出力例
   - BIOS/UEFIでTPMが無効、または搭載されていない場合は、以下のように多くの項目が`False`となる
 
-```
-TpmPresent     : False   # 物理的にTPMがない場合
-TpmReady       : False
-TpmEnabled     : False
-TpmActivated   : False
-TpmOwned       : False
-```
+    - TpmPresent     : False   # 物理的にTPMがない場合
+    - TpmReady       : False
+    - TpmEnabled     : False
+    - TpmActivated   : False
+    - TpmOwned       : False
+
     - TPMが物理的に存在するが無効化されている場合 `TpmPresent`は`True`だが、`TpmEnabled`や`TpmActivated`が`False`になるケースがある
     - TPMが存在し有効だが未初期化の場合 `TpmPresent`と`TpmEnabled`は`True`だが、`TpmReady`や`TpmOwned`が`False`になることがある
     - TPMの有効/無効はBIOS/UEFI設定で切り替える - メーカーによって「PTT」「fTPM」など別名の場合もある
     - セキュリティ機能（BitLocker、Windows Hello、Credential Guardなど）を使う場合は、`TpmReady`と`TpmOwned`が`True`であることが望ましい
 
 -  さらに詳細な情報を取得する方法
-TPMの仕様バージョンやサポート機能など、より詳細な情報を知りたい場合は WMI / CIM クラスを使用する
+  - TPMの仕様バージョンやサポート機能など、より詳細な情報を知りたい場合は WMI / CIM クラスを使用する
+  - `SpecVersion`（TPM 1.2 / 2.0の区別）、`ManufacturerVersion`、`PhysicalPresenceVersionInfo` などの追加情報の取得が可能。
 
 ```Get-WmiObject -Namespace "Root\CIMV2\Security\MicrosoftTpm" -Class Win32_Tpm```
 ```Get-CimInstance -Namespace "Root\CIMV2\Security\MicrosoftTpm" -ClassName Win32_Tpm```新しいPowerShell
-
-これにより、`SpecVersion`（TPM 1.2 / 2.0の区別）、`ManufacturerVersion`、`PhysicalPresenceVersionInfo` などの追加情報が得られます。
 
   - 補足
     - TPM 2.0かどうかは `SpecVersion` の値で確認可能（例: `"2.0, 1.16"` のように複数バージョンが列挙される場合あり）。
@@ -225,4 +223,3 @@ Microsoft Defenderウイルス対策が別のウイルス対策/マルウェア�
     - Public: (誰がアクセスするか分からない環境という位置付けのため) 厳しめ
     - Private: (社内ネットワーク等利用者が限定される想定のため) 緩め
     - Domain: ActiveDirectory 環境に適した設定
-
