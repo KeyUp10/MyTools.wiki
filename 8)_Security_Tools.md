@@ -2,6 +2,9 @@
   - [JPRS whois(.jpの場合)](https://whois.jprs.jp/)
   - [InterNIC whois(.comや.netなどの場合)](https://lookup.icann.org/en)
 
+- 一般的な調査
+  - [aguse](https://www.aguse.jp/)
+
 - マルウェア
   - [Virustotal](https://www.virustotal.com/gui/home/upload)
     - [Virustotal sign-in](https://www.virustotal.com/gui/sign-in)
