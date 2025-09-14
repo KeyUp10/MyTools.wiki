@@ -137,10 +137,10 @@
     - セキュリティ機能（BitLocker、Windows Hello、Credential Guardなど）を使う場合は、`TpmReady`と`TpmOwned`が`True`であることが望ましい
 
   -  さらに詳細な情報を取得する方法
-    - TPMの仕様バージョンやサポート機能など、より詳細な情報を知りたい場合は WMI / CIM クラスを使用する
-    - `SpecVersion`（TPM 1.2 / 2.0の区別）、`ManufacturerVersion`、`PhysicalPresenceVersionInfo` などの追加情報の取得が可能。
-    ```Get-WmiObject -Namespace "Root\CIMV2\Security\MicrosoftTpm" -Class Win32_Tpm```
-    ```Get-CimInstance -Namespace "Root\CIMV2\Security\MicrosoftTpm" -ClassName Win32_Tpm```新しいPowerShell
+      - TPMの仕様バージョンやサポート機能など、より詳細な情報を知りたい場合は WMI / CIM クラスを使用する
+      - `SpecVersion`（TPM 1.2 / 2.0の区別）、`ManufacturerVersion`、`PhysicalPresenceVersionInfo` などの追加情報の取得が可能。
+      ```Get-WmiObject -Namespace "Root\CIMV2\Security\MicrosoftTpm" -Class Win32_Tpm```
+      ```Get-CimInstance -Namespace "Root\CIMV2\Security\MicrosoftTpm" -ClassName Win32_Tpm```新しいPowerShell
 
   - 補足
     - TPM 2.0かどうかは `SpecVersion` の値で確認可能（例: `"2.0, 1.16"` のように複数バージョンが列挙される場合あり）
@@ -149,11 +149,11 @@
       - `INTC` → Intel  
       - `STM` → STMicroelectronics  
 
-  - `Get-Tpm` コマンドの出力から特定のプロパティだけを表示するには、`Select-Object` を使用する
-  ```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned```
+    - `Get-Tpm` コマンドの出力から特定のプロパティだけを表示するには、`Select-Object` を使用する
+    ```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned```
 
-  - 出力をログに残したり、CSVに保存する場合
-  ```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned | Export-Csv -Path "TPM_Status.csv" -NoTypeInformation```
+    - 出力をログに残したり、CSVに保存する場合
+    ```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned | Export-Csv -Path "TPM_Status.csv" -NoTypeInformation```
 
   - 仮想スイッチの詳細情報を取得する
 ```Get-VMSwitch -Name "(仮想スイッチ名)" | fl```
