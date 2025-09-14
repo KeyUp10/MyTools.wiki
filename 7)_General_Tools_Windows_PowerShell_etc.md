@@ -144,11 +144,17 @@
 ```Get-CimInstance -Namespace "Root\CIMV2\Security\MicrosoftTpm" -ClassName Win32_Tpm```新しいPowerShell
 
   - 補足
-    - TPM 2.0かどうかは `SpecVersion` の値で確認可能（例: `"2.0, 1.16"` のように複数バージョンが列挙される場合あり）。
+    - TPM 2.0かどうかは `SpecVersion` の値で確認可能（例: `"2.0, 1.16"` のように複数バージョンが列挙される場合あり）
     - `ManufacturerIdTxt` の代表例：  
       - `IFX` → Infineon  
       - `INTC` → Intel  
       - `STM` → STMicroelectronics  
+
+- `Get-Tpm` コマンドの出力から特定のプロパティだけを表示するには、`Select-Object` を使用する
+```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned```
+
+- 出力をログに残したり、CSVに保存する場合
+```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned | Export-Csv -Path "TPM_Status.csv" -NoTypeInformation```
 
   - 仮想スイッチの詳細情報を取得する
 ```Get-VMSwitch -Name "(仮想スイッチ名)" | fl```
