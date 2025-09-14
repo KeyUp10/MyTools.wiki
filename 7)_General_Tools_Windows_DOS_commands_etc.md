@@ -45,9 +45,13 @@
         - コンピューターの役割:                                       WORKSTATION
 
     ```net accounts /lockoutthreshold:5``` アカウントロックアウトしきい値を5回に設定する。
+
     ```net accounts /lockoutduration:15``` ロックアウト期間 (分)を15分に設定する。
+
     ```net accounts /lockoutwindow:15``` ロックアウト監視ウィンドウ (分)を15分に設定する。
+
     ```net accounts /minpwlen:8``` 最小パスワード長を8文字に設定する。
+
     ```net accounts /minpwlen:8 /maxpwage:30 /minpwage:1 /uniquepw:5``` 複数のポリシーを一括で設定することも可能。
 
 - 「Windows + R」(ファイル名を指定して実行)
