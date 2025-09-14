@@ -61,6 +61,12 @@
 
   - ファイルのシンボリックリンクを作成する(※管理者権限が必要)
 ```New-Item -ItemType SymbolicLink -Path "C:\LinkFolder\report_01.pdf" -Value "D:\OriginalFolder\report_01.pdf"```
+
+    | パラメータ | 指定する内容 | 説明 |
+    |------------|--------------|------|
+    | `-Path`    | リンクを作成する場所と名前 | 実際に作成されるシンボリックリンクの**パス**（つまりリンクファイルの名前と場所） |
+    | `-Value`   | リンク先の実体のパス | シンボリックリンクが**参照する元のファイルやフォルダのパス** |
+
     - このコマンドを実行すると、`C:\LinkFolder` にアクセスすることで、実際には `D:\OriginalFolder` にアクセスしていることになります。
       - `C:\LinkFolder` が作成されるリンク
       - `D:\OriginalFolder` がリンク先の実体
@@ -68,11 +74,6 @@
     - 注意点
       - 管理者権限が必要です（PowerShellを「管理者として実行」）。
       - リンク先が存在していないとエラーになります。
-
-    | パラメータ | 指定する内容 | 説明 |
-    |------------|--------------|------|
-    | `-Path`    | リンクを作成する場所と名前 | 実際に作成されるシンボリックリンクの**パス**（つまりリンクファイルの名前と場所） |
-    | `-Value`   | リンク先の実体のパス | シンボリックリンクが**参照する元のファイルやフォルダのパス** |
 
   - ファイルのシンボリックリンクを削除する
 ```del 【】```
@@ -133,15 +134,15 @@
     - ManufacturerVersionFull20: TPM 2.0の場合の完全なバージョン番号 |
     - SpecVersion**（環境によっては表示） | TPMの仕様バージョン（例: `2.0`） |
 
-- 実行結果の例2
-  - PMが無効または未使用の場合の典型的な出力例
-  - BIOS/UEFIでTPMが無効、または搭載されていない場合は、以下のように多くの項目が`False`となる
+  - 実行結果の例2
+    - PMが無効または未使用の場合の典型的な出力例
+    - BIOS/UEFIでTPMが無効、または搭載されていない場合は、以下のように多くの項目が`False`となる
 
-    - TpmPresent     : False   # 物理的にTPMがない場合
-    - TpmReady       : False
-    - TpmEnabled     : False
-    - TpmActivated   : False
-    - TpmOwned       : False
+      - TpmPresent     : False   # 物理的にTPMがない場合
+      - TpmReady       : False
+      - TpmEnabled     : False
+      - TpmActivated   : False
+      - TpmOwned       : False
 
     - TPMが物理的に存在するが無効化されている場合 `TpmPresent`は`True`だが、`TpmEnabled`や`TpmActivated`が`False`になるケースがある
     - TPMが存在し有効だが未初期化の場合 `TpmPresent`と`TpmEnabled`は`True`だが、`TpmReady`や`TpmOwned`が`False`になることがある
