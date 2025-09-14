@@ -99,14 +99,13 @@
       - フルディスク暗号方式で、TPMに復号鍵を保管しておけば、ハードディスクが取り外され、持ち出されても、他のPCで読み取ることはできない
       - 逆に、マザーボードを交換した時は(TPMが変わるため)、ハードディスクが読み取れなくなる
 
-- 実行結果の例1
-```
-TpmPresent                : True
-TpmReady                  : True
-TpmEnabled                : True
-TpmActivated              : True
-TpmOwned                  : True
-```
+  - 実行結果の例1
+    - TpmPresent                : True
+    - TpmReady                  : True
+    - TpmEnabled                : True
+    - TpmActivated              : True
+    - TpmOwned                  : True
+
   - TPM（Trusted Platform Module）が物理的に搭載され、有効化され、初期化済みで、OSによって所有権が取得されている状態。
   - TPMが利用可能で、Windowsがセキュリティ機能に使える状態。
 
