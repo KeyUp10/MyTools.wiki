@@ -146,18 +146,12 @@ TPMの仕様バージョンやサポート機能など、より詳細な情報�
 
 これにより、`SpecVersion`（TPM 1.2 / 2.0の区別）、`ManufacturerVersion`、`PhysicalPresenceVersionInfo` などの追加情報が得られます。
 
-- 補足
-  - TPM 2.0かどうかは `SpecVersion` の値で確認できます（例: `"2.0, 1.16"` のように複数バージョンが列挙される場合あり）。
-  - `ManufacturerIdTxt` の代表例：  
-    - `IFX` → Infineon  
-    - `INTC` → Intel  
-    - `STM` → STMicroelectronics  
-
-
-
-
-
-
+  - 補足
+    - TPM 2.0かどうかは `SpecVersion` の値で確認可能（例: `"2.0, 1.16"` のように複数バージョンが列挙される場合あり）。
+    - `ManufacturerIdTxt` の代表例：  
+      - `IFX` → Infineon  
+      - `INTC` → Intel  
+      - `STM` → STMicroelectronics  
 
   - 仮想スイッチの詳細情報を取得する
 ```Get-VMSwitch -Name "(仮想スイッチ名)" | fl```
