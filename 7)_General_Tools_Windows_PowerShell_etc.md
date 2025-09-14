@@ -150,10 +150,10 @@
       - `STM` → STMicroelectronics  
 
     - `Get-Tpm` コマンドの出力から特定のプロパティだけを表示するには、`Select-Object` を使用する
-    ```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned```
+      - ```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned```
 
     - 出力をログに残したり、CSVに保存する場合
-    ```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned | Export-Csv -Path "TPM_Status.csv" -NoTypeInformation```
+      - ```Get-Tpm | Select-Object TpmPresent, TpmReady, TpmEnabled, TpmActivated, TpmOwned | Export-Csv -Path "TPM_Status.csv" -NoTypeInformation```
 
   - 仮想スイッチの詳細情報を取得する
 ```Get-VMSwitch -Name "(仮想スイッチ名)" | fl```
