@@ -60,7 +60,7 @@
 ```Get-Date```
 
   - ファイルのシンボリックリンクを作成する
-```New-Item -ItemType SymbolicLink -Path 【】 -Value 【】```
+```New-Item -ItemType SymbolicLink -Path "C:\LinkFolder\report_01.pdf" -Value "D:\OriginalFolder\report_01.pdf"```
 
   - ファイルのシンボリックリンクを削除する
 ```del 【】```
