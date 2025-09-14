@@ -99,6 +99,66 @@
       - フルディスク暗号方式で、TPMに復号鍵を保管しておけば、ハードディスクが取り外され、持ち出されても、他のPCで読み取ることはできない
       - 逆に、マザーボードを交換した時は(TPMが変わるため)、ハードディスクが読み取れなくなる
 
+- 実行結果の例1
+```
+TpmPresent                : True
+TpmReady                  : True
+TpmEnabled                : True
+TpmActivated              : True
+TpmOwned                  : True
+```
+  - TPM（Trusted Platform Module）が物理的に搭載され、有効化され、初期化済みで、OSによって所有権が取得されている状態。
+  - TPMが利用可能で、Windowsがセキュリティ機能に使える状態。
+
+  - 各項目の意味
+    - TpmPresent: マシンにTPMチップが物理的に存在するかどうか。`True`なら搭載済み
+    - TpmReady: WindowsがTPMを使用できる状態かどうか。初期化や必要な設定が完了している場合に`True`
+    - TpmEnabled: BIOS/UEFIでTPM機能が有効化されているか。無効化されていると`False`
+    - TpmActivated: TPMがアクティブ化されているか。アクティブ化されていないとOSから利用できない
+    - TpmOwned: OSまたは管理者がTPMの「所有権」を取得しているか。BitLockerなどの利用時に必要
+    - ManufacturerId: TPMメーカーのID（数値形式） |
+    - ManufacturerIdTxt: TPMメーカー名（例: `INTC`、`IFX`、`STM`など） |
+    - ManufacturerVersion: TPMファームウェアのバージョン（簡易表示） |
+    - ManufacturerVersionFull20: TPM 2.0の場合の完全なバージョン番号 |
+    - SpecVersion**（環境によっては表示） | TPMの仕様バージョン（例: `2.0`） |
+
+- 実行結果の例2
+  - PMが無効または未使用の場合の典型的な出力例
+  - BIOS/UEFIでTPMが無効、または搭載されていない場合は、以下のように多くの項目が`False`となる
+
+```
+TpmPresent     : False   # 物理的にTPMがない場合
+TpmReady       : False
+TpmEnabled     : False
+TpmActivated   : False
+TpmOwned       : False
+```
+    - TPMが物理的に存在するが無効化されている場合 `TpmPresent`は`True`だが、`TpmEnabled`や`TpmActivated`が`False`になるケースがある
+    - TPMが存在し有効だが未初期化の場合 `TpmPresent`と`TpmEnabled`は`True`だが、`TpmReady`や`TpmOwned`が`False`になることがある
+    - TPMの有効/無効はBIOS/UEFI設定で切り替える - メーカーによって「PTT」「fTPM」など別名の場合もある
+    - セキュリティ機能（BitLocker、Windows Hello、Credential Guardなど）を使う場合は、`TpmReady`と`TpmOwned`が`True`であることが望ましい
+
+-  さらに詳細な情報を取得する方法
+TPMの仕様バージョンやサポート機能など、より詳細な情報を知りたい場合は WMI / CIM クラスを使用する
+
+```Get-WmiObject -Namespace "Root\CIMV2\Security\MicrosoftTpm" -Class Win32_Tpm```
+```Get-CimInstance -Namespace "Root\CIMV2\Security\MicrosoftTpm" -ClassName Win32_Tpm```新しいPowerShell
+
+これにより、`SpecVersion`（TPM 1.2 / 2.0の区別）、`ManufacturerVersion`、`PhysicalPresenceVersionInfo` などの追加情報が得られます。
+
+- 補足
+  - TPM 2.0かどうかは `SpecVersion` の値で確認できます（例: `"2.0, 1.16"` のように複数バージョンが列挙される場合あり）。
+  - `ManufacturerIdTxt` の代表例：  
+    - `IFX` → Infineon  
+    - `INTC` → Intel  
+    - `STM` → STMicroelectronics  
+
+
+
+
+
+
+
   - 仮想スイッチの詳細情報を取得する
 ```Get-VMSwitch -Name "(仮想スイッチ名)" | fl```
 
