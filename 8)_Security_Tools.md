@@ -221,6 +221,12 @@
   - [CRYPTREC](https://www.cryptrec.go.jp/)
   - [電子政府における調達のために参照すべき暗号のリスト(CRYPTREC暗号リスト)](https://www.cryptrec.go.jp/list/cryptrec-ls-0001-2022r1.pdf)
 
+- `ECB（Electronic CodeBook）` 平文ブロックごとに暗号化したものを、そのままを暗号文ブロックとする（解析される危険性があるため非推奨）
+- `CBC（Cipher Block Chaining）` ひとつ前の暗号文ブロックと平文ブロックの排他的論理和をとり、排他的論理和の値に暗号化を行って暗号文ブロックを得る
+- `CFB（Cipher FeedBack）` ひとつ前の暗号文ブロックをさらに暗号化し、それと平文ブロックの排他的論理和を行って暗号文ブロックを得る
+- `OFB（Output FeedBack）` 暗号アルゴリズムの出力と平文ブロックの排他的論理和を行って暗号文ブロックを得る
+- `CTR（CounTeR）` 1ずつ増加していくカウンタを利用した鍵ストリームと、平文ブロックの排他的論理和をとって暗号文ブロックを得る
+
 - 暗号鍵管理
   - [CRYPTREC 暗号鍵管理システム設計指針（基本編）ドラフト版（2019.7.12 版）](https://www.cryptrec.go.jp/report/archives/cryptrec-gl-3002-0.0.pdf)
   - [NIST cryptographic Key Management System (CKMS)](https://csrc.nist.gov/glossary/term/cryptographic_key_management_system)
