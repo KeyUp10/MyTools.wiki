@@ -137,3 +137,5 @@ C23_ドメイン名の登録や維持管理に潜むリスクと考えておく�
 
 [c9-watanabe.pdf](https://github.com/user-attachments/files/21477722/c9-watanabe.pdf)
 
+## 2025年12月第2週
+[アサヒグループホールディングスの侵害調査](https://blackhatnews.tokyo/archives/29162)
