@@ -2,6 +2,9 @@
   - [JPRS whois(.jpの場合)](https://whois.jprs.jp/)
   - [InterNIC whois(.comや.netなどの場合)](https://lookup.icann.org/en)
 
+- IPアドレス、AS番号
+  - [JPNIC WHOIS Gateway](https://www.nic.ad.jp/ja/whois/ja-gateway.html)
+
 - 一般的な調査
   - [aguse](https://www.aguse.jp/)
 
