@@ -78,3 +78,7 @@
 
 ## 三菱電機
 [“情報セキュリティ10大脅威 2025”から読み解く 最新セキュリティトレンドとAIを活用した標的型攻撃メール訓練の重要性](https://www.mind.co.jp/column/055.html)
+
+## breached.company
+[2025年12月12日〜19日に世界のランサムウェア被害](https://blackhatnews.tokyo/archives/35463)
+[上院情報委員長、外国の敵対勢力によるオープンソースソフトウェアへの浸透に警鐘](https://blackhatnews.tokyo/archives/35576)
