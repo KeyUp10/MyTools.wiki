@@ -11,6 +11,22 @@
 ### DKIMが設定されているかどうかを確認する
 `dig セレクタ._domainkey.example.com txt`
 
+### サービスを再起動する
+`systemctl restart named-chroot`
+
+### namedプロセスを檻(/var/named/chroot)に入れて本物のルートディレクトリを見えなくする仕組み。サーバに不正侵入され、namedの権限を奪取されても、被害を限定的にすることができる。
+`chroot jail`
+
+### 接続先を指定してwhoisを実行する(1)
+`whois -h whois.nic.ad.jp 【IPアドレス】`
+
+### 接続先を指定してwhoisを実行する(2)
+`whois -h whois.jprs.jp 【ドメイン名】`
+
+### 経路制御表を表示する
+`netstat -r`
+`netstat -rn`
+
 ## 「Linux」の習得に役立つゲーム5選--コマンドラインなどを無料で楽しく学ぼう
 * 記事 https://japan.zdnet.com/article/35237348/
 * 「OverTheWire」 https://overthewire.org/wargames/bandit/bandit0.html
