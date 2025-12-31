@@ -165,8 +165,8 @@
 - 生成AI関連
   - [日本ネットワークセキュリティ協会(JNSA) 生成AIを利用する上でのセキュリティ成熟度モデル 公式GitHub](https://github.com/JNSA-AISecurityWG/Generative_AI_Doc)
   - [IPA AIセーフティに関するレッドチーミング手法ガイド](https://aisi.go.jp/effort/effort_framework/guide_to_red_teaming_methodology_on_ai_safety/)
-  - [仕様駆動開発（Spec Driven Development; SDD）](https://forest.watch.impress.co.jp/docs/serial/aidev/2071380.html)
-  - [仕様駆動開発（Spec Driven Development; SDD）](https://tech.algomatic.jp/entry/2025/09/22/143931)
+  - [仕様駆動開発（Spec Driven Development; SDD）1](https://forest.watch.impress.co.jp/docs/serial/aidev/2071380.html)
+  - [仕様駆動開発（Spec Driven Development; SDD）2](https://tech.algomatic.jp/entry/2025/09/22/143931)
 
 - SOC2
   - [サービスの統制を保証する「SOC2」の概要をざっくりまとめてみた](https://dev.classmethod.jp/articles/soc2_overview/)
