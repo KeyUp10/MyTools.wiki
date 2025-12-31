@@ -64,7 +64,7 @@ https://www.ipa.go.jp/security/security-alert/2024/alert20250115.html
 
 https://www.fortiguard.com/psirt/FG-IR-24-535
 
-## 2025年7月第2週
+## 2025年7月
 
 [脅威アクターの名前大杉問題](https://scan.netsecurity.ne.jp/article/2025/06/17/53059.html)
 
@@ -120,7 +120,7 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 [Microsoft Windows OS の Explorer における NTLM 認証の強制につながるライブラリファイルに対する処理の不備（Scan Tech Report）](https://scan.netsecurity.ne.jp/article/2025/06/19/53077.html)
 
-## 2025年7月第4週
+## 2025年7月
 [AWS セキュリティ入門 DDoS 攻撃対策ガイド](https://aws.amazon.com/jp/builders-flash/202506/security-ddos-guide/)
 
 [JPRS が終了プロジェクトのドメイン乗っ取り問題の対策資料を公開](https://scan.netsecurity.ne.jp/article/2025/07/09/53184.html)
@@ -128,7 +128,7 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 C23_ドメイン名の登録や維持管理に潜むリスクと考えておくべきこと
 [c23-koreeda.pdf](https://github.com/user-attachments/files/21222878/c23-koreeda.pdf)
 
-## 2025年8月第2週
+## 2025年8月
 [c9-aoki.pdf](https://github.com/user-attachments/files/21477717/c9-aoki.pdf)
 
 [c9-hiratsuka.pdf](https://github.com/user-attachments/files/21477720/c9-hiratsuka.pdf)
@@ -137,5 +137,7 @@ C23_ドメイン名の登録や維持管理に潜むリスクと考えておく�
 
 [c9-watanabe.pdf](https://github.com/user-attachments/files/21477722/c9-watanabe.pdf)
 
-## 2025年12月第2週
+## 2025年12月
 [アサヒグループホールディングスの侵害調査](https://blackhatnews.tokyo/archives/29162)
+
+[「React2Shell」（CVE-2025-55182）の攻撃観測と感染するマルウェアを解析](https://www.mbsd.jp/research/20251211/react2shell/)
