@@ -74,6 +74,8 @@
 ### 障害対応
 [Windows 11/10でUSB機器・Bluetooth機器が認識されない場合、動作が不安定な場合の対処方法](https://www.sanwa.co.jp/seihin_joho/windows10_usb/index.html)
 
+[Excelブックを開くとシートがグレーになり、正常に表示されなくなった場合の対処方法](https://faq.ricoh.jp/app/answers/detail/a_id/13865/~/excel%E3%83%96%E3%83%83%E3%82%AF%E3%82%92%E9%96%8B%E3%81%8F%E3%81%A8%E3%82%B7%E3%83%BC%E3%83%88%E3%81%8C%E3%82%B0%E3%83%AC%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8A%E3%80%81%E6%AD%A3%E5%B8%B8%E3%81%AB%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%AE%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95%EF%BC%88pc%E3%83%91%E3%83%83%E3%82%AF%E3%80%81microsoft-excel%EF%BC%89)
+
 ### アカウントについて
 [ユーザーアカウントの種類や権限を確認する方法を知りたい](https://jp.ext.hp.com/v-ivr/common/os-howto/faq/59/)
 
