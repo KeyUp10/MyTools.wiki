@@ -30,3 +30,15 @@
 ## 「Linux」の習得に役立つゲーム5選--コマンドラインなどを無料で楽しく学ぼう
 * 記事 https://japan.zdnet.com/article/35237348/
 * 「OverTheWire」 https://overthewire.org/wargames/bandit/bandit0.html
+
+## Linux - vi
+* https://www.infraexpert.com/infra/linux24.html#:~:text=%E2%97%86%E3%80%80%E3%83%A2%E3%83%BC%E3%83%89%E3%81%AE%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88
+
+## viコマンド（vimコマンド）一覧（検索・置換）
+* https://uguisu.skr.jp/Windows/vi.html
+
+## 【 vi 】 テキスト・ファイルを編集する
+* https://xtech.nikkei.com/it/article/COLUMN/20060228/230985/
+
+## IBM AIX
+* https://www.ibm.com/docs/ja/aix/7.2.0
