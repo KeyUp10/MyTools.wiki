@@ -1,6 +1,7 @@
 - ドメイン
   - [JPRS whois(.jpの場合)](https://whois.jprs.jp/)
   - [InterNIC whois(.comや.netなどの場合)](https://lookup.icann.org/en)
+  - [the information on root name servers](https://www.internic.net/zones/named.root)
 
 - IPアドレス、AS番号
   - [JPNIC WHOIS Gateway](https://www.nic.ad.jp/ja/whois/ja-gateway.html)
