@@ -29,6 +29,8 @@
 ![PowerShell起動時に自動で読み込む関数を記載する領域について2](https://github.com/user-attachments/assets/78c21169-f11d-4c38-b2c8-253132f804ac)
 
 ### PowerShellでウィンドウ背景を透明にする方法
+<img width="827" height="564" alt="image" src="https://github.com/user-attachments/assets/acb8e024-61b0-4fdd-85fd-acb7f6e189b5" />
+
 [PowerShellでウィンドウ背景を透明にする方法](https://www.choge-blog.com/%E3%83%A9%E3%82%A4%E3%83%95%E3%83%8F%E3%83%83%E3%82%AF/powershellwindowbackgroundtransparent/)
 
 - Tips
