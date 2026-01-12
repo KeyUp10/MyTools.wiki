@@ -3,6 +3,9 @@
   - [InterNIC whois(.comや.netなどの場合)](https://lookup.icann.org/en)
   - [the information on root name servers](https://www.internic.net/zones/named.root)
 
+- Network
+  - [超初心者向けWiresharkの使い方](https://qiita.com/OtsukaTomoaki/items/eb22bc2b8869fcd81600)
+
 - IPアドレス、AS番号
   - [JPNIC WHOIS Gateway](https://www.nic.ad.jp/ja/whois/ja-gateway.html)
 
