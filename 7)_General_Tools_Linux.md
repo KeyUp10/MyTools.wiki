@@ -42,3 +42,10 @@
 
 ## IBM AIX
 * https://www.ibm.com/docs/ja/aix/7.2.0
+
+## 「Linux」でSSHのセキュリティを強化するヒント
+* https://japan.zdnet.com/article/35215771/
+
+## 「Linux」でSSH鍵認証をセットアップするには--ログインの安全性を高める
+* https://japan.zdnet.com/article/35195433/
+
