@@ -1,5 +1,6 @@
 ***
 BIOS（Basic I/O System）
+
 UEFI（Unified Extensible Firmware Interface）
 ***
 動画ファイルの拡張子には、「.mp4」「.mov」「.avi」「.wmv」などがあります。
