@@ -46,6 +46,8 @@
   - [CVEdetails.com](https://www.cvedetails.com/)
   - [CVEdetails.com APIs](https://www.cvedetails.com/documentation/apis)
   - [VI-Engine](https://vi-engine.com/general-vieuser/login?redirect=%2Fgeneral-vieuser%2Fhome)
+  - [Nessusとは(1)](https://www.networld.co.jp/product/tenable/pro_info/nessus-professional/)
+  - [Nessusとは(2)](https://adengineer.internet.gmo/2023/12/09/nessus/)
 
 - 脆弱性評価・管理
     - [IPA 脆弱性対策関連情報](https://www.ipa.go.jp/security/vuln/scap/index.html)
