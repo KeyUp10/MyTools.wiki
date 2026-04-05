@@ -4,6 +4,8 @@
 
 [勤次郎](https://akbkj.anet-intra.jp/kinerp/KinjirouWeb/Common/Menunavi/k_login/k_login.aspx)
 
+[勤次郎Universal](https://universal-yk.kinjiro-c.com/nts.uk.com.web/view/ccg/007/d/index.xhtml)
+
 ### 申請関連
 [eValue](https://akbev2.anet-intra.jp/vwebapp/Account/Logon?ReturnUrl=%2Fvwebapp%2FPortal)
 
