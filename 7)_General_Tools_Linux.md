@@ -47,6 +47,9 @@ IPの生存時間を1から順番に増やしながらUDPパケットを送信�
 障害の発生時などに特に威力を発揮するプログラム。
 `https://ee.lbl.gov/`
 
+## オンラインマニュアル 
+* https://www.man7.org/linux/man-pages/index.html
+
 ## 「Linux」の習得に役立つゲーム5選--コマンドラインなどを無料で楽しく学ぼう
 * 記事 https://japan.zdnet.com/article/35237348/
 * 「OverTheWire」 https://overthewire.org/wargames/bandit/bandit0.html
