@@ -58,9 +58,9 @@ iSCSIプロトコルのレイヤー構造（概念）
 ・データリンク層（Ethernet層）: 実際のデータ転送（通常はEthernetを使用）
 ***
 [Markdown入門ガイド：これだけは知っておきたい基本と便利な技](https://qiita.com/i-chini-techoes/items/b77c4370be167c2def2b)
-***
+
 [Microsoft Teams の Markdown 書式設定を使用する](https://support.microsoft.com/ja-jp/office/microsoft-teams-%E3%81%AE-markdown-%E6%9B%B8%E5%BC%8F%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B-4d10bd65-55e2-4b2d-a1f3-2bebdcd2c772#id0ebd=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97)
-***
+
 [Markdow で表を作成する方法](https://support.microsoft.com/ja-jp/office/microsoft-teams-%E3%81%AE-markdown-%E6%9B%B8%E5%BC%8F%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B-4d10bd65-55e2-4b2d-a1f3-2bebdcd2c772#id0ebd=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97)
 ***
 | ポスト量子暗号(PQC)について | |
@@ -77,4 +77,7 @@ NIST PQC標準の概要について
 | 用途 | TLS鍵交換・VPN・SSH | コード署名・証明書・JWT | ファームウェア署名・長期証明書 |
 | 鍵サイズ | Kyber-512 / 768 / 1024 | Dilithium2 / 3/ 5 | SHA2-128s/f/192s/256s/f |
 |  | 最も広く実装済。OpenSSL3.x / BoringSSLで統合 | Sigstore / cosignへの統合が進行中 | 格子暗号の代替。量子安全性の保守的選択 |
+***
+Webブラウザで `http://localhost` に接続すると、自身の内部で動作するWebサーバにアクセスしに行きます（青色矢印）。
+<img width="557" height="307" alt="image" src="https://github.com/user-attachments/assets/df7e9370-1a77-41e4-9352-c3ee918cf0e1" />
 ***
