@@ -6,16 +6,16 @@
 `echo [aG9nZWhvZ2UK] | base64 -d`
 
 ### ファイルのハッシュ値を取得する(MD5)
-`md5sum 【ファイル名】
+`md5sum 【ファイル名】`
 
 ### ファイルのハッシュ値を取得する(SHA256)
-`sha256sum 【ファイル名】
+`sha256sum 【ファイル名】`
 
 ### 任意の文字列のハッシュ値を取得する(MD5)
-`echo "Hello World" | md5sum
+`echo "Hello World" | md5sum`
 
 ### 任意の文字列のハッシュ値を取得する(SHA256)
-`echo -n "Hello World" | md5sum
+`echo -n "Hello World" | md5sum`
 
 ### DMARCポリシーが設定されているかどうかを確認する
 `dig _dmarc.example.com txt`
