@@ -238,6 +238,8 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
 
 [Wallarm/Wallarm Documentation/Attack and Vulnerability Types](https://docs.wallarm.com/attacks-vulns-list/)
 
+[修正された ASUS 製 WiFi ルーターの AiCloud 機能の脆弱性について](https://blog.nicter.jp/2026/01/aicloud_vulnerability/)
+
 Attack types
 
 Input validation attacks
