@@ -12,6 +12,8 @@
 
 - [【VBA】VLookupで別シートを参照する【Worksheetsを使います】](https://daitaideit.com/vba-vlookup-sheet/)
 
+- [【エクセルVBA】VBEの背景色や文字色を変更して画面を見やすくしよう](https://tonari-it.com/excel-vba-vbe-syntax-highlight/)
+
 ```
 =IF(COUNTIF($A$2:A2,A2)=1,"","〇")
 ```
