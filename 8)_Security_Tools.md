@@ -20,6 +20,7 @@
     - [70以上のウイルス対策エンジンで一括検査！ VirusTotalの信頼性と使い方](https://vpn-taizen.com/virustotal_reliability/)
   - [トレンドマイクロ 脅威データベース](https://www.trendmicro.com/vinfo/jp/threat-encyclopedia)
   - [URLhaus](https://urlhaus.abuse.ch/)
+  - [urlquery](https://urlquery.net/)
   - [LOLBAS](https://lolbas-project.github.io/)
 
 - URLカテゴリ
