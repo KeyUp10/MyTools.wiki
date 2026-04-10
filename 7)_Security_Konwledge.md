@@ -231,6 +231,11 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
 
 データを基に、有害かどうかを判断する。
 
+### テイクダウン、削除のリクエスト送受の実態と自動化の要素技術
+  - X-ARF
+  - [AbuseIO](https://abuse.io)
+  - fail2ban
+
 ## Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
