@@ -11,6 +11,11 @@
 
 - 一般的な調査
   - [aguse](https://www.aguse.jp/)
+  - [httpbin.org](https://httpbin.org/#/)
+    - HTTPリクエストをすると、いろいろなレスポンスを返してくれるWebサイトです。
+    - リクエストの書き方が正しいか、きちんとHTTP通信を行えるものなのかをさらりと確認できます！
+    - URLを少し変えるだけで、GETやPOSTをそれぞれ行えたり、終了コードを400や500にしたりすることもできます。
+    - curlに限らず、HTTP/HTTPS通信するコードだけぬるっと試してみたい時におすすめのWebサービスです。
 
 - マルウェア
   - [Virustotal](https://www.virustotal.com/gui/home/upload)
