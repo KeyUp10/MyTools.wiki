@@ -217,6 +217,8 @@ Windows、Linux、macOSに対応しています。ただし、実行にはJava�
 その「OWASP TOP 10」に対して何をすべきかを考える上で役立つものが、今回紹介の「OWASP Top 10 Proactive Controls」となります。
 例えば、「OWASP TOP 10」の「A01:2021 – アクセス制御の不備」に対して、参考資料としてリンクされているのが、「OWASP Top 10 Proactive Controls」の「C7: Enforce Access Controls」です。
 
+[OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
+
 IDS/IPS シグネチャ
 
 IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻撃との関連性が知られているアクティビティーや悪意のあるプログラムのパターンを指す。
