@@ -51,5 +51,6 @@ TCPの場合には経路MTUの大きさをもとに最大セグメント長（MS
 | OSPF | IP | リンク状態 | 組織内 | 〇 |
 | EGP | IP | 距離ベクトル | 対外接続 | × |
 | BGP | TCP | 経路ベクトル | 対外接続 | 〇 |
-----------
+***
+[AS番号](https://www.nic.ad.jp/ja/ip/as-numbers.txt)
 ***
