@@ -82,6 +82,109 @@
   - CVSS が 7 以上の脆弱性について、実際に攻撃が発生したものは 6.1 ％程度という統計が EPSS の論文で出されている。
   - EPSS や KEVカタログの情報を組み合わせることでより効果的な脆弱性対応が可能になる。
 
+---
+
+- Burp Suite
+
+[Burp Suiteの初期設定](https://hwdream.com/burp_suite/#toc4)
+
+Burp Suiteをプロキシとして機能させるためには、「Burp Suite側の設定」と「ブラウザ側の設定」の2つが必要です。
+ここでは、最も重要な証明書のインストールについて解説します。
+
+1. Burp Suiteを起動し、「Proxy」タブ > 「Proxy Settings」サブタブを開きます。
+    
+2. 「Proxy Listeners」セクションで、デフォルトで127.0.0.1:8080が設定されていることを確認します。これは「自分のPC（127.0.0.1）の8080番ポートで通信を待ち受ける」という意味です。
+
+3. Burp Suiteのプロキシが起動した状態で、ブラウザのアドレスバーに 127.0.0.1:8080 と入力してアクセスします。
+
+4. 画面右上の「CA Certificate」をクリックし、証明書ファイル（cacert.der）をダウンロード。
+
+5. ダウンロードした証明書を、お使いのブラウザやOSの指示に従ってインポート（インストール）します。この際、「この証明書を信頼する」といった設定を有効にしてください。
+
+---
+
+[Firefoxへ証明書ファイルをインポートするには](https://jp.globalsign.com/support/ssl/config/cert-import-firefox.html)
+
+ブラウザによって表記は少し違うけれど、Chrome / Firefox / Edge / Safari すべてで CA として信頼させるのが正しい流れ。
+選択肢	何を意味するか	Burp の証明書に適切？
+あなたの証明書	個人用のクライアント証明書	❌
+認証の決定	証明書の信頼レベル設定	❌（後工程）
+個人証明書	クライアント認証用	❌
+サーバ証明書	Web サーバが使う証明書	❌
+認証局証明書	CA として信頼する証明書	⭕ 正解
+
+Edge
+1. Edge で Burp の証明書をダウンロード
+Edge を開く
+アドレスバーに http://burp と入力
+「CA Certificate」をクリックして cacert.der を保存
+
+2. Edge の証明書設定を開く
+Edge の右上「…」→ 設定
+左メニューから プライバシー、検索、サービス
+下の方へスクロールして
+[セキュリティ] → [証明書の管理] をクリック
+→ Windows の証明書管理ツール（certmgr.msc）が開く
+
+3. Windows 証明書ストアにインポート
+「信頼されたルート証明機関」
+→「証明書」を選択
+右クリック → すべてのタスク → インポート
+先ほどの cacert.der を選択
+「証明書ストアを自動選択」ではなく
+「信頼されたルート証明機関」 を明示的に選ぶ
+完了
+
+✔ Edge のポイント
+Edge は Windows の証明書ストアを使う
+インポート先は 「信頼されたルート証明機関」
+つまり CA 証明書として登録するのが正しい
+
+Chrome
+1. Chrome で Burp の証明書をダウンロード
+Chrome を開く
+http://burp にアクセス
+「CA Certificate」をクリックして cacert.der を保存
+
+2. Chrome の証明書設定を開く
+Chrome の右上「︙」→ 設定
+左メニューから プライバシーとセキュリティ
+セキュリティ を選択
+下の方にある 「証明書の管理」 をクリック
+→ Windows の証明書管理ツールが開く
+
+3. Windows 証明書ストアにインポート
+Edge と同じ：
+「信頼されたルート証明機関」
+→「証明書」
+→右クリック → インポート
+→ cacert.der を選択
+→ 完了
+
+✔ Chrome のポイント
+Chrome も Windows の証明書ストアを使う
+インポート先は 「信頼されたルート証明機関」
+つまり CA 証明書として登録するのが正しい
+
+🔍 Edge / Chrome 共通の注意点
+■ 1. 「個人証明書」や「サーバ証明書」に入れてはいけない
+Burp の証明書は CA（認証局） なので、
+個人証明書やサーバ証明書に入れると動作しない。
+
+■ 2. インポート後はブラウザ再起動が必要
+特に HTTPS インターセプトが有効にならない場合は
+Edge / Chrome を再起動すると反映される。
+
+---
+
+[Webアプリケーションセキュリティの検証のためのローカルプロキシツール（Burp Suite）の利用](https://www.anet.co.jp/security/engineer_blog/webburp_suite.html)
+
+[HTTP通信を止めて書き換えるBurp Suite入門](https://dev.classmethod.jp/articles/burp-suite-getting-started/)
+
+[セキュリティ診断 リクエスト数の考え方](https://www.anet.co.jp/security/security_column/request.html)
+
+---
+
 - OSINT
   - [SHODAN](https://www.shodan.io/)
 一般的なWeb検索（Googleなどを用いて検索）ではヒットしないような、インターネットに接続されているデバイスを検索できる検索エンジンです。
