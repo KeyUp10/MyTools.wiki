@@ -1,6 +1,15 @@
 ***
 # ネットワーク/インフラ
+<img width="841" height="573" alt="image" src="https://github.com/user-attachments/assets/e53cacf5-51ed-42f4-8deb-10626e88a2e2" />
+
+***
+
+[AS番号](https://www.nic.ad.jp/ja/ip/as-numbers.txt)
+
+***
+
 [ネットワーク通信の流れを把握する](https://milestone-of-se.nesuke.com/category/nw-basic/grasp-nw/)
+
 ***
 IPプロトコルでは、インターネットに接続される機器はどのようなものでも「ホスト」と呼ばれます。
 もう少し正確にいうと、「ホスト」とは、「IPアドレスが付けられているが、経路制御を行わない機器」という意味になります。
@@ -51,6 +60,4 @@ TCPの場合には経路MTUの大きさをもとに最大セグメント長（MS
 | OSPF | IP | リンク状態 | 組織内 | 〇 |
 | EGP | IP | 距離ベクトル | 対外接続 | × |
 | BGP | TCP | 経路ベクトル | 対外接続 | 〇 |
-***
-[AS番号](https://www.nic.ad.jp/ja/ip/as-numbers.txt)
 ***
