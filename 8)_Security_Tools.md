@@ -84,6 +84,14 @@
 
 ---
 
+- 脆弱性診断
+
+[【セキュリティ診断結果報告書 (Webアプリケーション診断)】※サンプル](https://www.digicert.com/content/dam/digicert/jp/pdfs/sample/webapp-or-report-sample.pdf)
+
+[【window.alert】※javascript構文](https://developer.mozilla.org/ja/docs/Web/API/Window/alert)
+
+---
+
 - Burp Suite
 
 [Burp Suiteの初期設定](https://hwdream.com/burp_suite/#toc4)
