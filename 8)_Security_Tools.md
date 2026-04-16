@@ -101,9 +101,9 @@
       - ```$ tar xvfz ```でgzファイルを解凍
       - ```zap.sh```を起動する
 
-[参考1](https://www.a-frontier.jp/technology/security06/)
+    - [参考1](https://www.a-frontier.jp/technology/security06/)
 
-[参考2](https://qiita.com/deBroglieeeen/items/cb35eadaa4cf4d2cef3f)
+    - [参考2](https://qiita.com/deBroglieeeen/items/cb35eadaa4cf4d2cef3f)
 
   - ZAP のローカルプロキシポート番号を変更する（GUI）
     - オプション画面を開く
