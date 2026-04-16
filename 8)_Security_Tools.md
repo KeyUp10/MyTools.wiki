@@ -91,7 +91,29 @@
 [【window.alert】※javascript構文](https://developer.mozilla.org/ja/docs/Web/API/Window/alert)
 
 ---
+- ZAP
 
+  - ZAPのインストールから起動まで(Ubuntu 24.04 LTS)
+    - ```java --version```でJAVAの存在確認をする(8以上が入っていたらOK)
+      - 入っていなければ、```sudo apt install default-jre```でインストール
+
+    - プロジェクトのリンクから"Linux Package"をインストール 
+      - ```$ tar xvfz ```でgzファイルを解凍
+      - ```zap.sh```を起動する
+
+[参考1](https://www.a-frontier.jp/technology/security06/)
+
+[参考2](https://qiita.com/deBroglieeeen/items/cb35eadaa4cf4d2cef3f)
+
+  - ZAP のローカルプロキシポート番号を変更する（GUI）
+    - オプション画面を開く
+      - メニュー
+        - Tools
+          - Options
+            - ネットワーク
+              - ローカルサーバ
+      - 変更したら、ZAPを再起動する(再起動後のウィンドウ左下で変更後のポート番号を確認できる)
+---
 - Burp Suite
 
 [Burp Suiteの初期設定](https://hwdream.com/burp_suite/#toc4)
