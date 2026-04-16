@@ -234,13 +234,25 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
   - Microsoft Defender ウイルス対策の状態を確認する
 ```Get-MpComputerStatus```
 
-- AMRunningMode
-  - 通常: Microsoft Defender ウイルス対策がアクティブ モードで実行されている
-  - パッシブモード: Microsoft Defenderウイルス対策が実行されているが、デバイス上の主要なウイルス対策/マルウェア対策製品ではないことを意味します。Microsoft Defender for Endpoint にオンボードされており、特定の要件を満たすデバイスでのみ使用できます。
-  - EDRブロックモード: Microsoft Defender ウイルス対策が実行されており、Microsoft Defender for Endpoint の機能であるブロック モードでのエンドポイントの検知と応答 (EDR) が有効になっていることを意味します。
-  - SxS パッシブ モード: Microsoft Defenderウイルス対策が別のウイルス対策/マルウェア対策製品と共に実行されていることを意味し、限定的な定期的なスキャンが使用されます。
+    - AMRunningMode
+      - 通常: Microsoft Defender ウイルス対策がアクティブ モードで実行されている
+      - パッシブモード: Microsoft Defenderウイルス対策が実行されているが、デバイス上の主要なウイルス対策/マルウェア対策製品ではないことを意味します。Microsoft Defender for Endpoint にオンボードされており、特定の要件を満たすデバイスでのみ使用できます。
+      - EDRブロックモード: Microsoft Defender ウイルス対策が実行されており、Microsoft Defender for Endpoint の機能であるブロック モードでのエンドポイントの検知と応答 (EDR) が有効になっていることを意味します。
+      - SxS パッシブ モード: Microsoft Defenderウイルス対策が別のウイルス対策/マルウェア対策製品と共に実行されていることを意味し、限定的な定期的なスキャンが使用されます。
 
   - Windows Defender FW は 3 つのプロファイル { Public , Private , Domain } があり、プロファイル毎にアクセス制御ルールを以下のように設定できます。
     - Public: (誰がアクセスするか分からない環境という位置付けのため) 厳しめ
     - Private: (社内ネットワーク等利用者が限定される想定のため) 緩め
     - Domain: ActiveDirectory 環境に適した設定
+
+  - Java が入っているかを PowerShell で確認する
+
+    ```java -version```
+    - Java が入っていれば、バージョン情報が表示される
+      - 例: openjdk version "17.0.10"
+    - 入っていなければ
+      - java : 用語 'java' は… のようなエラーになる
+
+    ```Get-Command java.exe -ErrorAction SilentlyContinue```
+    - 見つかれば Java のパスが表示される
+    - 見つからなければ何も表示されない
