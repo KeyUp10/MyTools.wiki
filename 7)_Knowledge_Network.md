@@ -10,6 +10,13 @@
 ### HTTPS
 <img width="803" height="594" alt="image" src="https://github.com/user-attachments/assets/2c91e4b6-85d1-4f70-b705-e19380bd13ee" />
 
+  - 公開鍵が正しいかどうかの確認には、認証局（CA）から発行された証明書を使う
+
+  - 主な認証局の情報はあらかじめWebブラウザに組み込まれている
+
+  - Webブラウザに組み込まれていない認証局の証明書の場合には画面に警告が表示される
+
+  - この場合には、認証局が正しいかどうかを利用者が判断することになる
 ***
 
 [AS番号](https://www.nic.ad.jp/ja/ip/as-numbers.txt)
