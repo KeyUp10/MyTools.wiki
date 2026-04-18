@@ -1,6 +1,7 @@
 ## Shell
-### base64でエンコードする
-`echo [hogehoge] | base64`
+
+----- | ----- | 
+base64でエンコードする | `echo [hogehoge] | base64`
 
 ### base64をデコードする
 `echo [aG9nZWhvZ2UK] | base64 -d`
