@@ -4,9 +4,11 @@
 ### TCP/IP
 <img width="841" height="573" alt="image" src="https://github.com/user-attachments/assets/e53cacf5-51ed-42f4-8deb-10626e88a2e2" />
 
-***
 ### IPSec
 <img width="784" height="602" alt="image" src="https://github.com/user-attachments/assets/cb4d4939-b63b-4f75-93bb-3b3b237f1b62" />
+
+### HTTPS
+<img width="803" height="594" alt="image" src="https://github.com/user-attachments/assets/2c91e4b6-85d1-4f70-b705-e19380bd13ee" />
 
 ***
 
