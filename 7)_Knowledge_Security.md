@@ -238,6 +238,12 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
   - [AbuseIO](https://abuse.io)
   - fail2ban
 
+### 自動リンク化（リンク化）を防ぐ
+  - hxxp
+    - セキュリティ研究者や管理者が、有害なURLをメールやレポートで共有する際に誤ってクリックしないよう、httpをhxxp、httpsをhxxpsに文字置き換えした「安全な表記」
+  - ドメインのドットを [.] にする
+    - 例: example[.]com
+
 ## Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
