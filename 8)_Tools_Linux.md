@@ -20,6 +20,9 @@
 | | | |
 | base64 | 文字列をbase64でエンコードする | ```echo hogehoge \| base64``` |
 | | 文字列をbase64をデコードする | ```echo aG9nZWhvZ2UK \| base64 -d``` |
+| URL | エンコード | ```jq -Rr @uri <<< "脆弱性診断"``` |
+| | デコード | ```str='%E8%84%86%E5%BC%B1%E6%80%A7%E8%A8%BA%E6%96%AD'```<br>```printf '%b\n' "${str//%/\\x}"``` |
+| | | |
 | | | |
 | ハッシュ値 | ファイルのハッシュ値を取得する(MD5) | ```md5sum hogehoge.txt``` |
 | | 任意の文字列のハッシュ値を取得する(MD5)(※改行あり) | ```echo "Hello World" \| md5sum``` |
