@@ -45,7 +45,7 @@
 | | ルーティングテーブルを表示する | ```ip route show``` |
 | | | |
 | セキュリティ | 自分自身のパスワードを変更する方法<br>(ログイン中のユーザが自分のパスワードを変える場合) | ```passwd``` |
-| | 別ユーザのパスワードを変更する方法（管理者ユーザで実行）<br>(admin2 や newuser のように、他のユーザのパスワードを管理者が変更する場合) | ```sudo passwd <user>``` |
+| | 別ユーザのパスワードを変更する方法（管理者ユーザで実行）<br>(admin2 や newuser のように、他のユーザのパスワードを<br>管理者が変更する場合) | ```sudo passwd <user>``` |
 | | sudo 権限を外す | ```sudo deluser <user> sudo``` |
 | | sudo 権限を付ける | ```sudo usermod -G sudo <user>```<br>```sudo usermod -aG sudo <user>``` |
 | | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```stat --format="%a" file``` |
