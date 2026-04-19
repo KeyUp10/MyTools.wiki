@@ -2,27 +2,51 @@
 
 | ジャンル | 実現したいこと | コード |
 | :--------------------| :-------------------- | :-------------------- | 
-| base64 | 文字列をbase64でエンコードする | echo hogehoge \| base64 |
-| | 文字列をbase64をデコードする | echo aG9nZWhvZ2UK \| base64 -d |
-| ハッシュ値 | ファイルのハッシュ値を取得する(MD5) | md5sum hogehoge.txt |
-| | 任意の文字列のハッシュ値を取得する(MD5)(※改行あり) | echo "Hello World" \| md5sum |
-| | 任意の文字列のハッシュ値を取得する(MD5)(※改行なし) | echo -n "Hello World" \| md5sum |
-| | ファイルのハッシュ値を取得する(SHA256) | sha256sum hogehoge.txt |
-| | 任意の文字列のハッシュ値を取得する(SHA256)(※改行あり) | echo "Hello World" \| sha256sum |
-| | 任意の文字列のハッシュ値を取得する(SHA256)(※改行なし) | echo -n "Hello World" \| sha256sum |
-| DNS | DMARCポリシーが設定されているかどうかを確認する | dig _dmarc.example.com txt |
-| | DKIMが設定されているかどうかを確認する | dig セレクタ._domainkey.example.com txt |
-| | namedプロセスを檻(/var/named/chroot)に入れて<br>本物のルートディレクトリを見えなくする仕組み。<br>サーバに不正侵入され、namedの権限を奪取されても、<br>被害を限定的にすることができる。 | chroot jail |
-| Network | 接続先を指定してwhoisを実行する(1) | whois -h whois.nic.ad.jp <IPアドレス> |
-| | 接続先を指定してwhoisを実行する(2) | whois -h whois.jprs.jp <ドメイン名> |
-| | 経路制御表を表示する | netstat -r |
-| | 経路制御表を表示する<br>(IPアドレスやサービス名の名前解決をせず数値で表示する) | netstat -rn |
-| | 通過するルーターのIPアドレスを1つずつ知る。<br>IPの生存時間を1から順番に増やしながらUDPパケットを送信し、<br>ICMP時間超過メッセージを無理矢理返させる。<br>通過するルーターのIPアドレスを1つずつ知ることができる。<br>障害の発生時などに特に威力を発揮するプログラム。<br>https://ee.lbl.gov/ | traceroute <ドメイン名 または IPアドレス> |
-| 共通 | サービスを再起動する | systemctl restart named-chroot |
-| | 状態確認(root権限の有無を確認できる) | id <user> |
+| 一般 | サービスを再起動する | ```systemctl restart named-chroot``` |
+| | 状況確認(root権限の有無も確認できる) | ```id <user>``` |
+| | UIDを確認したい | ```id -u <user>```|
+| | ユーザの所属するプライマリグループのGIDを確認する | ```id -g <user>``` |
+| | ユーザの所属する全てのグループのGIDを確認する | ```id -G <user>``` |
+| | ユーザが所属するグループ(グループ名)を確認する | ```groups <user>``` |
+| | 「/home」ディレクトリの詳細情報のみを表示させたい。 | ```ls -dl /home``` |
+| | OSやカーネル、アーキテクチャの情報を返す | ```hostnamectl | cut -d : -f 2``` |
 | | | |
 | | | |
 | | | |
+| | | |
+| | | |
+| base64 | 文字列をbase64でエンコードする | ```echo hogehoge \| base64``` |
+| | 文字列をbase64をデコードする | ```echo aG9nZWhvZ2UK \| base64 -d``` |
+| | | |
+| ハッシュ値 | ファイルのハッシュ値を取得する(MD5) | ```md5sum hogehoge.txt``` |
+| | 任意の文字列のハッシュ値を取得する(MD5)(※改行あり) | ```echo "Hello World" \| md5sum``` |
+| | 任意の文字列のハッシュ値を取得する(MD5)(※改行なし) | ```echo -n "Hello World" \| md5sum``` |
+| | ファイルのハッシュ値を取得する(SHA256) | ```sha256sum hogehoge.txt``` |
+| | 任意の文字列のハッシュ値を取得する(SHA256)(※改行あり) | ```echo "Hello World" \| sha256sum``` |
+| | 任意の文字列のハッシュ値を取得する(SHA256)(※改行なし) | ```echo -n "Hello World" \| sha256sum``` |
+| | | |
+| DNS | DMARCポリシーが設定されているかどうかを確認する | ```dig _dmarc.example.com txt``` |
+| | DKIMが設定されているかどうかを確認する | ```dig セレクタ._domainkey.example.com txt``` |
+| | namedプロセスを檻(/var/named/chroot)に入れて<br>本物のルートディレクトリを見えなくする仕組み。<br>サーバに不正侵入され、namedの権限を奪取されても、<br>被害を限定的にすることができる。 | ```chroot jail``` |
+| | | |
+| Network | 接続先を指定してwhoisを実行する(1) | ```whois -h whois.nic.ad.jp <IPアドレス>``` |
+| | 接続先を指定してwhoisを実行する(2) | ```whois -h whois.jprs.jp <ドメイン名>``` |
+| | 経路制御表を表示する | ```netstat -r``` |
+| | 経路制御表を表示する<br>(IPアドレスやサービス名の名前解決をせず数値で表示する) | ```netstat -rn``` |
+| | 通過するルーターのIPアドレスを1つずつ知る。<br>IPの生存時間を1から順番に増やしながらUDPパケットを送信し、<br>ICMP時間超過メッセージを無理矢理返させる。<br>通過するルーターのIPアドレスを1つずつ知ることができる。<br>障害の発生時などに特に威力を発揮するプログラム。<br>https://ee.lbl.gov/ | ```traceroute <ドメイン名 または IPアドレス>``` |
+| | サーバまでの通信経路を表示する<br>（名前解決なし、つまり経路を全てIPアドレスで表示する） | ```traceroute -n <ドメイン名 または IPアドレス>``` |
+| | 全てのTCPソケットを表示する | ```ss -at``` |
+| | サービス名の名前解決をせずに表示する | ```ss -ant``` |
+| | インターフェースの状態を表示する | ```ip link show``` |
+| | IPアドレスの設定状況を表示する | ```ip addr show``` |
+| | ルーティングテーブルを表示する | ```ip route show``` |
+| | | |
+| セキュリティ | 自分自身のパスワードを変更する方法<br>(ログイン中のユーザが自分のパスワードを変える場合) | ```passwd``` |
+| | 別ユーザのパスワードを変更する方法（管理者ユーザで実行）<br>(admin2 や newuser のように、他のユーザのパスワードを管理者が変更する場合) | ```sudo passwd <user>``` |
+| | sudo 権限を外す | ```sudo deluser <user> sudo``` |
+| | sudo 権限を付ける | ```sudo usermod -G sudo <user>```<br>```sudo usermod -aG sudo <user>``` |
+| | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```stat --format="%a" file``` |
+| | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```$ stat --format="%a %U:%G" file``` |
 | | | |
 | | | |
 | | | |
