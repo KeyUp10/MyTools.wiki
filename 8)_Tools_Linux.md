@@ -2,18 +2,21 @@
 
 | ジャンル | 実現したいこと | コード |
 | :--------------------| :-------------------- | :-------------------- | 
-| 一般 | サービスを再起動する | ```systemctl restart named-chroot``` |
-| | 状況確認(root権限の有無も確認できる) | ```id <user>``` |
+| サービス | (named-chrootの)サービスを再起動する | ```systemctl restart named-chroot``` |
+| | (rsyslogの)設定を変更した場合、変更を適用する | ```systemctl restart rsyslog.service```<br>```systemctl restart rsyslog``` |
+| | | |
+| ID、グループ | IDの状況確認(root権限の有無も確認できる) | ```id <user>``` |
 | | UIDを確認したい | ```id -u <user>```|
 | | ユーザの所属するプライマリグループのGIDを確認する | ```id -g <user>``` |
 | | ユーザの所属する全てのグループのGIDを確認する | ```id -G <user>``` |
 | | ユーザが所属するグループ(グループ名)を確認する | ```groups <user>``` |
-| | 「/home」ディレクトリの詳細情報のみを表示させたい。 | ```ls -dl /home``` |
+| | | |
+| システム全般| 「/home」ディレクトリの詳細情報のみを表示させたい | ```ls -dl /home``` |
 | | OSやカーネル、アーキテクチャの情報を返す | ```hostnamectl \| cut -d : -f 2``` |
-| | | |
-| | | |
-| | | |
-| | | |
+| | 現在のシステムで使用できるロケールを確認する | ```locale -a``` |
+| | インストール時の systemd-machine-id-setup コマンドの実行結果を確認する | ```cat /etc/machine-id``` |
+| | リダイレクション「>」による上書きを禁止する<br>(不注意で既存ファイルを上書きしないための設定)| ```set -o noclobber``` |
+| | noclobberの解除 | ```set +o noclobber``` |
 | | | |
 | base64 | 文字列をbase64でエンコードする | ```echo hogehoge \| base64``` |
 | | 文字列をbase64をデコードする | ```echo aG9nZWhvZ2UK \| base64 -d``` |
