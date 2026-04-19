@@ -2,12 +2,14 @@
 
 | ジャンル | 実現したいこと | コード |
 | :--------------------| :-------------------- | :-------------------- | 
-| base64 | base64でエンコードする | echo hogehoge.txt \| base64 |
-| | base64をデコードする | echo aG9nZWhvZ2UK \| base64 -d |
+| base64 | 文字列をbase64でエンコードする | echo hogehoge \| base64 |
+| | 文字列をbase64をデコードする | echo aG9nZWhvZ2UK \| base64 -d |
 | ハッシュ値 | ファイルのハッシュ値を取得する(MD5) | md5sum hogehoge.txt |
+| | 任意の文字列のハッシュ値を取得する(MD5)(※改行あり) | echo "Hello World" \| md5sum |
+| | 任意の文字列のハッシュ値を取得する(MD5)(※改行なし) | echo -n "Hello World" \| md5sum |
 | | ファイルのハッシュ値を取得する(SHA256) | sha256sum hogehoge.txt |
-| | 任意の文字列のハッシュ値を取得する(MD5) | echo "Hello World" \| md5sum |
-| | 任意の文字列のハッシュ値を取得する(SHA256) | echo -n "Hello World" \| md5sum |
+| | 任意の文字列のハッシュ値を取得する(SHA256)(※改行あり) | echo "Hello World" \| sha256sum |
+| | 任意の文字列のハッシュ値を取得する(SHA256)(※改行なし) | echo -n "Hello World" \| sha256sum |
 | DNS | DMARCポリシーが設定されているかどうかを確認する | dig _dmarc.example.com txt |
 | | DKIMが設定されているかどうかを確認する | dig セレクタ._domainkey.example.com txt |
 | | サービスを再起動する | systemctl restart named-chroot |
