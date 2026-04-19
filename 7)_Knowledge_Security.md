@@ -184,6 +184,8 @@ Complexity of a web application or API, and costs
 
 It is also necessary to prepare a response plan in order to identify the DDoS attack as soon as possible and take timely countermeasures to mitigate them.
 
+---
+
 【タイトル】OWASP TOP 10 の紹介
 
 【内容】情報ソース：https://owasp.org/Top10/ja/
@@ -219,6 +221,8 @@ Windows、Linux、macOSに対応しています。ただし、実行にはJava�
 
 [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
 
+---
+
 IDS/IPS シグネチャ
 
 IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻撃との関連性が知られているアクティビティーや悪意のあるプログラムのパターンを指す。
@@ -233,6 +237,8 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
 
 データを基に、有害かどうかを判断する。
 
+---
+
 ### テイクダウン、削除のリクエスト送受の実態と自動化の要素技術
   - X-ARF
   - [AbuseIO](https://abuse.io)
@@ -243,18 +249,43 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
     - セキュリティ研究者や管理者が、有害なURLをメールやレポートで共有する際に誤ってクリックしないよう、httpをhxxp、httpsをhxxpsに文字置き換えした「安全な表記」
   - ドメインのドットを [.] にする
     - 例: example[.]com
+---
+- 脆弱性診断とは
+  - セキュリティ要件定義どおりに実装できているかどうかのテストを行う
+  - 脆弱性につながるバグがないかどうかのテストを行う
+  - 第三者が開発したシステムを受け入れる際に機能テスト・性能テストとともにセキュリティテストを行う
 
-## Exploit
+- プラットフォーム脆弱性診断
+  - 対象はOSやミドルウェア、TCP/IPの各種サービスなどのプロダクト
+
+- Webアプリケーション脆弱性診断
+  - 対象はWebアプリケーション
+
+- その他に
+  - ソースコード診断
+  - データベース診断
+  - スマートフォンアプリケーション診断
+  - 無線LAN診断
+  - 組み込み機器診断
+
+- セキュリティ要件定義
+  - 開発会社・開発者に安全なシステムを開発してもらうために、発注者と開発会社の間でどういったセキュリティ要件で作るかということを取り決めたものです。
+  - 開発時に必要なだけではなく、納品後に問題が発生した場合に瑕疵担保契約の責任分解点を明確にするためにも役立ちます。
+  - [Webシステム／Webアプリケーションセキュリティ要件書 Ver.4.0](https://github.com/OWASP/www-chapter-japan/tree/master/skillmap_project)
+
+---
+
+- Exploit
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
 [Multiple vulnerabilities in SonicWall SMA 100 series (FIXED)](https://www.rapid7.com/blog/post/2025/05/07/multiple-vulnerabilities-in-sonicwall-sma-100-series-2025/)
 
 [Wallarm/Wallarm Documentation/Attack and Vulnerability Types](https://docs.wallarm.com/attacks-vulns-list/)
 
-[修正された ASUS 製 WiFi ルーターの AiCloud 機能の脆弱性について](https://blog.nicter.jp/2026/01/aicloud_vulnerability/)
-
 Attack types
 
 Input validation attacks
 
 Behavioral attacks
+
+[修正された ASUS 製 WiFi ルーターの AiCloud 機能の脆弱性について](https://blog.nicter.jp/2026/01/aicloud_vulnerability/)
