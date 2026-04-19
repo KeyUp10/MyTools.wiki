@@ -48,10 +48,10 @@
 | | 別ユーザのパスワードを変更する方法（管理者ユーザで実行）<br>(admin2 や newuser のように、他のユーザのパスワードを<br>管理者が変更する場合) | ```sudo passwd <user>``` |
 | | sudo 権限を外す | ```sudo deluser <user> sudo``` |
 | | sudo 権限を付ける | ```sudo usermod -G sudo <user>```<br>```sudo usermod -aG sudo <user>``` |
-| | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```stat --format="%a" file``` |
-| | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```$ stat --format="%a %U:%G" file``` |
 | | root のログインシェルが起動、root のログインシェルを再現する<br>PATH や環境変数が root のものになるので、管理作業が安定する | ```sudo -i``` |
 | | 一時的に root になる(ユーザ環境のまま root 権限だけ得る)ため、<br>PATH の違いによる挙動差が出ることがある。 | ```sudo -s``` |
+| | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```stat --format="%a" file``` |
+| | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```$ stat --format="%a %U:%G" file``` |
 | | | |
 | | | |
 | | | |
