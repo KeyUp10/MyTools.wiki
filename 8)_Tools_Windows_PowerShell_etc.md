@@ -264,4 +264,8 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
 | | デコード<br>PowerShell 5/7 どちらでも動く | ```[System.Web.HttpUtility]::UrlDecode("%e8%84%86%e5%bc%b1%e6%80%a7%e8%a8%ba%e6%96%ad")``` |
 | | デコード<br>PowerShell 7 | ```[System.Net.WebUtility]::UrlDecode("%e8%84%86%e5%bc%b1%e6%80%a7%e8%a8%ba%e6%96%ad")``` |
 | | | |
-| | | |
+
+- ワンライナー
+```"脆弱性診断" | ForEach-Object { [System.Net.WebUtility]::UrlEncode($_) }```<br>```%E8%84%86%E5%BC%B1%E6%80%A7%E8%A8%BA%E6%96%AD```
+
+```"%E8%84%86%E5%BC%B1%E6%80%A7%E8%A8%BA%E6%96%AD" | ForEach-Object { [System.Net.WebUtility]::UrlDecode($_) }```<br>```脆弱性診断```
