@@ -16,7 +16,7 @@
 | Network | 接続先を指定してwhoisを実行する(1) | whois -h whois.nic.ad.jp <IPアドレス> |
 | | 接続先を指定してwhoisを実行する(2) | whois -h whois.jprs.jp <ドメイン名> |
 | | 経路制御表を表示する | netstat -r |
-| | 経路制御表を表示する | netstat -rn |
+| | 経路制御表を表示する<br>(IPアドレスやサービス名の名前解決をせず数値で表示する) | netstat -rn |
 | | 通過するルーターのIPアドレスを1つずつ知る。<br>IPの生存時間を1から順番に増やしながらUDPパケットを送信し、<br>ICMP時間超過メッセージを無理矢理返させる。<br>通過するルーターのIPアドレスを1つずつ知ることができる。<br>障害の発生時などに特に威力を発揮するプログラム。<br>https://ee.lbl.gov/ | traceroute <ドメイン名 または IPアドレス> |
 | 共通 | サービスを再起動する | systemctl restart named-chroot |
 
