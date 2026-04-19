@@ -50,8 +50,8 @@
 | | sudo 権限を付ける | ```sudo usermod -G sudo <user>```<br>```sudo usermod -aG sudo <user>``` |
 | | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```stat --format="%a" file``` |
 | | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```$ stat --format="%a %U:%G" file``` |
-| | | |
-| | | |
+| | root のログインシェルが起動<br>(ログイン後、プロンプトは # になる)<br>root のログインシェルを再現する<br>PATH や環境変数が root のものになるので、管理作業が安定する | ```sudo -i``` |
+| | 一時的に root になる（環境は引き継ぐ）<br>ユーザ環境のまま root 権限だけ得るので、<br>PATH の違いによる挙動差が出ることがある。 | ```sudo -s``` |
 | | | |
 | | | |
 | | | |
