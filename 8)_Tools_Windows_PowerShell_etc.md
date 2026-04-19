@@ -261,7 +261,7 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
 |:--- |:--- |:--- |
 | URL | エンコード(小文字)<br>PowerShell 5/7 どちらでも動く | ```[System.Web.HttpUtility]::UrlEncode("脆弱性診断")``` |
 | | エンコード(大文字)<br>PowerShell 7 | ```[System.Net.WebUtility]::UrlEncode("脆弱性診断")``` |
-| | | |
-| | | |
+| | デコード<br>PowerShell 5/7 どちらでも動く | ```[System.Web.HttpUtility]::UrlDecode("%e8%84%86%e5%bc%b1%e6%80%a7%e8%a8%ba%e6%96%ad")``` |
+| | デコード<br>PowerShell 7 | ```[System.Net.WebUtility]::UrlDecode("%e8%84%86%e5%bc%b1%e6%80%a7%e8%a8%ba%e6%96%ad")``` |
 | | | |
 | | | |
