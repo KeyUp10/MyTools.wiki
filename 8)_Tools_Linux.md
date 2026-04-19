@@ -5,7 +5,7 @@
 | サービス | (named-chrootの)サービスを再起動する | ```systemctl restart named-chroot``` |
 | | (rsyslogの)設定を変更した場合、変更を適用する | ```systemctl restart rsyslog.service```<br>```systemctl restart rsyslog``` |
 | | | |
-| ID、グループ | IDの状況確認(root権限の有無も確認できる) | ```id <user>``` |
+| ID、<br>グループ | IDの状況確認(root権限の有無も確認できる) | ```id <user>``` |
 | | UIDを確認したい | ```id -u <user>```|
 | | ユーザの所属するプライマリグループのGIDを確認する | ```id -g <user>``` |
 | | ユーザの所属する全てのグループのGIDを確認する | ```id -G <user>``` |
