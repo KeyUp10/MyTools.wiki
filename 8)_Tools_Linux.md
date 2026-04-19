@@ -12,13 +12,13 @@
 | | 任意の文字列のハッシュ値を取得する(SHA256)(※改行なし) | echo -n "Hello World" \| sha256sum |
 | DNS | DMARCポリシーが設定されているかどうかを確認する | dig _dmarc.example.com txt |
 | | DKIMが設定されているかどうかを確認する | dig セレクタ._domainkey.example.com txt |
-| | サービスを再起動する | systemctl restart named-chroot |
 | | namedプロセスを檻(/var/named/chroot)に入れて<br>本物のルートディレクトリを見えなくする仕組み。<br>サーバに不正侵入され、namedの権限を奪取されても、<br>被害を限定的にすることができる。 | chroot jail |
-| Network | 接続先を指定してwhoisを実行する(1) | whois -h whois.nic.ad.jp 【IPアドレス】 |
+| Network | 接続先を指定してwhoisを実行する(1) | whois -h whois.nic.ad.jp <IPアドレス> |
 | | 接続先を指定してwhoisを実行する(2) | whois -h whois.jprs.jp example.jp |
 | | 経路制御表を表示する | netstat -r |
 | | 経路制御表を表示する | netstat -rn |
-| | 通過するルーターのIPアドレスを1つずつ知る。<br>IPの生存時間を1から順番に増やしながらUDPパケットを送信し、<br>ICMP時間超過メッセージを無理矢理返させる。<br>通過するルーターのIPアドレスを1つずつ知ることができる。<br>障害の発生時などに特に威力を発揮するプログラム。<br>https://ee.lbl.gov/ | traceroute 【宛先】 |
+| | 通過するルーターのIPアドレスを1つずつ知る。<br>IPの生存時間を1から順番に増やしながらUDPパケットを送信し、<br>ICMP時間超過メッセージを無理矢理返させる。<br>通過するルーターのIPアドレスを1つずつ知ることができる。<br>障害の発生時などに特に威力を発揮するプログラム。<br>https://ee.lbl.gov/ | traceroute <ドメイン名 または IPアドレス> |
+| 共通 | サービスを再起動する | systemctl restart named-chroot |
 
 ## 参考記事
 [オンラインマニュアル](https://www.man7.org/linux/man-pages/index.html)
