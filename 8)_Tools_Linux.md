@@ -52,8 +52,8 @@
 | | 一時的に root になる(ユーザ環境のまま root 権限だけ得る)ため、<br>PATH の違いによる挙動差が出ることがある。 | ```sudo -s``` |
 | | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```stat --format="%a" file``` |
 | | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```$ stat --format="%a %U:%G" file``` |
-| | | |
-| | | |
+| | 自身に委譲されているコマンドを確認する | ```sudo -l``` |
+| | パスワードをアンロック（解除）する | ```passwd -u```<br>```usermod -U``` |
 | | | |
 
 ## 参考記事
