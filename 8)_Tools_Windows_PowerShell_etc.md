@@ -256,3 +256,12 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
     ```Get-Command java.exe -ErrorAction SilentlyContinue```
     - 見つかれば Java のパスが表示される
     - 見つからなければ何も表示されない
+
+| ジャンル | 実現したいこと | コード |
+|:--- |:--- |:--- |
+| URL | エンコード<br>PowerShell 5/7 どちらでも動く<br>小文字 | ```[System.Web.HttpUtility]::UrlEncode("脆弱性診断")``` |
+| | エンコード<br>PowerShell 7<br>大文字 | ```[System.Net.WebUtility]::UrlEncode("脆弱性診断")``` |
+| | | |
+| | | |
+| | | |
+| | | |
