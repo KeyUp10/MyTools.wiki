@@ -23,6 +23,11 @@
 | | 近年では、サーバーからWebページ全体を読み込むことなくJavaScriptでDOMを操作し、<br>より動的なWebサイトを作成することも可能になってきた(Ajax（Asynchronous JavaScript and XML）) |
 
 ***
+
+<img width="718" height="271" alt="image" src="https://github.com/user-attachments/assets/d49d17ab-ccd3-402c-a58b-c4f02d382e7c" />
+<img width="730" height="188" alt="image" src="https://github.com/user-attachments/assets/53160e6e-d249-4afb-aa64-917c25bb3c79" />
+
+***
 動画ファイルの拡張子には、「.mp4」「.mov」「.avi」「.wmv」などがあります。
 これらは動画のファイル形式をあらわすもので、「コーデック」ではありません。
 
