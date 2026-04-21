@@ -14,4 +14,7 @@
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f83ada8a-cbb6-41f7-b6b9-0156a903edc2" />
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/49226400-2b2e-41f9-a5dc-557b1e11de3b" />
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/8c0337f3-9768-48b8-bbe1-996ad9d0d71d" />
+
+- IAMロール
+<img width="763" height="634" alt="image" src="https://github.com/user-attachments/assets/d542b236-6c51-44b4-8219-1126746d3f9e" />
 ***
