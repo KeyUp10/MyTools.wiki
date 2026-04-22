@@ -273,6 +273,8 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
   - 開発時に必要なだけではなく、納品後に問題が発生した場合に瑕疵担保契約の責任分解点を明確にするためにも役立ちます。
   - [Webシステム／Webアプリケーションセキュリティ要件書 Ver.4.0](https://github.com/OWASP/www-chapter-japan/tree/master/skillmap_project)
 
+<img width="722" height="691" alt="image" src="https://github.com/user-attachments/assets/b5e210bb-79b1-4915-ae5e-d63832936ada" />
+
 ---
 
 - Exploit
