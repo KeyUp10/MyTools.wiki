@@ -278,6 +278,7 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
 ---
 
 - Exploit
+
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
 
 [Multiple vulnerabilities in SonicWall SMA 100 series (FIXED)](https://www.rapid7.com/blog/post/2025/05/07/multiple-vulnerabilities-in-sonicwall-sma-100-series-2025/)
@@ -291,3 +292,13 @@ Input validation attacks
 Behavioral attacks
 
 [修正された ASUS 製 WiFi ルーターの AiCloud 機能の脆弱性について](https://blog.nicter.jp/2026/01/aicloud_vulnerability/)
+
+<ApacheOptionsBleed>
+
+https://blog.trendmicro.co.jp/archives/16069
+
+https://www.exploit-db.com/exploits/42745
+
+https://www.securityfocus.com/bid/100872/info
+
+http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-9798
