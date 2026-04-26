@@ -420,6 +420,9 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
   - 仕様書や画面遷移図などがあると正しい動作か脆弱性かといった判断に役立つ
 - WebAPIの場合はインタフェース仕様書などのドキュメントの提供
   - 正常処理される送信パラメーターや応答結果、URLなどが記載されているものが必要
+
+<img width="819" height="433" alt="image" src="https://github.com/user-attachments/assets/4fe8843e-2874-4f9e-8324-600c1f8fe2ea" />
+
 ---
 
 - Exploit
