@@ -125,7 +125,7 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 [JPRS が終了プロジェクトのドメイン乗っ取り問題の対策資料を公開](https://scan.netsecurity.ne.jp/article/2025/07/09/53184.html)
 
-C23_ドメイン名の登録や維持管理に潜むリスクと考えておくべきこと
+- C23_ドメイン名の登録や維持管理に潜むリスクと考えておくべきこと
 [c23-koreeda.pdf](https://github.com/user-attachments/files/21222878/c23-koreeda.pdf)
 
 ## 2025年8月
