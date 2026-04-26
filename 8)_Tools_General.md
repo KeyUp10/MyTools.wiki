@@ -2,20 +2,14 @@
 ### 勤怠関連
 [e-staffing](https://tc.e-staffing.ne.jp/)
 
-~[勤次郎](hxxps://akbkj.anet-intra.jp/kinerp/KinjirouWeb/Common/Menunavi/k_login/k_login.aspx)~
-
 [勤次郎Universal](https://universal-yk.kinjiro-c.com/nts.uk.com.web/view/ccg/007/d/index.xhtml)
 
 ### 申請関連
 [eValue](https://akbev2.anet-intra.jp/vwebapp/Account/Logon?ReturnUrl=%2Fvwebapp%2FPortal)
-
 - ワークフロー > 申請書選択 > 活動報告 > 108アウト活動報告
 
 ### 社内メール関連
 [Outlook](https://outlook.office.com/mail/)
-
-### ~LINE WORKS~
-~[LINE WORKS](hxxps://auth.worksmobile.com/login/login?accessUrl=https://talk.worksmobile.com/)~
 
 ### 評価関連
 [カオナビ](https://service.kaonavi.jp/login)
