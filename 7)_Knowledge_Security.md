@@ -437,13 +437,15 @@ Input validation attacks
 Behavioral attacks
 
 [修正された ASUS 製 WiFi ルーターの AiCloud 機能の脆弱性について](https://blog.nicter.jp/2026/01/aicloud_vulnerability/)
-
-<ApacheOptionsBleed>
-
-https://blog.trendmicro.co.jp/archives/16069
-
-https://www.exploit-db.com/exploits/42745
-
-https://www.securityfocus.com/bid/100872/info
-
-http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-9798
+---
+- ApacheOptionsBleed>
+  - https://blog.trendmicro.co.jp/archives/16069
+  - https://www.exploit-db.com/exploits/42745
+  - https://www.securityfocus.com/bid/100872/info
+  - http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-9798
+---
+- WAF（ウェブアプリケーションファイアウォール）
+  - WAFは、ウェブアプリケーションの脆弱性を悪用する攻撃から守るためのセキュリティ対策
+  - ウェブアプリケーションが稼働するWebサーバーの前面に配置することで、
+  - ファイアウォールやIDS/IPSでは検知することが難しい「SQLインジェクション」や「クロスサイトスクリプティング」「パラメータ改ざん」といったアプリケーションレベルでの攻撃を検知し防ぐことができるようになる
+---
