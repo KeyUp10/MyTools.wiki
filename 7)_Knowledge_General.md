@@ -3,6 +3,9 @@
 | :--- | :--- | 
 | UEFI | Unified Extensible Firmware Interface | 
 ***
+- WebDAV
+  - HTTPステータスコードはRFC7231に載っているものだけでも約40種類あり、のちに拡張されたWebDAV（RFC4918, 5842）やAdditional HTTP Status Codes（RFC6585）などを含めると60種類以上ある
+***
 - Webアプリケーション
   - Webの基本要素はURI、HTML、HTTPだが、これだけでは条件に応じて動的に表示する内容を変更することはできない
   - CGI(サーバーサイドアプリケーション)やJavaScript(クライアントサイドアプリケーション)と言ったWebブラウザで利用するアプリケーションのこと
@@ -26,6 +29,20 @@
 
 <img width="718" height="271" alt="image" src="https://github.com/user-attachments/assets/d49d17ab-ccd3-402c-a58b-c4f02d382e7c" />
 <img width="730" height="188" alt="image" src="https://github.com/user-attachments/assets/53160e6e-d249-4afb-aa64-917c25bb3c79" />
+
+***
+
+| リクエストメッセージ | 構成 | 内容 |
+|:-----|:-----|:-----|
+| メッセージヘッダー | リクエストライン | メソッド、リクエストURI、HTTPバージョン |
+| | ヘッダーフィールド | 一般ヘッダーフィールド、リクエストヘッダーフィールド、エンティティヘッダーフィールド |
+| | その他 | HTTPのRFCにはないヘッダーフィールド（Cookieなど） |
+
+| レスポンスメッセージ | 構成 | 内容 |
+|:-----|:-----|:-----|
+|メッセージヘッダー | ステータスライン | ステータスコードとその説明、HTTPバージョン |
+| | ヘッダーフィールド | 一般ヘッダーフィールド、レスポンスヘッダーフィールド、エンティティヘッダーフィールド |
+| | その他 | HTTPのRFCにはないヘッダーフィールド（Cookieなど） |
 
 ***
 動画ファイルの拡張子には、「.mp4」「.mov」「.avi」「.wmv」などがあります。
