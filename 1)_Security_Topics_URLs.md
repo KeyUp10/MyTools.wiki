@@ -141,3 +141,11 @@ C23_ドメイン名の登録や維持管理に潜むリスクと考えておく�
 [アサヒグループホールディングスの侵害調査](https://blackhatnews.tokyo/archives/29162)
 
 [「React2Shell」（CVE-2025-55182）の攻撃観測と感染するマルウェアを解析](https://www.mbsd.jp/research/20251211/react2shell/)
+
+## 2026年4月
+[IPA が SCS評価制度の詳細を公表](https://scan.netsecurity.ne.jp/article/2026/04/24/55133.html)
+
+[サイバーセキュリティチェックリストの最適化](https://jpn.nec.com/cybersecurity/blog/260410/index.html)
+
+[医療情報システムの安全管理に関するガイドライン　第6.0版（令和5年5月）](https://www.mhlw.go.jp/stf/shingi/0000516275_00006.html#h2_3)
+
