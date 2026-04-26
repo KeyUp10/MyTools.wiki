@@ -438,7 +438,7 @@ Behavioral attacks
 
 [修正された ASUS 製 WiFi ルーターの AiCloud 機能の脆弱性について](https://blog.nicter.jp/2026/01/aicloud_vulnerability/)
 ---
-- ApacheOptionsBleed>
+- ApacheOptionsBleed
   - https://blog.trendmicro.co.jp/archives/16069
   - https://www.exploit-db.com/exploits/42745
   - https://www.securityfocus.com/bid/100872/info
