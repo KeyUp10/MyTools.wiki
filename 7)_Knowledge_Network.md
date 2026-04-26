@@ -23,6 +23,15 @@
 
 ***
 
+[URIスキームの一覧表](https://www.iana.org/assignments/uri-schemes.html)
+
+- URIのhttpスキーム
+  - http://ホスト名/パス
+  - http://ホスト名:ポート番号/パス
+  - http://ホスト名:ポート番号/パス?問い合わせ内容#部分情報
+
+***
+
 [ネットワーク通信の流れを把握する](https://milestone-of-se.nesuke.com/category/nw-basic/grasp-nw/)
 
 ***
