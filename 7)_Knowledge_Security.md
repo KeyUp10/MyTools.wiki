@@ -468,6 +468,9 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
 
   - レポート作成機能
     - レポートには発見した脆弱性の名称や概要、URLや送信したリクエストとそのレスポンス、脆弱性だと判断した理由、脆弱性の緊急度、対策方法などが記載
+
+<img width="517" height="338" alt="image" src="https://github.com/user-attachments/assets/bb6aeaff-7b91-4768-8aa3-0a2808731995" />
+
 ---
 
 - Exploit
