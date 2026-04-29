@@ -65,7 +65,7 @@
 | | セキュリティ上、所有グループがrootであり、かつSGIDが設定されたファイルやディレクトリをすべて把握しておきたい。 |```find / -perm -g+s -gid 0```<br>```find / -perm -2000 -gid 0``` |
 | | 不正プログラムによって、キー操作が/tmp/.keylogに書き込まれていることがわかった。<br>書き込みをしているプログラムのプロセスID、実行ユーザー情報の確認とプロセスの強制終了を同時に行いたい。 | ```fuser -uk /tmp/.keylog``` |
 | | 【ZAP】<br>準備 | ```sudo /opt/lampp/lampp status```<br>```sudo /opt/lampp/lampp start``` |
-| | 【ZAP】<br>利用開始 | ```cd ZAP_2.17.0```<br>```. ZAP.sh``` |
+| | 【ZAP】<br>利用開始 | ```cd ZAP_2.17.0```<br>```. zap.sh``` |
 | | | |
 
 ## 参考記事
