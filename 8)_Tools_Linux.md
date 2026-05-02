@@ -56,7 +56,7 @@
 | | 一時的に root になる(ユーザ環境のまま root 権限だけ得る)ため、<br>PATH の違いによる挙動差が出ることがある。 | ```sudo -s``` |
 | | 自身に委譲されているコマンドを確認する | ```sudo -l``` |
 | | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```stat --format="%a" file``` |
-| | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```$ stat --format="%a %U:%G" file``` |
+| | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段)<br>https://koduki.hatenablog.com/entry/2013/03/23/233117 | ```stat --format="%a %U:%G" file``` |
 | | ファイルの実行権限を、数値で参照する。<br>(ls -lが見にくいための代替手段) | ```stat file \| grep "("``` |
 | | 対話的ログインを禁止する | ```chsh -s /sbin/nologin hoge2```<br>```usermod -s /bin/false hoge2``` |
 | | セキュリティ上、SUIDとSGIDの両方が設定されたファイルをすべて把握する<br>find [検索場所] -perm -[モード]<br>[モード]で指定されている許可属性ビットのすべてが、<br>ファイルでも立っていたら真 | ```find / -perm /6000``` |
