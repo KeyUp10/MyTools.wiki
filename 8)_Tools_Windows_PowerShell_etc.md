@@ -25,9 +25,6 @@
 ### プロファイルについて
 ![PowerShellを簡単に実行する方法](https://github.com/user-attachments/assets/9eadef79-3b85-4382-a8d5-46e6881e1692)
 
-### PowerShell起動時に自動で読み込む関数を記載する領域について
-![PowerShell起動時に自動で読み込む関数を記載する領域について2](https://github.com/user-attachments/assets/78c21169-f11d-4c38-b2c8-253132f804ac)
-
   - プロファイルが存在するか確認
 ```Test-Path $PROFILE```
 
@@ -46,6 +43,23 @@ if (!(Test-Path $PROFILE)) {
 
   - プロファイルを編集する(プロファイルをメモ帳で開く)
 ```notepad $profile```
+
+### PowerShell起動時に自動で読み込む関数を記載する領域について
+![PowerShell起動時に自動で読み込む関数を記載する領域について2](https://github.com/user-attachments/assets/78c21169-f11d-4c38-b2c8-253132f804ac)
+
+  - $PROFILE が指すファイルパスを Notepad で開く(Windows 11 の PowerShell 7)
+```C:\Users\<ユーザー名>\Documents\PowerShell\Microsoft.PowerShell_profile.ps1```
+
+  - Windows 11・PowerShell 7 で notepad $Profile を実行すると、「現在のユーザー・現在のホスト用 PowerShell 7 プロファイルファイル」をメモ帳で開く（存在しなければ空ファイルとして新規作成される）」 
+
+  - このファイルに書いた内容（エイリアス、関数、環境変数など）は、PowerShell 7 を起動するたびに読み込まれる
+
+PowerShell 7 と Windows PowerShell 5.1 の違いに注意
+notepad $Profile は 実行している PowerShell の種類ごとに別ファイルを開く
+| 実行環境 | 開かれるプロファイル |
+| --- | --- |
+| **PowerShell 7** | ``Documents\\PowerShell\\Microsoft.PowerShell_profile.ps1`` |
+| **Windows PowerShell 5.1** | ``Documents\\WindowsPowerShell\\Microsoft.PowerShell_profile.ps1`` |
 
 ### PowerShellでウィンドウ背景を透明にする方法
 <img width="827" height="564" alt="image" src="https://github.com/user-attachments/assets/acb8e024-61b0-4fdd-85fd-acb7f6e189b5" />
