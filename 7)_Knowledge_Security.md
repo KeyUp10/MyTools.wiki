@@ -571,7 +571,7 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
       - ログイン中のときにだけ必ず出る文字列、もしくはログアウト中のときにだけ必ず出る文字列を調べて設定します（BadStoreには存在しません）。
         - ①レスポンスメッセージからログイン中のときにだけ必ず出る文字列を選択します。たとえば、ログイン状態のときに必ずログアウト用のリンクが表示されるのであれば、レスポンスメッセージ内の「logout.php」や「ログアウト」などの文字列を選択します。
         - ②それを右クリックし「Flag as Context」から「【コンテキスト名】: Authentication Logged-in indicatort」を実行すると「セッション・プロパティ」の「認証」の「Regex pattern identified in Logged In response messages」に下記のように追加されます。
-      - ```\Qlogout.php\E```
+        - ```\Qlogout.php\E```
 
   - ログイン中のときにだけ必ず出る文字列が存在しない場合には、ログアウト中（ログインしていない状態）のときにだけ必ず出る文字列を調べて設定します。右クリックメニューの「Flag as Context」から「【コンテキスト名】: Authentication Logged-out indicatort」を実行すると「セッション・プロパティ」の「認証」の「Regex pattern identified in Logged Out response messages」に追加されます。
   - OWASP ZAP では認証状態の確認をレスポンスメッセージ中の文字列以外での設定も可能です。
