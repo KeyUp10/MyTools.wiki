@@ -564,7 +564,7 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
 
     - 自動ログインで使用するユーザー名のパラメーターを「Username Parameter」から選択し、パスワードのパラメーターを「Password Parameter」から選択してください。
     - BadStoreの場合、ユーザー名／パスワードは「email」と「passwd」になります。「Login Request POST Data」は下記のようになります。
-     - ```email=ueno%40example.com&passwd=password&Login=Login```
+      - ```email=ueno%40example.com&passwd=password&Login=Login```
 
     - ★[3.ログイン成否の判定基準設定]★
       - ログイン成功を示すレスポンスの文字列の正規表現を設定します。
