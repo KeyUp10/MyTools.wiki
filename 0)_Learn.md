@@ -18,6 +18,4 @@
   - 耐量子暗号
   - CSPM/CASB/SASE
 - CCNA
-- LinuC101, 102
 - Python
-- Vi
