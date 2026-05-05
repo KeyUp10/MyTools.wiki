@@ -28,6 +28,25 @@
 ### PowerShell起動時に自動で読み込む関数を記載する領域について
 ![PowerShell起動時に自動で読み込む関数を記載する領域について2](https://github.com/user-attachments/assets/78c21169-f11d-4c38-b2c8-253132f804ac)
 
+  - プロファイルが存在するか確認
+```Test-Path $PROFILE```
+
+  - プロファイルのパス確認
+```$PROFILE```
+
+  - プロファイルを作成する
+```New-item -type file -force $profile```
+
+  - 存在しない場合の作成
+```
+if (!(Test-Path $PROFILE)) {
+    New-Item -ItemType File -Path $PROFILE -Force
+}
+```
+
+  - プロファイルを編集する(プロファイルをメモ帳で開く)
+```notepad $profile```
+
 ### PowerShellでウィンドウ背景を透明にする方法
 <img width="827" height="564" alt="image" src="https://github.com/user-attachments/assets/acb8e024-61b0-4fdd-85fd-acb7f6e189b5" />
 
@@ -47,12 +66,6 @@ https://ee.lbl.gov/
 
   - PowerShellのスクリプトの実行を禁止する
 ```Set-ExecutionPolicy -Scope CurrentUser Restricted```
-
-  - プロファイルを作成する
-```New-item -type file -force $profile```
-
-  - プロファイルを編集する(プロファイルをメモ帳で開く)
-```notepad $profile```
 
   - DMARCポリシーが設定されているかどうかを確認する
 ```nslookup -type=txt _dmarc.example.com```
