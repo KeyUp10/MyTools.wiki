@@ -3,6 +3,8 @@
 | :--- | :--- | 
 | UEFI | Unified Extensible Firmware Interface | 
 ***
+[主要ブラウザCookieの確認方法まとめ](https://qiita.com/pipi0813/items/93e60c605f89f93e49fb)
+***
 日本語配列（JIS）と英語配列（US）の違い
 項目 | 日本語配列（JIS） | 英語配列（US）
 -- | -- | --
