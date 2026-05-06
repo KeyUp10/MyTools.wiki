@@ -620,7 +620,11 @@ IDS/IPSに関係して使われる場合のシグネチャとは、特定の攻�
     - 並列スキャンスレッド数
     - スキャン中のミリ秒単位の遅延（次のリクエストを送るまでの間隔）
 ---
-
+[Webアプリケーション脆弱性診断手法](https://archives.tricorder.jp/webpen/)
+[Webアプリケーション脆弱性診断ガイドライン(Excel)](https://github.com/WebAppPentestGuidelines/WebAppPentestGuidelines/blob/master/WebAppPentestGuidelines/WebAppPentestGuidelines.xlsx)
+[Webアプリケーション脆弱性診断ガイドライン(PDF)](https://github.com/WebAppPentestGuidelines/WebAppPentestGuidelines/blob/master/WebAppPentestGuidelines/WebAppPentestGuidelines.pdf)
+[Webアプリケーション脆弱性診断講座/診断リストテンプレート](https://archives.tricorder.jp/webpen/)
+---
 - Exploit
 
 [Poll Maker < 5.5.4 - Admin+ Stored XSS](https://wpscan.com/vulnerability/05d5010b-94eb-4fd3-b962-e2a16c032b71/)
