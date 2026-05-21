@@ -4,6 +4,8 @@
 
 [勤次郎Universal](https://universal-yk.kinjiro-c.com/nts.uk.com.web/view/ccg/007/d/index.xhtml)
 
+<img width="896" height="713" alt="勤務変更申請について" src="https://github.com/user-attachments/assets/58d6d831-d496-43c3-aa42-a6ae2f6a123c" />
+
 ### 申請関連
 [eValue](https://akbev2.anet-intra.jp/vwebapp/Account/Logon?ReturnUrl=%2Fvwebapp%2FPortal)
 - ワークフロー > 申請書選択 > 活動報告 > 108アウト活動報告
