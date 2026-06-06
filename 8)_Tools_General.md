@@ -21,6 +21,9 @@ https://esi.microsoft.com/landing
 
 https://learn.microsoft.com/ja-jp/users/
 
+# AWS
+https://checkip.amazonaws.com/
+
 # デジタル庁
 [イラストレーション・アイコン素材](https://www.digital.go.jp/policies/servicedesign/designsystem/Illustration_Icons)
 
