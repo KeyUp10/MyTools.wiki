@@ -174,23 +174,30 @@ https://csps.hitachi-solutions.co.jp/paloalto/faq/faq-A40.html
   - トレンドマイクロ Smart Protection Networkを利用した不正プログラム対策モジュールを使用すると、
   - 不正プログラムを即座に特定して削除したり、 不正プログラム対策サーバとして認識されているドメインをブロックしたりできます。
   - 詳細については、サーバを不正プログラムから保護するための4つのステップを参照してください。
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
-[text](url)
+
+[不正プログラム対策の動作確認](https://success.trendmicro.com/ja-JP/solution/KA-0006346)
+  - 不正プログラム対策の動作確認方法を教えてください。
+
+[★不正プログラム検索をテストする](https://docs.trendmicro.com/ja-jp/documentation/article/trend-micro-cloud-one-workload-security-anti-malware-scan-configure#Configure_malware_scans)
+  - リアルタイム検索のテスト:
+  - リアルタイム検索が有効で、設定が選択されていることを確認します。
+  - EICARサイト(https://www.eicar.org/)に移動し、不正プログラム対策のテストファイルをダウンロードします。
+  - この標準ファイルは、リアルタイム検索の不正プログラム対策機能をテストします。
+  - このファイルが隔離されればテストは成功です。
+  - Deep Security Managerで、[イベントとレポート]→[不正プログラム対策イベント] の順に選択し、EICARファイルの検出が記録されていることを確認します。
+  - 検出が記録されていれば、不正プログラム対策のリアルタイム検索は正常に機能しています。
+
+[推奨設定を自動的に適用する](https://docs.trendmicro.com/ja-jp/documentation/article/trend-micro-cloud-one-workload-security-reco-auto-implement#auto_implement_recommendations_3d047136_4d7a_41eb_bfc2_1c75cddadd83)
+
+[ポリシーの作成](https://docs.trendmicro.com/ja-jp/documentation/article/trend-micro-cloud-one-workload-security-policy-create#Create_policies)
+
+[ルールアップデートの更新周期について](https://success.trendmicro.com/ja-JP/solution/KA-0001456)
+  - 2026/6/9以降、ルールアップデートの更新頻度が、週1回から週2回へ変更となりました。
+  - 毎週水曜日 2:00～8:00 頃
+  - 毎週金曜日 2:00～8:00 頃
+
+[ユーザロールの定義](https://docs.trendmicro.com/ja-jp/documentation/article/trend-micro-cloud-one-workload-security-user-roles#Define_roles_for_users)
+  - Workload Security Read Only
 
 # AttackIQ
 [CTEM（Continuous Threat Exposure Management）AttackIQ Adversarial Exposure Validation (AEV) Platform](https://www.attackiq.com/)
