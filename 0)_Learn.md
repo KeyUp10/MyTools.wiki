@@ -246,14 +246,13 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 
 全社展開前に テスト用 Azure AD グループ に配布する(対象グループに割り当てる)のが安全
 
-*****
-環境（1000台・WSUS）での最適構成
+### 環境（1000台・WSUS）での最適構成
 以下の組み合わせが最も現実的。
-設定							推奨度	理由
-DisableDeviceAppraiser = 1				◎	.cab 取得を止められる。Feature Update は WSUS で管理しているため問題なし
-AllowTelemetry = 0					◎	Appraiser の動作をさらに抑制。通信量削減
-DoNotConnectToWindowsUpdateInternetLocations = 1	○	Microsoft への直接接続を防ぐ。WSUS との整合性が高い
-*****
+| 設定 | 推奨度 | 理由 |
+| :--- | :--- | :--- |
+| DisableDeviceAppraiser = 1 | ◎ | .cab 取得を止められる。Feature Update は WSUS で管理しているため問題なし |
+| AllowTelemetry = 0 | ◎ | Appraiser の動作をさらに抑制。通信量削減 | 
+| DoNotConnectToWindowsUpdateInternetLocations = 1 | ○ | Microsoft への直接接続を防ぐ。WSUS との整合性が高い | 
 -----
 
 -----
