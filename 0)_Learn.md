@@ -28,12 +28,59 @@ WSUS 管理下でも、クライアントPCが Microsoft の「環境評価用 .
 WSUSでWindows Updateの更新を管理していても、クライアントPCが互換性評価（Appraiser）や診断データ送信のために .cab をMicrosoft から取得することはあります。
 完全に止めたい場合、「診断データレベル」と 「Windows Update のインターネット接続ポリシー」を制御する必要があります。
 
-Azure AD（Entra ID）＋ Intune（Endpoint Manager）で Appraiser を無効化する
-
 ### ポイント
 - WSUS は「更新プログラムの配布先」を置き換えるだけで、OS の互換性評価（Compatibility Appraiser）や診断データ送信の挙動までは完全に止めない
 - そのため、設定次第では Microsoft の endpoint に .cab を取得する動作が残る
 - 特に Windows 10/11 の「互換性評価（Appraiser）」は、Feature Update の準備として .cab を取得することがある
+
+[Azure AD（Entra ID）＋ Intune（Endpoint Manager）で Appraiser を無効化する]
+
+<参照URL>
+1. WSUS 管理下でも Appraiser が Microsoft に接続する根拠
+◆ 根拠 URL（Microsoft Learn）
+Windows 10/11 の診断データ（Telemetry）が Microsoft に送信される仕組み  
+https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data (learn.microsoft.com in Bing)
+このページには以下の内容が明記されています：
+Windows は診断データを Microsoft に送信する
+送信内容には 互換性評価（Compatibility data） が含まれる
+診断データレベルが Basic 以上だと、互換性データが送信される
+➡ WSUS は診断データの送信を制御しないため、WSUS 管理下でも Microsoft に接続が発生する  
+（これは仕様として明確に読み取れる）
+
+2. WSUS は「更新プログラムの配布先」を置き換えるだけで、互換性評価は止めない根拠
+◆ 根拠 URL（Microsoft Learn）
+Configure Windows Update for Business  
+https://learn.microsoft.com/en-us/windows/deployment/update/waas-overview (learn.microsoft.com in Bing)
+このページでは：
+WSUS は「更新プログラムの配布チャネルを置き換える」だけ
+Windows Update の “診断データ・互換性評価・Safeguard Hold” は別機能として動作する
+➡ WSUS は Appraiser の動作を止める仕組みではない  
+（Microsoft が “WSUS は更新配布の仕組みだけを置き換える” と明記している）
+
+3. Appraiser が Feature Update の準備として .cab を取得する根拠
+◆ 根拠 URL（Microsoft Learn）
+Windows Setup – Compatibility Appraiser の説明  
+https://learn.microsoft.com/en-us/windows/deployment/upgrade/compatibility-appraiser (learn.microsoft.com in Bing)
+ここに以下の記述があります：
+Compatibility Appraiser は アップグレードの互換性評価 を行う
+評価のために 最新の互換性データベース（appraiser.sdb など）を取得する
+これは Windows Update の一部として動作する
+➡ Feature Update の互換性評価のために .cab（appraiser.sdb / appraiser_telemetry.cab）を取得する  
+（Microsoft が “Appraiser は最新データを取得する” と明記している）
+
+4. devicecensus.exe が Microsoft に接続する根拠
+Device Census の説明（診断データの一部）  
+https://learn.microsoft.com/en-us/windows/privacy/windows-diagnostic-data 
+ここに以下の記述があります：
+Windows は “デバイスの互換性情報” を Microsoft に送信する
+これは診断データの一部であり、OS のアップグレード準備に使われる
+➡ devicecensus.exe が Microsoft に接続するのは仕様
+
+AzureAD/Intune環境の抑止方法を、本スライドの以下のセクションにまとめました。
+
+・対応の概要(※AzureAD/Intune環境)
+
+・対応手順(※AzureAD/Intune環境)
 
 # 調査内容
 ## どのような .cab を取りに行くのか？
@@ -87,27 +134,31 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 ```
 
 1. 診断データを最小限にする（Enterprise/Education）
+```
 コンピューターの構成
  └ 管理用テンプレート
     └ Windows コンポーネント
        └ データ収集とプレビュー ビルド
           → 診断データを許可する：最小限
+```
 
 2. Microsoft Update への接続を禁止
+```
 コンピューターの構成
  └ 管理用テンプレート
     └ Windows Update
        → Windows Update のインターネット接続を許可しない：有効
+```
 
 3. Feature Update の互換性評価
 （必要に応じて無効化）
 
-#対応の概要(※AzureAD/Intune環境)
+# 対応の概要(※AzureAD/Intune環境)
 ### Azure AD（Entra ID）＋ Intune（Endpoint Manager）で Appraiser を無効化する方法
 - AzureAD/Intune では「カスタム OMA-URI」で Appraiser を無効化できる
   - Appraiser を止めるには、以下の設定を Intune で配布するのが実務的に最も確実。
 
-- ① 互換性評価（Appraiser）を無効化する OMA-URI
+① 互換性評価（Appraiser）を無効化する OMA-URI
 
 | 設定内容 | 設定値 |
 | :--- | :--- |
@@ -116,7 +167,7 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 | 値 | 1 |
 | 意味 | Windows の互換性評価（Appraiser）を無効化する, appraiser.sdb / appraiser_telemetry.cab などの取得を抑制できる |
 
-- ② 診断データを “最小限（Security）” にする OMA-URI（Enterprise / Education のみ有効）
+② 診断データを “最小限（Security）” にする OMA-URI（Enterprise / Education のみ有効）
 
 | 設定内容 | 設定値 |
 | :--- | :--- |
@@ -125,7 +176,7 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 | 値 | 0 |
 | 意味 | 診断データを最小限にし、Appraiser の動作をさらに抑制, devicecensus.exe の通信も大幅に減る |
 
-- ③ Windows Update のインターネット接続を禁止（任意）
+③ Windows Update のインターネット接続を禁止（任意）
 
 | 設定内容 | 設定値 |
 | :--- | :--- |
@@ -133,6 +184,29 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 | データ型 | Integer |
 | 値 | 1 |
 | 意味 | Microsoft Update への直接接続を禁止, WSUS 以外の経路で .cab を取りに行く動作を抑制 |
+
+<参照URL>
+- Intune で OMA-URI を配布できる根拠
+  - [Intune のカスタム OMA-URI プロファイルの公式説明](https://learn.microsoft.com/en-us/mem/intune/configuration/custom-settings-windows-10)
+- ここで明記されている：
+  - Intune は CSP（Policy CSP を含む）を OMA-URI で配布できる
+
+- Policy CSP の仕様（DisableDeviceAppraiser の根拠）
+  - [Policy CSP – System（Appraiser を無効化する設定がここに含まれる）](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-system) 
+- このページに以下が記載されている：
+  - DisableDeviceAppraiser（Appraiser を無効化する CSP）
+  - OMA-URI パス：./Vendor/MSFT/Policy/Config/System/DisableDeviceAppraiser
+
+- Telemetry（AllowTelemetry）の根拠
+- 同じページに記載：
+  - AllowTelemetry
+  - OMA-URI：./Vendor/MSFT/Policy/Config/System/AllowTelemetry
+
+- Windows Update のインターネット接続を禁止する根拠
+  - [Policy CSP – Update](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-update)
+- ここに記載：
+  - DoNotConnectToWindowsUpdateInternetLocations
+  - OMA-URI：./Vendor/MSFT/Policy/Config/Update/DoNotConnectToWindowsUpdateInternetLocations
 
 -----
 対応手順(※AzureAD/Intune環境)
