@@ -28,6 +28,8 @@ WSUS 管理下でも、クライアントPCが Microsoft の「環境評価用 .
 WSUSでWindows Updateの更新を管理していても、クライアントPCが互換性評価（Appraiser）や診断データ送信のために .cab をMicrosoft から取得することはあります。
 完全に止めたい場合、「診断データレベル」と 「Windows Update のインターネット接続ポリシー」を制御する必要があります。
 
+Azure AD（Entra ID）＋ Intune（Endpoint Manager）で Appraiser を無効化する
+
 ### ポイント
 - WSUS は「更新プログラムの配布先」を置き換えるだけで、OS の互換性評価（Compatibility Appraiser）や診断データ送信の挙動までは完全に止めない
 - そのため、設定次第では Microsoft の endpoint に .cab を取得する動作が残る
@@ -105,7 +107,8 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 - AzureAD/Intune では「カスタム OMA-URI」で Appraiser を無効化できる
   - Appraiser を止めるには、以下の設定を Intune で配布するのが実務的に最も確実。
 
-  - ① 互換性評価（Appraiser）を無効化する OMA-URI
+- ① 互換性評価（Appraiser）を無効化する OMA-URI
+
 | 設定内容 | 設定値 |
 | :--- | :--- |
 | OMA-URI | ./Vendor/MSFT/Policy/Config/System/DisableDeviceAppraiser |
@@ -113,7 +116,8 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 | 値 | 1 |
 | 意味 | Windows の互換性評価（Appraiser）を無効化する, appraiser.sdb / appraiser_telemetry.cab などの取得を抑制できる |
 
-  - ② 診断データを “最小限（Security）” にする OMA-URI（Enterprise / Education のみ有効）
+- ② 診断データを “最小限（Security）” にする OMA-URI（Enterprise / Education のみ有効）
+
 | 設定内容 | 設定値 |
 | :--- | :--- |
 | OMA-URI | ./Vendor/MSFT/Policy/Config/System/AllowTelemetry |
@@ -121,22 +125,26 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 | 値 | 0 |
 | 意味 | 診断データを最小限にし、Appraiser の動作をさらに抑制, devicecensus.exe の通信も大幅に減る |
 
-  - ③ Windows Update のインターネット接続を禁止（任意）
+- ③ Windows Update のインターネット接続を禁止（任意）
+
+| 設定内容 | 設定値 |
+| :--- | :--- |
 | OMA-URI | ./Vendor/MSFT/Policy/Config/Update/DoNotConnectToWindowsUpdateInternetLocations |
 | データ型 | Integer |
-| 値: 1 |
+| 値 | 1 |
 | 意味 | Microsoft Update への直接接続を禁止, WSUS 以外の経路で .cab を取りに行く動作を抑制 |
 
 -----
 対応手順(※AzureAD/Intune環境)
 -----
 ◆ Intune での作成手順
-1. Intune 管理センターへ
-https://intune.microsoft.com
+1. Intune [管理センター](https://intune.microsoft.com)へアクセスする
 
 2. デバイス → 構成プロファイル → 作成
-プラットフォーム：Windows 10 and later
-プロファイルタイプ：Templates → Custom
+| 設定内容 | 設定値 |
+| :--- | :--- |
+| プラットフォーム | Windows 10 and later |
+| プロファイルタイプ | Templates → Custom |
 
 3. カスタム設定を追加
 設定 1：Appraiser 無効化
