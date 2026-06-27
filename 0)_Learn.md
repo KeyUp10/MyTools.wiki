@@ -74,10 +74,10 @@ Windows は “デバイスの互換性情報” を Microsoft に送信する
 これは診断データの一部であり、OS のアップグレード準備に使われる
 ➡ devicecensus.exe が Microsoft に接続するのは仕様
 
-[Azure AD（Entra ID）＋ Intune（Endpoint Manager）で Appraiser を無効化する]
-- AzureAD/Intune環境の抑止方法を、本スライドの以下のセクションにまとめました。
-  - 対応の概要(※AzureAD/Intune環境)
-  - 対応手順(※AzureAD/Intune環境)
+| 考え方 | アラート抑止対策 | 
+| :--- | :--- | 
+| プロキシのURLフィルタリングでブロックされているなら、問題ない | 不要(ただし、アラート発令時にセキュリティ担当が毎回チェックする) |
+| 通信の発生を抑止したい | Azure AD（Entra ID）＋ Intune（Endpoint Manager）環境で Appraiser を無効化する方法を、本スライドの下記セクションにまとめました。対応の概要(※AzureAD/Intune環境) 対応手順(※AzureAD/Intune環境) |
 
 # 調査内容
 ## どのような .cab を取りに行くのか？
