@@ -33,8 +33,6 @@ WSUSでWindows Updateの更新を管理していても、クライアントPCが
 - そのため、設定次第では Microsoft の endpoint に .cab を取得する動作が残る
 - 特に Windows 10/11 の「互換性評価（Appraiser）」は、Feature Update の準備として .cab を取得することがある
 
-[Azure AD（Entra ID）＋ Intune（Endpoint Manager）で Appraiser を無効化する]
-
 <参照URL>
 1. WSUS 管理下でも Appraiser が Microsoft に接続する根拠
 ◆ 根拠 URL（Microsoft Learn）
@@ -76,11 +74,10 @@ Windows は “デバイスの互換性情報” を Microsoft に送信する
 これは診断データの一部であり、OS のアップグレード準備に使われる
 ➡ devicecensus.exe が Microsoft に接続するのは仕様
 
-AzureAD/Intune環境の抑止方法を、本スライドの以下のセクションにまとめました。
-
-・対応の概要(※AzureAD/Intune環境)
-
-・対応手順(※AzureAD/Intune環境)
+[Azure AD（Entra ID）＋ Intune（Endpoint Manager）で Appraiser を無効化する]
+- AzureAD/Intune環境の抑止方法を、本スライドの以下のセクションにまとめました。
+  - 対応の概要(※AzureAD/Intune環境)
+  - 対応手順(※AzureAD/Intune環境)
 
 # 調査内容
 ## どのような .cab を取りに行くのか？
@@ -222,23 +219,30 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 | プロファイルタイプ | Templates → Custom |
 
 3. カスタム設定を追加
-設定 1：Appraiser 無効化
-名前：Disable Appraiser
-OMA-URI：./Vendor/MSFT/Policy/Config/System/DisableDeviceAppraiser
-データ型：Integer
-値：1
 
-設定 2：診断データ最小化（Enterprise/Education）
-名前：Telemetry Minimum
-OMA-URI：./Vendor/MSFT/Policy/Config/System/AllowTelemetry
-データ型：Integer
-値：0
+| 設定内容 | 設定値 |
+| :--- | :--- |
+| 設定 1 | Appraiser 無効化 |
+| 名前 | Disable Appraiser |
+| OMA-URI | ./Vendor/MSFT/Policy/Config/System/DisableDeviceAppraiser |
+| データ型 | Integer |
+| 値 | 1 |
 
-設定 3：Microsoft Update 接続禁止（任意）
-名前：Block MU Internet
-OMA-URI：./Vendor/MSFT/Policy/Config/Update/DoNotConnectToWindowsUpdateInternetLocations
-データ型：Integer
-値：1
+| 設定内容 | 設定値 |
+| :--- | :--- |
+| 設定 2 | 診断データ最小化（Enterprise/Education） |
+| 名前 | Telemetry Minimum |
+| OMA-URI | ./Vendor/MSFT/Policy/Config/System/AllowTelemetry |
+| データ型 | Integer |
+| 値 | 0 |
+
+| 設定内容 | 設定値 |
+| :--- | :--- |
+| 設定 3 | Microsoft Update 接続禁止（任意） |
+| 名前 | Block MU Internet |
+| OMA-URI | ./Vendor/MSFT/Policy/Config/Update/DoNotConnectToWindowsUpdateInternetLocations |
+| データ型 | Integer |
+| 値 | 1 |
 
 全社展開前に テスト用 Azure AD グループ に配布する(対象グループに割り当てる)のが安全
 
