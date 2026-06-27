@@ -103,34 +103,29 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 #対応の概要(※AzureAD/Intune環境)
 ### Azure AD（Entra ID）＋ Intune（Endpoint Manager）だけで Appraiser を無効化する
 - AzureAD/Intune では「カスタム OMA-URI」で Appraiser を無効化できる
-  - Appraiser を止めるには、以下の 2 つの設定を Intune で配布するのが実務的に最も確実。
+  - Appraiser を止めるには、以下の設定を Intune で配布するのが実務的に最も確実。
 
-- ① 互換性評価（Appraiser）を無効化する OMA-URI
-|---|---|
-| 設定内容 | 
-| OMA-URI: ./Vendor/MSFT/Policy/Config/System/DisableDeviceAppraiser |
-| データ型: Integer |
+  - ① 互換性評価（Appraiser）を無効化する OMA-URI
+| 設定内容 | 設定値 |
+| :--- | :--- |
+| OMA-URI | ./Vendor/MSFT/Policy/Config/System/DisableDeviceAppraiser |
+| データ型 | Integer |
+| 値 | 1 |
+| 意味 | Windows の互換性評価（Appraiser）を無効化する, appraiser.sdb / appraiser_telemetry.cab などの取得を抑制できる |
+
+  - ② 診断データを “最小限（Security）” にする OMA-URI（Enterprise / Education のみ有効）
+| 設定内容 | 設定値 |
+| :--- | :--- |
+| OMA-URI | ./Vendor/MSFT/Policy/Config/System/AllowTelemetry |
+| データ型 | Integer |
+| 値 | 0 |
+| 意味 | 診断データを最小限にし、Appraiser の動作をさらに抑制, devicecensus.exe の通信も大幅に減る |
+
+  - ③ Windows Update のインターネット接続を禁止（任意）
+| OMA-URI | ./Vendor/MSFT/Policy/Config/Update/DoNotConnectToWindowsUpdateInternetLocations |
+| データ型 | Integer |
 | 値: 1 |
-| 意味 | 
-| - Windows の互換性評価（Appraiser）を無効化する |
-| - appraiser.sdb / appraiser_telemetry.cab などの取得を抑制できる |
-
-◆ ② 診断データを “最小限（Security）” にする OMA-URI
-（Enterprise / Education のみ有効）
-OMA-URI: ./Vendor/MSFT/Policy/Config/System/AllowTelemetry
-データ型: Integer
-値: 0
-意味
-・診断データを最小限にし、Appraiser の動作をさらに抑制
-・devicecensus.exe の通信も大幅に減る
-
-◆ ③ Windows Update のインターネット接続を禁止（任意）
-OMA-URI: ./Vendor/MSFT/Policy/Config/Update/DoNotConnectToWindowsUpdateInternetLocations
-データ型: Integer
-値: 1
-意味
-・Microsoft Update への直接接続を禁止
-・WSUS 以外の経路で .cab を取りに行く動作を抑制
+| 意味 | Microsoft Update への直接接続を禁止, WSUS 以外の経路で .cab を取りに行く動作を抑制 |
 
 -----
 対応手順(※AzureAD/Intune環境)
