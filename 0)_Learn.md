@@ -103,7 +103,7 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 （必要に応じて無効化）
 
 #対応の概要(※AzureAD/Intune環境)
-### Azure AD（Entra ID）＋ Intune（Endpoint Manager）だけで Appraiser を無効化する
+### Azure AD（Entra ID）＋ Intune（Endpoint Manager）で Appraiser を無効化する方法
 - AzureAD/Intune では「カスタム OMA-URI」で Appraiser を無効化できる
   - Appraiser を止めるには、以下の設定を Intune で配布するのが実務的に最も確実。
 
@@ -141,6 +141,7 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
 1. Intune [管理センター](https://intune.microsoft.com)へアクセスする
 
 2. デバイス → 構成プロファイル → 作成
+
 | 設定内容 | 設定値 |
 | :--- | :--- |
 | プラットフォーム | Windows 10 and later |
