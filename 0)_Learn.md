@@ -22,8 +22,7 @@
 - Python
 ---
 # 概要
-WSUS 管理下でも、クライアントPCが Microsoft の「環境評価用 .cab（Compatibility Appraiser / Telemetry 関連）」を取得することがある。  
-（ただし、条件があり、すべてのクライアントPCが必ず取得するわけではない）
+WSUS 管理下でも、クライアントPCが Microsoft の「環境評価用 .cab（Compatibility Appraiser / Telemetry 関連）」を取得することがある。（ただし、条件があり、すべてのクライアントPCが必ず取得するわけではない）
 
 WSUSでWindows Updateの更新を管理していても、クライアントPCが互換性評価（Appraiser）や診断データ送信のために .cab をMicrosoft から取得することはあります。
 完全に止めたい場合、「診断データレベル」と 「Windows Update のインターネット接続ポリシー」を制御する必要があります。
@@ -205,9 +204,7 @@ https://www2.mouse-jp.co.jp/ssl/user_support2/sc_faq_documents.asp?FaqID=47990
   - DoNotConnectToWindowsUpdateInternetLocations
   - OMA-URI：./Vendor/MSFT/Policy/Config/Update/DoNotConnectToWindowsUpdateInternetLocations
 
------
-対応手順(※AzureAD/Intune環境)
------
+# 対応手順(※AzureAD/Intune環境)
 ◆ Intune での作成手順
 1. Intune [管理センター](https://intune.microsoft.com)へアクセスする
 
