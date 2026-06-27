@@ -32,6 +32,11 @@ WSUSでWindows Updateの更新を管理していても、クライアントPCが
 - そのため、設定次第では Microsoft の endpoint に .cab を取得する動作が残る
 - 特に Windows 10/11 の「互換性評価（Appraiser）」は、Feature Update の準備として .cab を取得することがある
 
+| 考え方 | アラート抑止対策 | 
+| :--- | :--- | 
+| プロキシのURLフィルタリングでブロックされているなら、問題ない | 不要(ただし、アラート発令時にセキュリティ担当が毎回チェックする) |
+| 通信の発生を抑止したい | Azure AD（Entra ID）＋ Intune（Endpoint Manager）環境で Appraiser を無効化する方法を、本スライドの下記セクションにまとめました。対応の概要(※AzureAD/Intune環境) 対応手順(※AzureAD/Intune環境) |
+
 <参照URL>
 1. WSUS 管理下でも Appraiser が Microsoft に接続する根拠
 ◆ 根拠 URL（Microsoft Learn）
@@ -72,11 +77,6 @@ https://learn.microsoft.com/en-us/windows/privacy/windows-diagnostic-data
 Windows は “デバイスの互換性情報” を Microsoft に送信する
 これは診断データの一部であり、OS のアップグレード準備に使われる
 ➡ devicecensus.exe が Microsoft に接続するのは仕様
-
-| 考え方 | アラート抑止対策 | 
-| :--- | :--- | 
-| プロキシのURLフィルタリングでブロックされているなら、問題ない | 不要(ただし、アラート発令時にセキュリティ担当が毎回チェックする) |
-| 通信の発生を抑止したい | Azure AD（Entra ID）＋ Intune（Endpoint Manager）環境で Appraiser を無効化する方法を、本スライドの下記セクションにまとめました。対応の概要(※AzureAD/Intune環境) 対応手順(※AzureAD/Intune環境) |
 
 # 調査内容
 ## どのような .cab を取りに行くのか？
