@@ -302,3 +302,51 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
   - ```"脆弱性診断" | ForEach-Object { [System.Net.WebUtility]::UrlEncode($_) }```<br>```%E8%84%86%E5%BC%B1%E6%80%A7%E8%A8%BA%E6%96%AD```
 
   - ```"%E8%84%86%E5%BC%B1%E6%80%A7%E8%A8%BA%E6%96%AD" | ForEach-Object { [System.Net.WebUtility]::UrlDecode($_) }```<br>```脆弱性診断```
+
+---
+🧭 SharePoint 側で必要な作業（全体像）
+SharePoint 側でやることは大きく分けて 3つだけ。
+
+・ズーム 70% を適用するための HTML ファイルを作る
+
+・その HTML を SharePoint にアップロードする
+
+・その HTML の URL を Edge の起動コマンドに使う
+
+1. ズーム 70% を適用する HTML を作る
+「PowerPoint の .aspx ページを iframe で読み込むビューア」
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>PowerPoint Viewer</title>
+<style>
+  body {
+    margin: 0;
+    overflow: hidden;
+    zoom: 0.7; /* ← ここが 70% */
+  }
+  iframe {
+    width: 100%;
+    height: 100vh;
+    border: none;
+  }
+</style>
+</head>
+<body>
+  <iframe src="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx"></iframe>
+</body>
+</html>
+```
+
+2. HTML を SharePoint にアップロードする
+
+3. Edge の起動 URL を HTML に変更する
+PS1 の Edge 起動部分をこう変える：
+```
+Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
+    '--app="https://tenant.sharepoint.com/sites/xxx/SiteAssets/pptviewer.html" --window-size=716,537 --window-position=154,115'
+```
+---
