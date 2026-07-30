@@ -350,3 +350,22 @@ Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
     '--app="https://tenant.sharepoint.com/sites/xxx/SiteAssets/pptviewer.html" --window-size=716,537 --window-position=154,115'
 ```
 ---
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Zoom Loader</title>
+<script>
+  // ズーム 70% を適用
+  document.body.style.zoom = "0.7";
+
+  // 少し待ってから SitePages に移動
+  setTimeout(function() {
+    window.location.href = "https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx";
+  }, 100);
+</script>
+</head>
+<body>
+</body>
+</html>
+---
