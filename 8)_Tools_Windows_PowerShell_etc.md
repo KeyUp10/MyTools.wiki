@@ -350,6 +350,7 @@ Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
     '--app="https://tenant.sharepoint.com/sites/xxx/SiteAssets/pptviewer.html" --window-size=716,537 --window-position=154,115'
 ```
 ---
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -368,4 +369,5 @@ Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
 <body>
 </body>
 </html>
+```
 ---
