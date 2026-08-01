@@ -305,49 +305,23 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
 
 ---
 ```
-Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
-    '--app="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx"'
+テキストを「見出し」に設定するだけで、システムが自動的にアンカーを生成してくれます。
+手動でコードを置く必要はありません。
 
-Start-Sleep -Seconds 2
+<<自動アンカーの使い方>>
+1. テキストを見出しにする：テキストWebパーツ内で、アンカーにしたい文字列を「見出し1」「見出し2」「見出し3」のいずれかに設定します。
 
-Add-Type -AssemblyName System.Windows.Forms
+2. ページを発行する：一度ページを「発行」または「再公開」します。
 
-# フォーカス位置を初期化
-[System.Windows.Forms.SendKeys]::SendWait('{F5}')
-Start-Sleep -Seconds 1000
+3. URLを取得する：公開されたページでその見出しにマウスカーソルを合わせると、リンク（クリップ）アイコンが表示されます。これを右クリックして「リンクのアドレスをコピー」します。
 
-# Tab を18回送る（毎回同じ位置に当たる）
-for ($i = 1; $i -le 18; $i++) {
-    [System.Windows.Forms.SendKeys]::SendWait('{TAB}')
-    Start-Sleep -Milliseconds 80
-}
-```
-```
-Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
-    '--app="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx" --window-size=800,600 --window-position=112,84 --force-device-scale-factor=1'
+4. リンクを貼る：ページ内の目次や別テキストを選択し、コピーしたURLをハイパーリンクとして貼り付けます。
 
-Start-Sleep -Seconds 2
+テキストWebパーツで設定する方法ページを編集モードにします。テキスト Web パーツを追加または開きます。
+文字を入力し、書式設定メニューから「見出し 1」（またはH1）を選んで適用します。
+標準のメニューにない場合は、エディターのHTMLボタンから <h1> タグで直接挟むこともできます。
 
-Add-Type -AssemblyName System.Windows.Forms
-
-# ① ズーム初期化
-[System.Windows.Forms.SendKeys]::SendWait('^0')
-Start-Sleep -Milliseconds 300
-
-# ② フォーカス初期化（F5）
-[System.Windows.Forms.SendKeys]::SendWait('{F5}')
-Start-Sleep -Seconds 1
-
-# ③ Tab で本文の位置へ移動
-for ($i = 1; $i -le 18; $i++) {
-    [System.Windows.Forms.SendKeys]::SendWait('{TAB}')
-    Start-Sleep -Milliseconds 80
-}
-
-# ④ 必要ならズーム調整
-[System.Windows.Forms.SendKeys]::SendWait('^-')
-[System.Windows.Forms.SendKeys]::SendWait('^-')
-[System.Windows.Forms.SendKeys]::SendWait('^-')
-[System.Windows.Forms.SendKeys]::SendWait('^-')
+https://notepm.jp/blog/34716
+https://mynote365.hatenadiary.com/entry/2019/08/18/193723
 ```
 ---
