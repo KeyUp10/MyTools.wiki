@@ -322,4 +322,32 @@ for ($i = 1; $i -le 18; $i++) {
     Start-Sleep -Milliseconds 80
 }
 ```
+```
+Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
+    '--app="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx" --window-size=800,600 --window-position=112,84 --force-device-scale-factor=1'
+
+Start-Sleep -Seconds 2
+
+Add-Type -AssemblyName System.Windows.Forms
+
+# ① ズーム初期化
+[System.Windows.Forms.SendKeys]::SendWait('^0')
+Start-Sleep -Milliseconds 300
+
+# ② フォーカス初期化（F5）
+[System.Windows.Forms.SendKeys]::SendWait('{F5}')
+Start-Sleep -Seconds 1
+
+# ③ Tab で本文の位置へ移動
+for ($i = 1; $i -le 18; $i++) {
+    [System.Windows.Forms.SendKeys]::SendWait('{TAB}')
+    Start-Sleep -Milliseconds 80
+}
+
+# ④ 必要ならズーム調整
+[System.Windows.Forms.SendKeys]::SendWait('^-')
+[System.Windows.Forms.SendKeys]::SendWait('^-')
+[System.Windows.Forms.SendKeys]::SendWait('^-')
+[System.Windows.Forms.SendKeys]::SendWait('^-')
+```
 ---
