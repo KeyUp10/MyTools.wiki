@@ -304,6 +304,7 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
   - ```"%E8%84%86%E5%BC%B1%E6%80%A7%E8%A8%BA%E6%96%AD" | ForEach-Object { [System.Net.WebUtility]::UrlDecode($_) }```<br>```脆弱性診断```
 
 ---
+```
 # Edge を起動
 Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
     '--app="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx" --window-size=800,600 --window-position=112,84'
@@ -330,4 +331,5 @@ if ($edgeTitle -and $edgeTitle.Trim() -ne "") {
 else {
     Write-Host "Edge のウィンドウタイトルが取得できませんでした。"
 }
+```
 ---
