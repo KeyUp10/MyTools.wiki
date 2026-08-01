@@ -305,41 +305,20 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
 
 ---
 ```
-# Edge を起動
 Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
     '--app="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx" --window-size=800,600 --window-position=112,84'
 
-# Edge が起動するまで待つ
 Start-Sleep -Seconds 3
 
-# WScript.Shell を使ってキー送信
-$wshell = New-Object -ComObject WScript.Shell
+Add-Type -AssemblyName System.Windows.Forms
 
-# Edge のウィンドウタイトルを取得（空の場合もある）
-$edgeTitle = (Get-Process | Where-Object { $_.ProcessName -eq "msedge" }).MainWindowTitle
+# ① Tab を送ってフォーカスを本文側へ移す
+[System.Windows.Forms.SendKeys]::SendWait('{TAB}')
+Start-Sleep -Milliseconds 300
 
-# ① まずタイトルでアクティブ化を試す
-if ($edgeTitle -and $edgeTitle.Trim() -ne "") {
-    $wshell.AppActivate($edgeTitle)
-    Start-Sleep -Milliseconds 500
-}
-
-# ② タイトルが空の場合は、プロセスIDでフォールバック
-if (-not $wshell.AppActivate($edgeTitle)) {
-    $edgeProc = Get-Process | Where-Object { $_.ProcessName -eq "msedge" }
-    if ($edgeProc) {
-        $wshell.AppActivate($edgeProc.Id)
-        Start-Sleep -Milliseconds 500
-    }
-}
-
-# ③ 最後のフォールバック：Alt+Tab で前面に出す
-$wshell.SendKeys("%{TAB}")
-Start-Sleep -Milliseconds 500
-
-# ④ PageDown を2回送信（上から20%付近）
-$wshell.SendKeys("{PGDN}")
-Start-Sleep -Milliseconds 200
-$wshell.SendKeys("{PGDN}")
+# ② PageDown を送る（本文にフォーカスがあれば動く）
+[System.Windows.Forms.SendKeys]::SendWait('{PGDN}')
+Start-Sleep -Milliseconds 300
+[System.Windows.Forms.SendKeys]::SendWait('{PGDN}')
 ```
 ---
