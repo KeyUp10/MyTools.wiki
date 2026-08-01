@@ -306,20 +306,20 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
 ---
 ```
 Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
-    '--app="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx" --window-size=800,600 --window-position=112,84'
+    '--app="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx"'
 
 Start-Sleep -Seconds 2
 
 Add-Type -AssemblyName System.Windows.Forms
 
-# ① ズームを初期化（100%に戻す）
-[System.Windows.Forms.SendKeys]::SendWait('^0')
-Start-Sleep -Milliseconds 300
+# フォーカス位置を初期化
+[System.Windows.Forms.SendKeys]::SendWait('{F5}')
+Start-Sleep -Seconds 1000
 
-# ② Ctrl + - を4回送信（毎回67%になる）
-[System.Windows.Forms.SendKeys]::SendWait('^-')
-[System.Windows.Forms.SendKeys]::SendWait('^-')
-[System.Windows.Forms.SendKeys]::SendWait('^-')
-[System.Windows.Forms.SendKeys]::SendWait('^-')
+# Tab を18回送る（毎回同じ位置に当たる）
+for ($i = 1; $i -le 18; $i++) {
+    [System.Windows.Forms.SendKeys]::SendWait('{TAB}')
+    Start-Sleep -Milliseconds 80
+}
 ```
 ---
