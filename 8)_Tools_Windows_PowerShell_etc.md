@@ -309,27 +309,37 @@ GUIDを文字列として取得したい場合は、このコードを実行し�
 Start-Process 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' `
     '--app="https://tenant.sharepoint.com/sites/xxx/SitePages/sample.aspx" --window-size=800,600 --window-position=112,84'
 
-# Edge が起動するまで少し待つ
-Start-Sleep -Seconds 2
+# Edge が起動するまで待つ
+Start-Sleep -Seconds 3
 
 # WScript.Shell を使ってキー送信
 $wshell = New-Object -ComObject WScript.Shell
 
-# Edge のウィンドウタイトルを自動検出
+# Edge のウィンドウタイトルを取得（空の場合もある）
 $edgeTitle = (Get-Process | Where-Object { $_.ProcessName -eq "msedge" }).MainWindowTitle
 
-# ウィンドウタイトルが取得できた場合のみアクティブ化
+# ① まずタイトルでアクティブ化を試す
 if ($edgeTitle -and $edgeTitle.Trim() -ne "") {
     $wshell.AppActivate($edgeTitle)
-    Start-Sleep -Milliseconds 300
+    Start-Sleep -Milliseconds 500
+}
 
-    # 上から 20% 付近までスクロール（PageDown 2 回）
-    $wshell.SendKeys("{PGDN}")
-    Start-Sleep -Milliseconds 200
-    $wshell.SendKeys("{PGDN}")
+# ② タイトルが空の場合は、プロセスIDでフォールバック
+if (-not $wshell.AppActivate($edgeTitle)) {
+    $edgeProc = Get-Process | Where-Object { $_.ProcessName -eq "msedge" }
+    if ($edgeProc) {
+        $wshell.AppActivate($edgeProc.Id)
+        Start-Sleep -Milliseconds 500
+    }
 }
-else {
-    Write-Host "Edge のウィンドウタイトルが取得できませんでした。"
-}
+
+# ③ 最後のフォールバック：Alt+Tab で前面に出す
+$wshell.SendKeys("%{TAB}")
+Start-Sleep -Milliseconds 500
+
+# ④ PageDown を2回送信（上から20%付近）
+$wshell.SendKeys("{PGDN}")
+Start-Sleep -Milliseconds 200
+$wshell.SendKeys("{PGDN}")
 ```
 ---
