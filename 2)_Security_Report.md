@@ -61,6 +61,8 @@ https://www.cryptrec.go.jp/list/cryptrec-ls-0003-2022r1.pdf
 
 [脆弱性対応におけるリスク評価手法のまとめver1.1](https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003v30-att/f55m8k0000003v94.pdf)
 
+[Web Application Firewall 読本](https://www.ipa.go.jp/archive/security/vuln/waf.html)
+
 ## MBSD
 [MBSD_Summary_of_ContiLeaks_Rev3.pdf](https://github.com/user-attachments/files/20263541/MBSD_Summary_of_ContiLeaks_Rev3.pdf)
 
