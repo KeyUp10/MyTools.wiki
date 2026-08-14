@@ -25,7 +25,10 @@
     - [70以上のウイルス対策エンジンで一括検査！ VirusTotalの信頼性と使い方](https://vpn-taizen.com/virustotal_reliability/)
   - [トレンドマイクロ 脅威データベース](https://www.trendmicro.com/vinfo/jp/threat-encyclopedia)
   - [URLhaus](https://urlhaus.abuse.ch/)
+
+- Technique
   - [LOLBAS](https://lolbas-project.github.io/)
+  - [GTFOBins](https://gtfobins.org/)
 
 - URLカテゴリ
   - [PaloAlto Test A Site](https://urlfiltering.paloaltonetworks.com/)
@@ -57,8 +60,6 @@
   - [netcat](https://labex.io/ja/tutorials/wireshark-how-to-use-netcat-to-create-a-persistent-server-for-cybersecurity-testing-414963)
   - [Vulnrichment](https://github.com/cisagov/vulnrichment)(https://mnb.macnica.co.jp/2024/07/asm/priority.html)
   ```Vulnrichmentプロジェクトと呼ばれるものをCISAが開始しており、重要な脆弱性に関しては、SSVC運用時に必須となる攻撃の発生状況や自動化可否の状況などの情報が無償で提供されています。```
-
-
 
 - 脆弱性評価・管理
     - [IPA 脆弱性対策関連情報](https://www.ipa.go.jp/security/vuln/scap/index.html)
