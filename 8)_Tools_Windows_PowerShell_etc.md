@@ -81,11 +81,30 @@ https://ee.lbl.gov/
   - PowerShellのスクリプトの実行を禁止する
 ```Set-ExecutionPolicy -Scope CurrentUser Restricted```
 
-  - DMARCポリシーが設定されているかどうかを確認する
-```nslookup -type=txt _dmarc.example.com```
+  - SPFが設定されているかどうかを確認する
+```nslookup -type=txt example.com```
+     - SPFはDKIMと違ってセレクタを探す必要がなく、ドメイン自体のTXTレコードを見るだけで確認できます。
+     - 返ってきたTXTレコードの中に v=spf1 から始まる行があればSPFが設定されています。
+     - 例:
+```example.com text = "v=spf1 include:spf.protection.outlook.com -all```
+     - M365(Exchange Online)はこのように返ってくることが多い
+```include:spf.protection.outlook.com ```
+     - ポイント1: v=spf1 で始まるTXTレコードが存在するか(なければSPF未設定)
+     - ポイント2: 存在する場合、include:spf.protection.outlook.com のようにM365の送信元が正しく含まれているか、また末尾が -all(厳格)か ~all(緩やか)かなどのポリシー内容
+     - ポイント3: TXTレコードは1つのドメインに複数存在することも多いので、v=spf1 の行以外(DKIM関連やGoogleサイト確認用など)は無視して問題ありません。
+     - ポイント4: もし v=spf1 が複数行出てきた場合はそれ自体が設定ミス(SPFレコードは1ドメインにつき1つのみ有効)なので、その旨も併せて確認する
+
+
+
 
   - DKIMが設定されているかどうかを確認する
 ```nslookup -type=txt セレクタ._domainkey.example.com```
+
+
+
+  - DMARCポリシーが設定されているかどうかを確認する
+```nslookup -type=txt _dmarc.example.com```
+
 
   - 現在の PATH の値を確認する
 ```$env:Path```
