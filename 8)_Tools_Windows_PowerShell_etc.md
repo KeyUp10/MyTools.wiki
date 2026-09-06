@@ -96,7 +96,7 @@ https://ee.lbl.gov/
 
   - DKIMが設定されているかどうかを確認する
 ```nslookup -type=txt セレクタ._domainkey.example.com```
-     - ポイント1: セレクタは各メールサービスごとに異なるので、予め調べる
+     - ポイント1: セレクタは各メールサービスごとに異なるので、コマンドを実行する前に調べておく
 
      - 例:Microsoft 365(Exchange Online)
 
