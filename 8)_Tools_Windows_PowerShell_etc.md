@@ -94,17 +94,35 @@ https://ee.lbl.gov/
      - ポイント3: TXTレコードは1つのドメインに複数存在することも多いので、v=spf1 の行以外(DKIM関連やGoogleサイト確認用など)は無視して問題ありません。
      - ポイント4: もし v=spf1 が複数行出てきた場合はそれ自体が設定ミス(SPFレコードは1ドメインにつき1つのみ有効)なので、その旨も併せて確認する
 
-
-
-
   - DKIMが設定されているかどうかを確認する
 ```nslookup -type=txt セレクタ._domainkey.example.com```
+     - ポイント1: セレクタは各メールサービスごとに異なるので、予め調べる
 
+     - 例:Microsoft 365(Exchange Online)
 
+        - ```nslookup -type=txt selector1._domainkey.example.com```
+
+        - ```nslookup -type=txt selector2._domainkey.example.com```
+
+        - ```nslookup -type=cname selector1._domainkey.example.com```
+
+        - ```nslookup -type=cname selector2._domainkey.example.com```
+
+        - ```nslookup -type=any selector1._domainkey.example.com```
+
+        - ```nslookup -type=any selector2._domainkey.example.com```
 
   - DMARCポリシーが設定されているかどうかを確認する
 ```nslookup -type=txt _dmarc.example.com```
 
+     - DMARCはドメイン名の前に _dmarc というサブドメインを付けたTXTレコードを見ます。何も返ってこない(NXDOMAINやno answer)場合はDMARC未設定です。
+     - 以下が返ってくれば設定されています。
+```_dmarc.example.com text = "v=DMARC1; p=quarantine; rua=mailto:dmarc-reports@example.com```
+     - 例:
+     - ポイント1: v=DMARC1 で始まっているか(必須)
+     - ポイント2: p= の値 — ポリシーの強さを示します。none(監視のみ、実際の拒否はしない)、quarantine(迷惑メール扱い)、reject(拒否)の3段階です
+     - ポイント3: rua= — 集計レポートの送付先アドレス。設定されていればレポートを受け取れます
+     - ポイント4: pct= — ポリシーを適用する割合(未指定なら100%)
 
   - 現在の PATH の値を確認する
 ```$env:Path```
