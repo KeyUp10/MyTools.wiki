@@ -1,5 +1,12 @@
 ## JPCERT/CC
 ### カテゴリ
+[フィッシング対策協議会]
+https://www.antiphishing.jp/consumer/abt_phishing.html
+
+https://www.antiphishing.jp/report/guideline/consumer_guideline2026.html
+
+https://www.antiphishing.jp/report/wg/cert_explaindoc_202402.pdf
+
 [Weekly Report](https://www.jpcert.or.jp/wr/)
 
 [インターネット定点観測レポート](https://www.jpcert.or.jp/tsubame/report/index.html)
