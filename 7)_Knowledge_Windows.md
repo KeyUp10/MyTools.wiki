@@ -71,6 +71,9 @@
 ### 固定キー回避
 [固定キー対策(Shiftを5回押すと表示されるメニューが出ないようにする)](https://azby.fmworld.net/support/corner/denki/030/)
 
+### Windows11で「Ctrl + Space」に入力切替を設定する方法
+[Windows11で「Ctrl + Space」に入力切替を設定する方法](https://www.sofmap.com/contents/?id=gaming_zone&sid=column021)
+
 ### WindowsServer2019ローカライズ手順
 [WindowsServer2019ローカライズ手順.pdf](https://github.com/user-attachments/files/19722639/WindowsServer2019.pdf)
 
