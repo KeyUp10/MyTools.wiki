@@ -68,7 +68,7 @@
 ![image](https://github.com/user-attachments/assets/14acd996-9400-4f2b-b90d-40d2c86d30b2)
 ![image](https://github.com/user-attachments/assets/94a479aa-8b1a-4ac8-af59-0e0c6bce6fcd)
 
-### 
+### 固定キー回避
 [固定キー対策(Shiftを5回押すと表示されるメニューが出ないようにする)](https://azby.fmworld.net/support/corner/denki/030/)
 
 ### WindowsServer2019ローカライズ手順
