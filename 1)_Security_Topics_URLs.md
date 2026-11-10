@@ -149,3 +149,5 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 [医療情報システムの安全管理に関するガイドライン　第6.0版（令和5年5月）](https://www.mhlw.go.jp/stf/shingi/0000516275_00006.html#h2_3)
 
+## 2026年11月
+
