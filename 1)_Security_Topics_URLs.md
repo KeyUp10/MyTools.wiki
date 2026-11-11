@@ -151,4 +151,14 @@ https://www.fortiguard.com/psirt/FG-IR-24-535
 
 ## 2026年11月
 
+<img width="1749" height="856" alt="0" src="https://github.com/user-attachments/assets/c8b10b7a-c40f-499f-b736-622dbd7daec4" />
 
+<img width="1749" height="1070" alt="1" src="https://github.com/user-attachments/assets/1ba9737d-dc1f-48bb-ab37-0fcb6017f6a0" />
+
+<img width="1744" height="886" alt="2" src="https://github.com/user-attachments/assets/4784c5de-1c09-4073-bc21-72c5d08cf5e4" />
+
+<img width="2166" height="1244" alt="3" src="https://github.com/user-attachments/assets/b0296c54-59e4-40e1-9d93-da453bd3e8ef" />
+
+<img width="2180" height="1427" alt="4" src="https://github.com/user-attachments/assets/ea54c205-596c-4e4b-b7bf-da05cec2305d" />
+
+<img width="2169" height="1373" alt="5" src="https://github.com/user-attachments/assets/d9daabeb-e5ad-446b-aafd-f09c7828f346" />
